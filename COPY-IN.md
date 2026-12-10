@@ -142,6 +142,26 @@ lo convierte en aviso. Para pauta se deja, porque es la que destraba la compra.
 
 Copy-out:
 
+> Si dice 3XL, es 3XL.
+>
+> Suena obvio hasta que pedís tu talle, te llega, y te queda de otro. Por eso
+> lo decimos: llegamos hasta 3XL, y en pantalones hasta el 60.
+>
+> Pero que entre es lo mínimo. Lo que define si una prenda es tuya es dónde
+> cae el hombro y dónde termina la manga.
+>
+> ¿Estás entre dos talles? Escribinos antes de comprar. Te contesta una
+> persona.
+
+---
+
+## Reel — Tres recomendados de verano en talle grande
+Estado: PROPUESTA (26/11)
+Formato: reel
+Cuenta: Village
+
+Copy-out:
+
 > Tu talle no se termina en el XL.
 >
 > Llegamos hasta 3XL, y en pantalones hasta el 60. No es una línea aparte ni lo
@@ -152,6 +172,16 @@ Copy-out:
 > dónde termina la manga y que el largo sea el que tiene que ser.
 >
 > Guardalo para cuando armes la temporada.
+
+El CTA va a guardado y no a comentarios: ya está medido que esta cuenta no
+comenta posteos, y una recomendación de tres prendas es justo lo que se guarda
+para después (ver `RESULTADOS.md`).
+
+### Nota sobre el orden de estas dos piezas
+
+Son dos reels distintos y conviene no publicarlos pegados: los dos abren
+diciendo hasta dónde llega el talle. El de "¿si dice 3XL?" explica el criterio;
+el de los tres recomendados lo aplica. En ese orden rinden más.
 
 **Dato sin verificar.** La pieza afirma que el talle es fiel a la etiqueta.
 Hay que medir una prenda antes de publicar: es el tipo de afirmación que, si
