@@ -99,3 +99,60 @@ Estado: SIN USAR — sirven como hooks, no como copy-in
 ## Material disponible en Drive
 - Carpeta "Jesumikel contenido" > "Jesumikel fotos": IMG_5211, 5275, 5290, 5342, 5388, 5473 (HEIC)
 - Carpetas "Videos jesu" y "Agosto-Jesu": clips .mov en crudo
+
+---
+
+## Reel — ¿Si dice 3XL, de verdad es 3XL?
+Estado: PROPUESTA (10/12)
+Formato: reel, a cámara, ~28 segundos
+Cuenta: Village
+
+Copy-in (una línea por beat):
+1. "¿Si dice 3XL, de verdad es 3XL?"
+2. "Hasta 3XL. Y en pantalones, hasta el 60."
+3. "Que entre es lo mínimo."
+4. "La manga tiene que terminar donde termina tu brazo."
+5. "¿Estás entre dos talles? Escribinos antes de comprar."
+
+La 3 es la que se anima y se acompaña con sonido: da vuelta la expectativa del
+que mira, que esperaba que el tema fuera si la prenda entra.
+
+Apertura alternativa, en registro de frase de actitud: "Tu talle no se termina
+en el XL."
+
+Guion corrido:
+
+> ¿Si dice 3XL, de verdad es 3XL?
+>
+> Porque ya te pasó: pediste tu talle, llegó, y te quedaba de otro.
+>
+> Acá el talle es el que dice la etiqueta. Llegamos hasta 3XL, y en pantalones
+> hasta el 60.
+>
+> Pero que entre es lo mínimo. Lo que importa es que el hombro caiga donde
+> tiene que caer y que la manga termine donde tiene que terminar.
+>
+> Si estás entre dos talles, escribinos por WhatsApp antes de comprar. Te
+> contesta una persona, no un bot.
+>
+> Y si igual no te queda, lo cambiás. Tenés 30 días.
+
+Si va al feed orgánico se corta después del WhatsApp: la línea de los 30 días
+lo convierte en aviso. Para pauta se deja, porque es la que destraba la compra.
+
+Copy-out:
+
+> Tu talle no se termina en el XL.
+>
+> Llegamos hasta 3XL, y en pantalones hasta el 60. No es una línea aparte ni lo
+> último que quedó colgado: es la misma temporada y los mismos modelos.
+>
+> Te dejamos tres para este verano, con el porqué de cada uno. Porque que entre
+> es lo mínimo. Lo que define si una prenda es tuya es dónde cae el hombro,
+> dónde termina la manga y que el largo sea el que tiene que ser.
+>
+> Guardalo para cuando armes la temporada.
+
+**Dato sin verificar.** La pieza afirma que el talle es fiel a la etiqueta.
+Hay que medir una prenda antes de publicar: es el tipo de afirmación que, si
+alguien la comprueba y no da, vuelve en comentarios.
