@@ -74,3 +74,21 @@ pantalones, y las tomas mudas de esas dos prendas.
 **Salida provisoria:** el creativo se puede armar solo con remeras, o con
 pantalón en plano de producto sin cuerpo —colgado o apoyado— hasta que
 aparezca el modelo.
+
+---
+
+## Actualización 22/12/2026
+
+Corrección de Jesu. El estado de arriba quedó viejo.
+
+- **Entre dos talles:** grabado y **subido**. Sale de pendientes.
+- **Tres recomendados de verano** (creativo 1 del brief UGC, con Ruben):
+  grabado y **subido hace rato**.
+- **Video del local / packs de Navidad:** grabado y subido **a pauta**, no al
+  carril orgánico. Queda abierto si se sube también al orgánico.
+
+### Regla nueva: nada de precios a cámara
+
+Pedido de Jesu el 22/12/2026. **En los videos no van precios.** El precio vive
+en la placa, en la story y en el carril de ads, no en el guion. Esto destraba
+el guion del local, que estaba frenado esperando los precios de los packs.
