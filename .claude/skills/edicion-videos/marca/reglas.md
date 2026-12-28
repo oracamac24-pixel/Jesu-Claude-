@@ -16,9 +16,11 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
   - daniman.jpg DLVVRt8NOMJ, solo se vio la tapa: producto en primer plano y título blanco grueso al centro.
 - **Lo que se repite entre todas sus referencias:** (comienzo, ritmo, subtítulos, sonidos, color, cierre)
 - **Letras, efectos o sonidos que no quiere ver nunca:**
-- **Formatos o series fijas:** (nombre, orden y qué no cambia)
+- **Formatos o series fijas:** Top 3. El estilo que se apruebe en "top 3 cortes de pantalón" se usa en todos los top 3 siguientes.
+  Orden: gancho, puesto 1, 2 y 3, cierre con guardar y compartir.
 - **Temas que no se tocan:**
 
 ## Correcciones que ya hizo
 
-(fecha y corrección, en una línea)
+- 2026-12-28: sacar todos los silencios, respiraciones y tiempo muerto ANTES de tocar estética, subtítulos, fotos o transiciones.
+- 2026-12-28: 1:50 es muy largo para un reel.
