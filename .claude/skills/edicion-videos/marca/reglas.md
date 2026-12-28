@@ -31,3 +31,7 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-28: top 3 = 1 minuto. Cero silencio entre frases: el video corta apenas termina la palabra y la cola suave del audio (0,1 s) queda por debajo de la frase siguiente. Código usado en `formatos/top3-corte-ejemplo.py` (tramos y rutas de ese video: cambiarlos).
 - 2026-12-28: "guardá este video y enviale a tu amigo" va junto y al final, después de la reflexión. Se probó en el medio como micro gancho y no le gustó: haría falta grabarlo con otro tono.
 - 2026-12-28: nunca acelerar la voz, se nota. Velocidad normal aunque pase unos segundos del minuto (1:04 está bien).
+- 2026-12-28: corte de "top 3 pantalones" APROBADO, 1:08.
+- 2026-12-28: la edición tiene que ser dinámica sí o sí, porque lo hablado solo no alcanza para entretener. Una imagen por cada cosa que explica: si dice "barril", se ve un barril.
+- 2026-12-28: las fotos no son solo de Jesu. Mezclar con ejemplos aspiracionales de otras personas. Sus fotos: carpeta de Drive "Jesumikel fotos".
+- Las fotos nunca tapan la cara: si no entran, acercar y subir a la persona en el encuadre.
