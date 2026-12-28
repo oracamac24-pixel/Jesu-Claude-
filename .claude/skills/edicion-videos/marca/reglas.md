@@ -35,3 +35,4 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-28: la edición tiene que ser dinámica sí o sí, porque lo hablado solo no alcanza para entretener. Una imagen por cada cosa que explica: si dice "barril", se ve un barril.
 - 2026-12-28: las fotos no son solo de Jesu. Mezclar con ejemplos aspiracionales de otras personas. Sus fotos: carpeta de Drive "Jesumikel fotos".
 - Las fotos nunca tapan la cara: si no entran, acercar y subir a la persona en el encuadre.
+- 2026-12-28: pidió recursos que ayuden a entender (video explicativo o similar). Propuesta en muestra, FALTA APROBAR: dibujos animados del corte (el pantalón se ensancha, flechas en cadera y rodilla, se convierte en barril), pantalla partida, tarjetas y sonidos. Código en `formatos/top3-animado/` (tiempos y rutas del video de pantalones).
