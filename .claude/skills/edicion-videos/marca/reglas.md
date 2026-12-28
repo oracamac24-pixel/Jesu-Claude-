@@ -28,3 +28,5 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-28: oraciones siempre completas. No cortar a mitad de frase ni al ras: dejar unos 80 ms después del último sonido, medido con umbral bajo (-60 dB en interior), porque los finales de palabra son suaves.
 - 2026-12-28: cortar siempre las partes en que no mira a cámara. Entre dos tomas iguales, gana la que mira más a cámara.
 - 2026-12-28: la reflexión del cierre ("no hay nada más importante que usar cosas que te representan") queda. Para acortar, proponer oraciones enteras y que decida él.
+- 2026-12-28: top 3 = 1 minuto. Cero silencio entre frases: el video corta apenas termina la palabra y la cola suave del audio (0,1 s) queda por debajo de la frase siguiente. Código usado en `formatos/top3-corte-ejemplo.py` (tramos y rutas de ese video: cambiarlos).
+- 2026-12-28: "guardá y enviale este video" va en el medio, antes del puesto 3, como micro gancho. El video cierra con la reflexión.
