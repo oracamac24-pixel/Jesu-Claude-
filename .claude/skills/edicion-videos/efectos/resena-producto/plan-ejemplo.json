@@ -1,0 +1,23 @@
+{
+ "color": "#1F4E79",
+ "cortes": [0, 4.4667, 6.2667, 10.5667, 14.1667, 17.3667, 20, 24.0667, 31.2, 34.74],
+ "fotos": [
+  {"hasta": 4.25, "lista": [[1.1, "familia1.jpg"], [1.64, "familia2.jpg"], [2.34, "familia3.jpg"]]},
+  {"hasta": 30.95, "lista": [[27.18, "extra1.jpg"], [27.94, "extra2.jpg"], [28.42, "extra3.jpg"]]}
+ ],
+ "titulos": [[24.98, 26.9, "Título corto"]],
+ "reproductor": {
+  "visible": [[4.6, 24], [31.25, 99]],
+  "corazon": [20.05, 21.66],
+  "avance": [[4.6, 3], [6.3, 8], [10.6, 35], [17.4, 72], [20.1, 100]],
+  "pistas": [
+   [4.6, "Nombre del producto", "MARCA", "producto.jpg"],
+   [6.35, "primera parte", "1. SALIDA", "parte1.jpg"],
+   [11.35, "segunda parte", "2. CORAZÓN", "parte2.jpg"],
+   [17.42, "tercera parte", "3. FONDO", "parte3.jpg"],
+   [20.02, "Nombre del producto", "MARCA", "producto.jpg"],
+   [31.2, "Nombre del producto", "MARCA", "producto.jpg"]
+  ]
+ },
+ "palabras": [[0.12, "una"], [0.5, "palabra"], [1.1, "por"], [1.64, "vez"], [2.34, "con"], [2.98, "su"], [3.28, "segundo"]]
+}

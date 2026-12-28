@@ -1,0 +1,5 @@
+{
+  "1": {"texto": ["DOS PALABRAS", "Y REMATE"], "cartel": "fondo.jpg", "personaje": "personaje.png", "yo": ["video.mp4", 21.2]},
+  "2": {"texto": ["21", "QUÉ ES ESE NÚMERO"], "personaje": "personaje.png", "yo": ["video.mp4", 48.6]},
+  "3": {"texto": ["LO QUE ESTO", "ESCONDE"], "logo": "logo.jpg", "yo": "foto-mia.jpg"}
+}

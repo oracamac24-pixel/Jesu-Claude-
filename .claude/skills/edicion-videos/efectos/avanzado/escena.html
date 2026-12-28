@@ -1,0 +1,59 @@
+<!DOCTYPE html><meta charset=utf-8>
+<!-- Ediciones A1 a A5. Todo sale de data.js, que arma preparar.py a partir de plan.json. go(cuadro) dibuja. -->
+<style>
+@font-face{font-family:B;src:url(fuentes/principal.ttf)}@font-face{font-family:I;src:url(fuentes/elegante.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#000}#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:__OSCURO__}
+.sc{position:absolute;inset:0;overflow:hidden}.f{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#lab{position:absolute;top:188px;left:0;right:0;text-align:center;font:52px/1 B;color:__ACENTO__}#lab span{display:inline-block;background:__OSCURO__;border-radius:40px;padding:17px 34px 15px}
+#sub{position:absolute;top:1330px;left:90px;right:90px;text-align:center;font:84px/1.05 B;color:#fff;text-shadow:0 3px 14px #000a,0 0 3px #0009}#sub.y{color:__ACENTO__}#sub.m span{display:inline-block;background:__FUERTE__;border-radius:26px;padding:18px 34px 12px;text-shadow:none}#sub.m:empty{display:none}
+#ins{position:absolute;left:64px;top:300px;width:240px;transform:scale(.84);transform-origin:0 0}#ins canvas{width:240px;height:427px;border-radius:22px;border:6px solid #fff;display:block}#ins b{display:block;text-align:center;font:400 30px B;color:#fff;margin-top:12px;text-shadow:0 2px 8px #000}
+#wv{position:absolute;left:90px;top:1330px;width:900px;background:__OSCURO__ee;border-radius:34px;padding:34px 36px 30px}
+#wv .b{position:relative;height:150px}#wv i{position:absolute;bottom:0;top:0;margin:auto;border-radius:4px;background:__ACENTO__}#wv u{position:absolute;top:-8px;bottom:-8px;background:#d8404066;border:3px solid #f0605c;border-radius:10px}#ph{position:absolute;top:-16px;bottom:-16px;width:6px;background:#fff;border-radius:3px}
+#wv p{margin:26px 0 0;display:flex;justify-content:space-between;font:44px/1 B;color:#fff}#wv em{font-style:normal;color:#ff8f88}
+#big{position:absolute;left:-60px;right:-60px;top:400px;text-align:center;font:470px/1 B;color:__ACENTO__;letter-spacing:-.04em}
+#card{position:absolute;background:#fff;padding:14px 14px 0;width:430px;box-shadow:0 24px 50px #0007;transform-origin:50% 0}#card img{width:100%;display:block}#card b{display:block;font:400 58px/1.5 I;text-align:center;color:__OSCURO__}
+</style><svg width=0 height=0 style="position:absolute"><filter id=mb x="-20%" width="140%"><feGaussianBlur id=mbg stdDeviation="0 0"/></filter></svg>
+<div id=s>
+<div class=sc id=E style="background:__FUERTE__"><svg class=f viewBox="0 0 1080 1920"><g id=mg><path id=land fill="__ACENTO__"/><path id=bord fill=none stroke="__ACENTO_LINEA__" stroke-width=1.6 vector-effect="non-scaling-stroke"/><path id=ru2 fill=none stroke="__ACENTO__" stroke-width=19 stroke-linecap=round vector-effect="non-scaling-stroke"/><path id=ru fill=none stroke="__FUERTE__" stroke-width=9 stroke-linecap=round vector-effect="non-scaling-stroke"/><g id=pts></g></g><g id=ov></g></svg><div id=card><img src=foto.png><b></b></div></div>
+<div class=sc id=D><div id=Dw class=f><img class=f id=Db src=fondo.jpg><canvas class=f id=Dp width=1080 height=1920></canvas></div><div id=ins><canvas id=Di width=240 height=427></canvas><b>toma original</b></div></div>
+<div class=sc id=C><img class=f src=fondo.jpg><canvas class=f id=Cc width=1080 height=1920></canvas></div>
+<div class=sc id=A><canvas class=f id=Ac width=1080 height=1920></canvas><div id=wv><div class=b id=bars></div><p><span id=ct></span><em id=cq></em></p></div></div>
+<div class=sc id=Bb><div class=f id=bg></div><div id=big></div><canvas class=f id=Bc width=1080 height=1920></canvas></div>
+<div id=lab><span></span></div><div id=sub></div></div>
+<script src=data.js></script><script>
+const $=i=>document.getElementById(i),im={},cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),es=x=>{x=cl(x);return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
+const get=u=>im[u]||(im[u]=new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=()=>{console.log('FALTA',u);j()};i.src=u}));
+const n3=n=>String(n).padStart(3,'0'),fr=(S,src)=>S.id+n3(cl(Math.round((src-S.s)*30)+1,1,S.n));
+const M=X.map||{desde:[0,0],hasta:[0,0],land:'',bord:''},[ox,oy]=M.desde,[px,py]=M.hasta;$('land').setAttribute('d',M.land);$('bord').setAttribute('d',M.bord);
+const qx=ox-150,qy=(oy+py)/2,Q=t=>[(1-t)**2*ox+2*t*(1-t)*qx+t*t*px,(1-t)**2*oy+2*t*(1-t)*qy+t*t*py];
+const co=x=>x.toFixed(1).replace('.',',');let onda=null;
+const pinta=S=>{if(onda===S)return;onda=S;const d=S.e-S.s;$('bars').innerHTML=S.wave.map((v,i)=>`<i style="left:${i/96*100}%;width:5px;height:${Math.max(6,v*150)}px"></i>`).join('')+S.cuts.map(c=>`<u style="left:${(c[0]-S.s)/d*100}%;width:${(c[1]-c[0])/d*100}%"></u>`).join('')+'<div id=ph></div>'};
+const SUB=X.subs;
+async function put(c,u,dx,dy,w,o={}){const i=await get(u),x=c.getContext('2d'),h=w*16/9;if(!o.fea)return x.drawImage(i,dx,dy,w,h);
+ const t=document.createElement('canvas');t.width=w;t.height=h;const y=t.getContext('2d');y.drawImage(i,0,0,w,h);y.globalCompositeOperation='destination-in';const g=y.createLinearGradient(0,0,w,0);g.addColorStop(0,o.fea=='l'?'#000':'#0000');g.addColorStop(.1,'#000');g.addColorStop(.9,'#000');g.addColorStop(1,o.fea=='r'?'#000':'#0000');y.fillStyle=g;y.fillRect(0,0,w,h);if(o.dim)x.filter=`brightness(${1-o.dim})`;x.drawImage(t,dx,dy);x.filter='none'}
+const clr=c=>c.getContext('2d').clearRect(0,0,c.width,c.height);
+window.go=async f=>{const t=f/30+1e-4,S=X.seg.find(s=>t<s.t1)||X.seg.at(-1),k=S.k;let l=t-S.t0,src=S.s;{let r=l;for(const [a,b] of S.parts){if(r<=b-a){src=a+r;break}r-=b-a;src=b}}
+['E','D','C','A','Bb'].forEach(i=>$(i).style.display=i[0]==k?'':'none');$('lab').style.display=S.cartel?'':'none';$('lab').firstChild.textContent=S.cartel||'';const du=S.t1-S.t0;
+let s=['',''];for(const q of SUB)if(q[0]<=src)s=q;$('sub').innerHTML=s[1]?`<span>${s[1]}</span>`:'';$('sub').className=(s[2]?'y ':'')+(k=='E'?'m':'');$('sub').style.top=k=='E'?'1400px':'1330px';
+if(k=='E'){const LL=S.llega||du*.45;$('card').querySelector('b').textContent=M.pie||'';const p=es((l-LL*.29)/(LL*.71)),[x,y]=Q(p),z=l<LL?mix(1.75,1.35,es(l/1.1)):mix(1.35,2.1,es((l-LL)/.9)),cx=mix(ox,mix(x,px,.3),es(l/.9)),cy=mix(oy-60,y,es(l/.9))+(l>LL?es((l-LL)/.9)*165:0);
+ const X0=540-cx*z,Y0=880-cy*z;$('mg').setAttribute('transform',`translate(${X0} ${Y0}) scale(${z})`);
+ let d='M'+ox+' '+oy;for(let i=1;i<=40;i++){const q=Q(p*i/40);d+='L'+q[0].toFixed(1)+' '+q[1].toFixed(1)}$('ru').setAttribute('d',d);$('ru2').setAttribute('d',d);
+ const P=(a,b)=>[a*z+X0,b*z+Y0],[a1,b1]=P(ox,oy),[a2,b2]=P(px,py),[a3,b3]=P(x,y),pu=(l*1.6)%1,ar=p>=1;
+ const pin=(a,b,n,on,dx,an)=>`<circle cx=${a} cy=${b} r=${on?18+pu*60:0} fill=none stroke="__FUERTE__" stroke-width=5 opacity=${1-pu} /><circle cx=${a} cy=${b} r=17 fill="__FUERTE__"/><circle cx=${a} cy=${b} r=7 fill="__ACENTO__"/><text x=${a+dx} y=${b+20} text-anchor=${an} font-family=B font-size=70 fill="__FUERTE__" stroke="__ACENTO__" stroke-width=14 stroke-linejoin=round paint-order=stroke>${n}</text>`;
+ $('ov').innerHTML=pin(a1,b1,M.n1,l<.6,38,'start').replace('y='+(b1+20),'y='+(b1+92))+pin(a2,b2,M.n2,ar,38,'start')+(p>0&&!ar?`<circle cx=${a3} cy=${b3} r=22 fill="#fff" stroke="__FUERTE__" stroke-width=8 />`:'');
+ const c=es((l-LL-.35)/.3);$('card').style.cssText=`left:${a2-215}px;top:${b2+62}px;opacity:${c>0&&X.foto?1:0};transform:scale(${mix(.4,1,c)}) rotate(${mix(-14,-3,c)}deg)`}
+$('ins').style.display=$('wv').style.display=S.muestra?'':'none';
+if(k=='D'){const K=[[0,1,0,0,0],[1.0,1.2,0,-30,0],[1.5,1.24,0,-40,0],[1.72,1.72,40,-170,-1.5],[2.55,1.8,-20,-190,1],[2.8,1.3,130,-40,2.4],[3.86,1.04,-40,0,0]].map(v=>[v[0]*du/3.86,...v.slice(1)]);let i=0;while(i<K.length-2&&l>K[i+1][0])i++;const u=es((l-K[i][0])/(K[i+1][0]-K[i][0])),c=K[i].map((v,j)=>mix(v,K[i+1][j],u));
+ const fast=(i==2||i==4)?Math.sin(Math.PI*cl((l-K[i][0])/(K[i+1][0]-K[i][0]))):0;$('mbg').setAttribute('stdDeviation',`${fast*(i==4?30:9)} ${fast*(i==4?2:9)}`);$('Dw').style.filter=fast>.03?'url(#mb)':'';
+ $('Dw').style.transform=`rotate(${c[4]}deg)`;$('Db').style.transform=`translate(${c[2]*.45}px,${c[3]*.45}px) scale(${1.12+(c[1]-1)*.5})`;$('Dp').style.cssText=`transform-origin:50% 62%;transform:translate(${c[2]}px,${c[3]+40}px) scale(${Math.max(c[1],1)+.1})`;
+ const n=fr(S,src);clr($('Dp'));await put($('Dp'),`p/${n}.png`,0,0,1080);await put($('Di'),`j/${n}.jpg`,0,0,240)}
+if(k=='C'){const c=$('Cc');clr(c);const n=fr(S,src),lo=o=>{const q=Math.floor((l+o)*9)%16;const e=Math.floor((l+o)*6)%8;return n3(1+(e<4?e:8-e))},v=src>S.cambio;
+ await put(c,`p/L${lo(.6)}.png`,250,300,580,{fea:'b',dim:.12});
+ const L=async on=>put(c,on?`p/${n}.png`:`p/L${lo(0)}.png`,on?-215:-150,on?500:605,on?890:745,{fea:'l',dim:on?0:.22}),R=async on=>put(c,on?`p/${n}.png`:`p/L${lo(1.1)}.png`,on?410:470,on?500:605,on?890:745,{fea:'r',dim:on?0:.22});
+ if(v){await L(false);await R(true)}else{await R(false);await L(true)}}
+if(k=='A'){pinta(S);const tot=S.e-S.s,g0=S.cuts.reduce((s,c)=>s+c[1]-c[0],0);await put($('Ac'),`j/${fr(S,src)}.jpg`,0,0,1080);$('ph').style.left=(src-S.s)/tot*100+'%';const g=S.cuts.filter(c=>c[1]<=src+.01).reduce((s,c)=>s+c[1]-c[0],0);$('ct').textContent=`${co(tot)} s → ${co(tot-g0)} s`;$('cq').textContent=`−${co(g)} s`}
+if(k=='B'){const b=S.fondos.filter(x=>l>=x).length,G=['url(fondo.jpg) center/cover','radial-gradient(circle at 50% 38%,__ACENTO_CLARO__,__ACENTO__ 45%,__ACENTO_OSCURO__)','url(logo.jpg) 32% 50%/auto 112%','radial-gradient(circle at 50% 36%,__FUERTE_CLARO__,__FUERTE__ 42%,__FUERTE_OSCURO__)','radial-gradient(circle at 50% 34%,#4a4436,__OSCURO__ 60%)'];
+ $('bg').style.background=G[b];$('bg').style.filter=b==2?'blur(5px)':'';$('bg').style.transform=b==2?'scale(1.04)':'';$('big').textContent=S.grande?.[1]||'';$('big').style.display=S.grande&&src>=S.grande[0]?'':'none';const c=$('Bc');clr(c);c.style.filter=['','brightness(1.07) saturate(1.05)','brightness(.86) contrast(1.05) sepia(.1)','brightness(.95) saturate(1.1)','brightness(.84) contrast(1.06)'][b];await put(c,`p/${fr(S,src)}.png`,0,0,1080)}
+};
+const FR=Math.round(X.dur*30);window.ready=Promise.all([document.fonts.load('40px B'),document.fonts.load('40px I'),...['fondo.jpg',...(X.logo?['logo.jpg']:[]),...(X.foto?['foto.png']:[])].map(get)])
+</script>

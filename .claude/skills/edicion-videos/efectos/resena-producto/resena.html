@@ -1,0 +1,32 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:B;src:url(fuentes/principal.ttf)}@font-face{font-family:Im;src:url(fuentes/manuscrita.ttf)}
+*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;position:relative}
+body>*{position:absolute}.f{left:0;top:0;width:1080px;height:1920px}.w{left:0;width:1080px;text-align:center;white-space:nowrap;line-height:1}
+.p{left:110px;width:860px;height:230px;background:#fff;border-radius:46px}.p>*{position:absolute}
+.p .i{left:24px;top:24px;width:182px;height:182px;border-radius:30px}
+.p .a{left:236px;top:22px;font:92px Im;line-height:1.05;white-space:nowrap;color:var(--c)}.p .b{left:238px;top:122px;font:34px B;letter-spacing:.03em;color:#7d7d7d;white-space:nowrap}
+.p .l{left:238px;top:182px;width:580px;height:12px;border-radius:9px;background:#e6e6e6}.p .l i{display:block;height:12px;border-radius:9px;background:var(--c);position:relative}.p .l i:after{content:"";position:absolute;right:-13px;top:-8px;width:28px;height:28px;border-radius:50%;background:var(--c)}
+.k{top:222px;width:280px;height:280px;border-radius:44px}
+.s{left:0;width:1080px;top:1380px;text-align:center;font:104px B;letter-spacing:.02em;color:#fff}.g{left:0;top:0;width:1080px;height:1920px;background:linear-gradient(#0000 62%,#0007 73%,#0007 80%,#0000 94%)}
+</style><body><script>
+let P;const lz=document.createElement('canvas').getContext('2d'),anchoDe=e=>{const s=getComputedStyle(e);lz.font=s.fontSize+' '+s.fontFamily;return lz.measureText(e.textContent).width+(parseFloat(s.letterSpacing)||0)*e.textContent.length};const c=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-c(x),3);
+const ult=(l,t)=>{let r=null;for(const x of l)if(t>=x[0])r=x;return r};
+function toma(f,t){ // acercamiento muy suave que alterna en cada corte; las dos primeras tomas quedan quietas
+ const C=P.cortes;let i=C.findIndex((a,k)=>t<C[k+1]);if(i<0)i=C.length-2;
+ const p=c((t-C[i])/(C[i+1]-C[i])),z=i<2?1:i%2?1.05-.05*p:1+.05*p;
+ return `<img class=f src="tmp/v/${String(f).padStart(4,'0')}.jpg" style="transform:scale(${z});transform-origin:55% 45%">`}
+function reproductor(t){const R=P.reproductor,v=R.visible.find(([a,b])=>t>=a&&t<b+.3);if(!v)return '';
+ const y=-260+482*eo((t-v[0])/.45)*(1-Math.pow(c((t-v[1])/.28),2)),n=ult(R.pistas,t);if(!n)return '';
+ let q=0;for(let i=0;i<R.avance.length;i++){const[a,x]=R.avance[i],s=R.avance[i+1];if(t>=a)q=s?x+(s[1]-x)*c((t-a)/(s[0]-a)):x}
+ const [h0,h1]=R.corazon||[1e9,1e9],L=t>=h1,e=L?.7+.3*eo((t-h1)/.2)+.28*Math.sin(Math.PI*c((t-h1)/.4)):1;
+ const H=`<svg style="left:752px;top:40px;width:68px;height:68px;opacity:${eo((t-h0)/.25)};transform:scale(${e})" viewBox="0 0 24 24"><path d="M12 20.6C5.5 15.6 2.6 12.3 2.6 8.7 2.6 5.9 4.8 3.8 7.4 3.8c1.8 0 3.5 1 4.6 2.7 1.1-1.7 2.8-2.7 4.6-2.7 2.6 0 4.8 2.1 4.8 4.9 0 3.6-2.9 6.9-9.4 11.9z" fill="${L?'#E0323C':'none'}" stroke="${L?'#E0323C':'#7d7d7d'}" stroke-width="1.7"/></svg>`,o=eo((t-n[0])/.25);
+ return `<div class=p style="top:${y}px;--c:${P.color}"><div class=i style="background:url(fotos/${n[3]}) center/cover;opacity:${o}"></div><div class=a style="opacity:${o}">${n[1]}</div><div class=b>${n[2]}</div><div class=l><i style="width:${q}%"></i></div>${H}</div>`}
+const fotos=t=>P.fotos.map(g=>g.lista.map(([a,s],i)=>{if(t<a||t>g.hasta+.2)return '';const p=eo((t-a)/.25);
+ return `<div class=k style="left:${105+i*295}px;background:url(fotos/${s}) center/cover;opacity:${c(p*1.5)*(1-c((t-g.hasta)/.2))};transform:scale(${.8+.2*p})"></div>`}).join('')).join('');
+const titulos=t=>(P.titulos||[]).map(([a,b,x])=>t<a||t>b+.2?'':`<div class=w style="top:300px;font:84px B;letter-spacing:.01em;color:#fff;opacity:${c((t-a)*8)*(1-c((t-b)/.2))};transform:scale(${.86+.14*eo((t-a)/.25)})">${x}</div>`).join('');
+window.go=async f=>{const t=f/30,w=ult(P.palabras,t);
+ document.body.innerHTML=toma(f,t)+reproductor(t)+titulos(t)+fotos(t)+`<div class=g></div><div class=s>${w?w[1]:''}</div>`;
+ for(const [q,m] of [['.a',500],['.b',580],['.s',900],['.w',900]])document.querySelectorAll(q).forEach(e=>{let z=parseFloat(getComputedStyle(e).fontSize),k=0;while(z>20&&k++<60){e.style.whiteSpace='nowrap';if(anchoDe(e)<=m)break;e.style.fontSize=(z-=3)+'px'}});
+ const u=[...document.querySelectorAll('.i,.k')].map(e=>e.style.background.match(/url\("?(.*?)"?\)/)[1]);
+ await Promise.all([...[...document.images].map(i=>i.decode()),...u.map(s=>{const i=new Image;i.src=s;return i.decode()})])};
+</script>

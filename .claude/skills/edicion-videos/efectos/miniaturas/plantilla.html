@@ -1,0 +1,27 @@
+<!DOCTYPE html><meta charset=utf-8>
+<!-- Tres diseños de miniatura 16:9. Textos e imágenes salen de plan.json, vía miniaturas.py -->
+<style>
+@font-face{font-family:B;src:url(principal.ttf)}@font-face{font-family:I;src:url(elegante.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1280px}.t{position:relative;width:1280px;height:720px;overflow:hidden;margin-bottom:0}
+.t>*{position:absolute}.y{-webkit-mask:linear-gradient(90deg,#0000 0%,#000 5%);mask:linear-gradient(90deg,#0000 0%,#000 5%)}
+.w{filter:drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 -5px 0 #fff) drop-shadow(0 12px 26px #0009)}
+.bw{filter:grayscale(1) contrast(1.12) drop-shadow(5px 0 0 var(--o)) drop-shadow(-5px 0 0 var(--o)) drop-shadow(0 -5px 0 var(--o)) drop-shadow(0 12px 24px #0008)}
+.x{font-family:B;line-height:.92;letter-spacing:.012em;white-space:nowrap}
+</style>
+<div class=t id=t1 style="background:__FUERTE_OSCURO__"><img data-i=cartel style="left:-50px;top:-120px;width:960px;filter:blur(1.5px) contrast(1.1) brightness(.92)"><div style="inset:0;background:linear-gradient(0deg,__FUERTE_OSCURO__ 24%,__FUERTE_OSCURO__aa 45%,#0000 68%)"></div>
+<img class=bw data-i=personaje style="--o:__ACENTO__;left:410px;top:215px;width:480px"><div class=w style="left:690px;top:-335px"><img class=y data-i=yo1 style="width:720px;display:block"></div>
+<div style="left:-10px;right:0;bottom:0;height:300px;background:linear-gradient(0deg,__FUERTE_OSCURO__f5 20%,__FUERTE_OSCURO__00);width:900px;-webkit-mask:linear-gradient(90deg,#000 65%,#0000)"></div>
+<div class=x style="left:44px;bottom:44px;font-size:116px;color:#fff;text-shadow:0 6px 22px #000a"><span data-t=0></span><br><span style="color:__ACENTO__" data-t=1></span></div></div>
+<div class=t id=t2 style="background:radial-gradient(circle at 36% 40%,__ACENTO_CLARO__,__ACENTO__ 55%,__ACENTO_OSCURO__)"><div class=x style="left:22px;top:-6px;font-size:600px;color:__FUERTE__;letter-spacing:-.07em" data-t=0></div>
+<img class=bw data-i=personaje style="--o:#fff;left:250px;top:150px;width:590px"><div class=w style="left:640px;top:-370px"><img class=y data-i=yo2 style="width:760px;display:block"></div>
+<div class=x style="left:40px;bottom:38px;font-size:74px;color:__ACENTO__;background:__FUERTE__;padding:22px 30px 12px;border-radius:18px;transform:rotate(-2deg);box-shadow:0 10px 26px #0005" data-t=1></div></div>
+<div class=t id=t3 style="background:__OSCURO__"><img data-i=logo style="left:-30px;top:-190px;width:960px;filter:contrast(1.12) saturate(1.15) brightness(1.05)"><div style="inset:0;background:linear-gradient(90deg,#0000 45%,__OSCURO__ 73%),linear-gradient(0deg,__OSCURO__ee 6%,#0000 48%)"></div>
+<div class=w style="left:600px;top:-360px;"><img class=y data-i=yo3 style="width:790px;display:block"></div>
+<div class=x style="left:44px;bottom:42px;font-size:102px;color:#fff;text-shadow:0 6px 24px #000"><span data-t=0></span><br><span style="color:__ACENTO__" data-t=1></span></div></div>
+<script src=plan.js></script><script>
+for(const n of [1,2,3]){const t=document.getElementById('t'+n),d=P[n];if(!d){t.remove();continue}
+t.querySelectorAll('[data-t]').forEach(e=>e.textContent=d.texto[e.dataset.t]);
+t.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i.replace(/\d/,'');e.src=k+n+(k=='yo'||k=='personaje'?'.png':'.jpg')})}
+// achica el texto que no entra: 640 px de ancho, 380 para el número grande
+window.ajustar=()=>document.querySelectorAll('.x').forEach(e=>{const m=e.closest('#t2')&&e.style.top?380:640;let f=parseFloat(e.style.fontSize);while(e.offsetWidth>m&&f>30)e.style.fontSize=(f-=4)+'px'});
+</script>

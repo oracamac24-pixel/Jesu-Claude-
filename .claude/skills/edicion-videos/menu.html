@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estilos de edición</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:32px 20px 220px;background:#faf9f4;color:#201d18;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1080px;margin:auto}h1{margin:0 0 4px;font-size:34px}h2{margin:36px 0 2px}p{margin:0}
+.nota{color:#625c50}.grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:12px}
+.e{font:inherit;color:inherit;text-align:left;background:#fff;border:2px solid #e5e1d5;border-radius:14px;padding:14px;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.e[aria-pressed=true]{background:#dcebf7;border-color:#201d18}.e small{color:#625c50}
+#barra{position:fixed;inset:auto 0 0;background:#201d18;color:#fff;padding:14px 20px}
+#barra div{max-width:1080px;margin:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#mezcla{flex:1;min-width:120px}#barra button{font:inherit;border:0;border-radius:99px;padding:9px 18px;cursor:pointer}
+#copiar{background:#dcebf7;font-weight:700}button:disabled{opacity:.45;cursor:default}
+textarea{width:100%;height:84px;font:13px/1.4 system-ui;border-radius:8px;padding:8px}
+</style></head><body><main><h1>Estilos de edición</h1>
+<p class="nota">Elegí los que te gusten, copiá el prompt y pegalo en Claude Code junto con tu video.</p><div id="lista"></div></main>
+<div id="barra"><div><span id="mezcla" aria-live="polite"></span><button id="limpiar">Limpiar</button><button id="copiar">Copiar prompt</button>
+<textarea id="prompt" readonly aria-label="Prompt" hidden></textarea></div></div>
+<script src="catalogo.js"></script>
+<script>
+const $=i=>document.getElementById(i), elegidos=new Set(), todos=CATALOGO.flatMap(c=>c.estilos);
+const nodo=(t,txt,cl)=>{const n=document.createElement(t);n.textContent=txt;if(cl)n.className=cl;return n};
+for(const c of CATALOGO){const g=nodo("div","","grilla");
+  for(const [cod,nom,desc] of c.estilos){const b=nodo("button","","e");b.dataset.cod=cod;
+    b.append(nodo("small",cod),nodo("strong",nom),nodo("span",desc));
+    b.onclick=()=>{elegidos.has(cod)?elegidos.delete(cod):elegidos.add(cod);pintar()};g.append(b)}
+  $("lista").append(nodo("h2",c.nombre),nodo("p",c.nota,"nota"),g)}
+function pintar(){const s=todos.filter(e=>elegidos.has(e[0]));
+  document.querySelectorAll(".e").forEach(b=>b.setAttribute("aria-pressed",elegidos.has(b.dataset.cod)));
+  $("mezcla").textContent=s.length?"Tu mezcla: "+s.map(e=>e[0]).join(" "):"Todavía no elegiste nada";
+  $("copiar").disabled=$("limpiar").disabled=$("prompt").hidden=!s.length;$("copiar").textContent="Copiar prompt";
+  $("prompt").value="Usá la skill edicion-videos y editá mi video con estos estilos:\n"+s.map(e=>`- ${e[0]} ${e[1]}: ${e[2]}`).join("\n")+"\nSacá los silencios, dejá todo en zona segura y no me tapes la cara. Mostrame el storyboard antes de renderizar."}
+$("limpiar").onclick=()=>{elegidos.clear();pintar()};
+$("copiar").onclick=async()=>{try{await navigator.clipboard.writeText($("prompt").value)}catch{$("prompt").select();document.execCommand("copy")}$("copiar").textContent="Copiado"};
+pintar();
+</script></body></html>

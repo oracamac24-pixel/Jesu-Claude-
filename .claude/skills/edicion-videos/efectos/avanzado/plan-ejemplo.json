@@ -1,0 +1,13 @@
+{
+  "video": "video.mp4", "logo": "logo.jpg", "foto": "foto.png",
+  "escucha": 32.7, "fondo_de": 4,
+  "mapa": {"origen": ["Ciudad A", -64.18, -31.42], "destino": ["Ciudad B", -58.38, -34.60], "pie": "Nombre"},
+  "escenas": [
+    {"tipo": "A1", "desde": 4.28, "hasta": 8.53, "llega": 6.2, "cartel": ""},
+    {"tipo": "A2", "desde": 15.34, "hasta": 19.2, "cartel": ""},
+    {"tipo": "A3", "desde": 19.2, "hasta": 22.3, "cambio": 20.2, "cartel": ""},
+    {"tipo": "A4", "desde": 28.0, "hasta": 33.95, "cartel": ""},
+    {"tipo": "A5", "desde": 48.34, "hasta": 52.32, "fondos": [0.4, 1.12, 1.88, 2.75], "grande": [51.7, "DATO"], "cartel": ""}
+  ],
+  "subtitulos": [[4.36, "una frase"], [5.42, "con la"], [6.2, "clave", 1], [7.5, ""], [15.36, "y sigue"], [16.2, "la otra", 1], [17.0, ""]]
+}

@@ -1,0 +1,66 @@
+{
+  "color": {"nombre": "verde", "muestra": "#9CC5A1", "fondo": "#7FB285", "claro": "#CFE8D2"},
+  "rotulo": "Color",
+  "gancho": {
+    "lineas": ["aprendé a", "combinar", "colores"],
+    "combinar": 0.58, "colores": 1.2, "fin": 1.866, "color": "#B5E3BB",
+    "fotos": ["foto10", "m1", "foto07", "b3", "m4", "foto11", "g1", "m2", "foto01", "b1", "foto06", "r2", "m3", "foto03", "m5", "r4", "b2", "foto12", "g2", "b4", "foto04", "foto05", "g3", "r1", "foto09", "foto02", "g4", "foto08"]
+  },
+  "guardar": {"desde": 1.9, "texto": "guardate este video", "fin_texto": 3.6, "boton": 2.0, "guardado": 3.0, "fin": 5.133},
+  "correcciones": {"8": "palabra bien escrita"},
+  "manuscritas": ["emocion"],
+  "cursivas": ["matiz"],
+  "cortes": [10.1, 13.6, 16.166, 18.666, 37.633, 48.833, 53.8],
+  "collages": {
+    "collage1": {"x": [0, 308, 812, 1080], "y": [0, 652, 1240, 1920]},
+    "collage2": {"x": [0, 540, 1080], "y": [0, 960, 1920]},
+    "collage3": {"x": [0, 540, 1080], "y": [0, 960, 1920]},
+    "collage4": {"x": [0, 540, 1080], "y": [0, 960, 1920]}
+  },
+  "recortes": {
+    "m1": ["collage1", 0, 0, 364, 570], "m2": ["collage1", 750, 0, 330, 646], "m3": ["collage1", 0, 1250, 364, 670], "m4": ["collage1", 372, 1360, 370, 560], "m5": ["collage1", 752, 1360, 328, 560],
+    "b1": ["collage2", 0, 0, 538, 780], "b2": ["collage2", 548, 0, 532, 780], "b3": ["collage2", 0, 1145, 538, 775], "b4": ["collage2", 548, 1145, 532, 775],
+    "g1": ["collage3", 0, 0, 534, 950], "g2": ["collage3", 546, 0, 534, 950], "g3": ["collage3", 0, 970, 534, 950], "g4": ["collage3", 546, 970, 534, 950],
+    "r1": ["collage4", 0, 0, 538, 646], "r2": ["collage4", 546, 0, 534, 950], "r4": ["collage4", 690, 970, 390, 640]
+  },
+  "escenas": [
+    {"t": 1.866, "modo": "camara", "letra": "#fff"},
+    {"t": 6.28, "modo": "color", "fotos": ["foto10", "foto07", "foto11"]},
+    {"t": 6.966, "modo": "camara"},
+    {"t": 20.42, "modo": "collage", "foto": "collage1"},
+    {"t": 22.46, "modo": "camara"},
+    {"t": 23.62, "modo": "foto", "foto": "foto04"},
+    {"t": 24.64, "modo": "foto", "foto": "foto01", "pos": "50% 30%"},
+    {"t": 25.5, "modo": "camara"},
+    {"t": 26.64, "modo": "collage", "foto": ["foto07", "foto05", "foto06", "foto11"], "pos": ["50% 30%", "50% 60%", "50% 50%", "60% 50%"], "muestra": ["Blanco", "#F6F2EA"]},
+    {"t": 29.22, "modo": "camara"},
+    {"t": 30.82, "modo": "foto", "foto": "foto09", "pos": "50% 60%"},
+    {"t": 32.166, "modo": "camara"},
+    {"t": 32.92, "modo": "collage", "foto": "collage2"},
+    {"t": 35.3, "modo": "camara"},
+    {"t": 40.84, "modo": "collage", "foto": "collage4"},
+    {"t": 42.08, "modo": "camara"},
+    {"t": 43.0, "modo": "collage", "foto": "collage3"},
+    {"t": 44.45, "modo": "camara"}
+  ],
+  "elementos": [
+    {"tipo": "etiqueta", "texto": "nombre de la serie", "de": 5.133, "a": 6.28},
+    {"tipo": "fotos", "fotos": ["foto10", "foto01", "foto09"], "entradas": [8.2, 8.68, 9.26], "de": 8.2, "a": 10.1},
+    {"tipo": "incognitas", "entradas": [13.96, 14.24, 14.6, 14.94], "de": 13.96, "a": 16.166},
+    {"tipo": "pastilla", "texto": "tip final", "puntos": ["#E3C48E", "#9A6A43", "#3A251A"], "de": 16.6, "a": 18.666},
+    {"tipo": "combinacion", "numero": "1/4", "de": 18.8, "a": 20.42},
+    {"tipo": "fotos", "fotos": ["foto02", "foto03"], "de": 22.5, "a": 23.62},
+    {"tipo": "combinacion", "numero": "2/4", "de": 25.62, "a": 26.64},
+    {"tipo": "fotos", "fotos": ["foto05", "foto11", "foto08"], "de": 29.26, "a": 30.82},
+    {"tipo": "combinacion", "numero": "3/4", "de": 32.25, "a": 32.92},
+    {"tipo": "muestras", "colores": [["Verde", "#9CC5A1"], ["Arena", "#EBD9A8"]], "de": 35.35, "a": 40.1},
+    {"tipo": "combinacion", "numero": "4/4", "de": 40.15, "a": 40.84},
+    {"tipo": "fotos", "fotos": ["foto12", "r1"], "de": 42.12, "a": 43.0},
+    {"tipo": "fotos", "fotos": ["foto11"], "de": 45.95, "a": 48.833},
+    {"tipo": "muestras", "colores": [["Pastel", "#DCEFDD"]], "x": 800, "y": 1290, "de": 46.4, "a": 48.833},
+    {"tipo": "fotos", "fotos": ["foto01"], "de": 50.75, "a": 53.8},
+    {"tipo": "muestras", "colores": [["Intenso", "#4C8C57"]], "x": 800, "y": 1290, "de": 51.1, "a": 53.8},
+    {"tipo": "puntos", "colores": ["#9CC5A1", "#F3B9C8", "#8FA878", "#B3282D", "#EBD9A8", "#5E3B29"], "de": 54.0, "a": 55.1},
+    {"tipo": "comentario", "texto": "color", "de": 55.1, "a": 99}
+  ]
+}
