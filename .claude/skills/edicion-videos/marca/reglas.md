@@ -24,3 +24,4 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 
 - 2026-12-28: sacar todos los silencios, respiraciones y tiempo muerto ANTES de tocar estética, subtítulos, fotos o transiciones.
 - 2026-12-28: 1:50 es muy largo para un reel.
+- 2026-12-28: el gancho cierra mirando a cámara y con entonación de cierre. Si hay varias tomas, elegir por cómo cierra, no por ser la última. Ninguna toma termina mirando al costado ni en silencio.
