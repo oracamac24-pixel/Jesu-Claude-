@@ -27,6 +27,9 @@ for k in ('azul','gris2','barrel','barrel3','barrel2','mio','pinza','gris1','bot
     cabe(A[k],520,960).save(f'pn/c_{k}.png',compress_level=1)
     cabe(A[k],488,770).save(f'pn/g_{k}.png',compress_level=1)
 for k in ('boot','botas','ancho','cuerpo'): cabe(A[k],960,1300).save(f'pn/f_{k}.png',compress_level=1)
+# marco parejo: mismo ancho y mismo centro para todas las que no llenan la pantalla
+for k in ('barrel2','barrel3','azul','pinza2','pinza','mocasin','boot','ancho','botas'): q=cabe(A[k],736,1308);q.save(f'pn/m_{k}.png',compress_level=1);print('marco',k,q.size)
+for k in ('puerta','hotel'): q=cabe(A[k],440,960);q.save(f'pn/c_{k}.png',compress_level=1);print('duo',k,q.size)
 H=Image.new('RGB',(9*230,2*405),'red')
 for i,r in enumerate(R): H.paste(r[6],(i%9*230,i//9*405))
 H.save('pn.jpg')
