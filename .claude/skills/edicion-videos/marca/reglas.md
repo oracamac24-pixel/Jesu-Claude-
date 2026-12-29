@@ -89,3 +89,4 @@ Estas reglas son aparte de las del top 3.
 - Sobre v3: "mejoraste bastante… mejoró muchísimo". Correcciones: color de casa más suave y menos marcado ("me veo raro"); jugar con las tomas y meter efectos en los cambios (flash u otros); título al principio; nada de torso descubierto; que no titilen las luces.
 - Lección: en casa cada toma tenía otro tono de pared (lila o verde) y otro brillo. Igualar siempre la pared toma por toma antes de dar el color (`ajuste` en v4/render.py). No poner seguidas tomas de la cúpula con luces de distinto color.
 - v4 (FALTA SU RESPUESTA): curva suave (`film2.py`), 3 flashes en los cambios de lugar, barridos, acercamientos y rampas de velocidad, título "Cinematic Vlog" (dictó "blog"; se le avisó). Sin flash cerca de su novia.
+- 2026-12-29: cinematic v4: "de nuevo mejoró, pero le siguen faltando cosas". Queda en STAND-BY a su pedido.
