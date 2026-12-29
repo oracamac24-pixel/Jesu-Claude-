@@ -36,3 +36,6 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-28: las fotos no son solo de Jesu. Mezclar con ejemplos aspiracionales de otras personas. Sus fotos: carpeta de Drive "Jesumikel fotos".
 - Las fotos nunca tapan la cara: si no entran, acercar y subir a la persona en el encuadre.
 - 2026-12-28: pidió recursos que ayuden a entender (video explicativo o similar). Propuesta en muestra, FALTA APROBAR: dibujos animados del corte (el pantalón se ensancha, flechas en cadera y rodilla, se convierte en barril), pantalla partida, tarjetas y sonidos. Código en `formatos/top3-animado/` (tiempos y rutas del video de pantalones).
+- 2026-12-29: cada sonido tiene que corresponder a la acción que se ve (tachar = marcador, foto = obturador de cámara, madera = golpe en madera) y sonar en el mismo cuadro en que aparece. Efectos libres CC0 en `formatos/top3-animado/efectos/` (paquete npm `@fastmotion/sfx`).
+- 2026-12-29: no le gustó la letra serif fina ni los subtítulos por oración. Quiere letra rellena, bien junta, y subtítulos de una o dos palabras. En prueba: Inter Tight 900, FALTA APROBAR.
+- 2026-12-29: nada de fotos generadas con IA: las rechazó. Las fotos que falten las carga en la carpeta del video.

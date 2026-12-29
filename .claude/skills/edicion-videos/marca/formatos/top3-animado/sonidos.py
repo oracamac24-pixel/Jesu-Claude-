@@ -1,12 +1,27 @@
-import numpy as np,wave,subprocess
-SR=48000;n=int(23.3*SR);x=np.zeros(n);r=np.random.default_rng(3)
-def pon(t,s,v): a=int(t*SR);s=s[:n-a];x[a:a+len(s)]+=s*v
-def pop(f=520): t=np.arange(int(.09*SR))/SR;return np.sin(2*np.pi*(f*t+f*.02*(1-np.exp(-t/.02))))*np.exp(-t/.022)*np.minimum(1,t/.002)
-def clic(): t=np.arange(int(.03*SR))/SR;return r.normal(size=len(t))*np.exp(-t/.004)*.5
-def sw(d=.38):
-    m=int(d*SR);f=np.fft.rfft(r.normal(size=m));q=np.fft.rfftfreq(m,1/SR);f*=np.exp(-((np.log(q+1)-np.log(1400))/.7)**2);s=np.fft.irfft(f,m);return s/abs(s).max()*np.sin(np.pi*np.arange(m)/m)**2
-pon(.74,sw(.22),.10)
-for k,f in enumerate((440,520,620)): pon(1.98+.2*k,pop(f),.16)
-pon(6.90,pop(330),.24);pon(8.05,sw(),.16);pon(8.95,pop(420),.13)
-pon(10.48,clic(),.25);pon(11.15,clic(),.25);pon(13.88,pop(260),.26);pon(17.14,clic(),.3);pon(19.28,clic(),.3);pon(20.87,pop(480),.15);pon(21.78,pop(600),.12)
-w=wave.open('fx.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x,-1,1)*32767).astype('<i2').tobytes());w.close()
+# Un sonido por accion. t = segundo en que la accion ya se ve; el punto de sincronia del efecto cae ahi.
+import json,subprocess,numpy as np,wave,sys
+K='../sfx/sfx/package/';SR=48000;DUR=23.3
+C={s['id']:s for s in json.load(open(K+'sounds.json'))['sounds']} if isinstance(json.load(open(K+'sounds.json')),dict) else {s['id']:s for s in json.load(open(K+'sounds.json'))}
+N=[ # segundo, efecto, nivel (dB pico), duracion maxima, que pasa
+(0.72,'writing-highlighter',-13,.34,'se tacha Baggy','ini'),
+(1.97,'foley-card-touch',-13,None,'tarjeta 1','sync'),(2.17,'foley-card-touch',-13,None,'tarjeta 2','sync'),(2.37,'foley-card-touch',-13,None,'tarjeta 3','sync'),
+(7.37,'impact-light-firm',-12,None,'cae el titulo Barrel','sync'),
+(8.66,'foley-paper-slide',-17,.4,'baja el panel','ini'),
+(8.88,'transform-stretch',-16,None,'se ensancha','ini'),
+(10.55,'writing-marker-tick',-16,None,'marca la cadera','ini'),(11.21,'writing-marker-tick',-16,None,'marca la rodilla','ini'),
+(12.64,'writing-marker-draw',-17,.6,'dibuja la curva','ini'),
+(14.37,'impact-medium-firm',-9,None,'aparece el barril','sync'),(14.52,'foley-wood-touch',-13,None,'madera','sync'),
+(17.39,'mechanical-shutter-heavy',-9,None,'tu foto','sync'),
+(19.43,'foley-card-touch',-12,None,'tarjeta de las zapas','sync'),
+(20.86,'foley-paper-touch',-14,None,'tarjeta de proporcion','ini'),
+(21.23,'writing-marker-tick',-17,None,'flechas arriba','ini'),(21.84,'transform-stretch',-19,.5,'flechas abajo','ini')]
+x=np.zeros(int(DUR*SR)+SR)
+for t,i,db,mx,que,modo in N:
+    s=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',K+C[i]['file'],'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,'f4').astype(float)
+    on=np.argmax(abs(s)>abs(s).max()*.06)
+    if modo=='ini': s=s[on:]; off=0
+    else: off=int((C[i].get('sync') or {}).get('at',0)*SR) or int(np.argmax(abs(s)))
+    if mx: s=s[:int(mx*SR)].copy(); k=int(.05*SR); s[-k:]*=np.linspace(1,0,k)
+    s=s/abs(s).max()*10**(db/20);a=max(0,int(t*SR)-off);x[a:a+len(s)]+=s
+    print(f'{t:6.2f} {que:22s} {i} pico a {(a+np.argmax(abs(s)))/SR-t:+.3f}s')
+w=wave.open('fx2.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x[:int(DUR*SR)],-1,1)*32767).astype('<i2').tobytes());w.close()
