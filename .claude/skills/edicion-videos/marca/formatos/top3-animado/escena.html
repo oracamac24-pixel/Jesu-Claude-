@@ -110,9 +110,9 @@ function draw(t){if(window.ID)return idea(t);let g=DEF+(window.PRE||''),vx=0,vy=
  // --- como usarlo
  const carta=(a,b,x,y,w,h,rot,inner)=>{if(t<a||t>=b)return'';const k=bk((t-a)/.3);return `<g transform="translate(${x} ${y+60*(1-k)}) rotate(${rot}) scale(${.7+.3*k})" filter="url(#car)"><svg x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" style="position:static" overflow="hidden">${inner}</svg></g>`};
  // fotos naturales: imagen ya compuesta a 1080x1920, sin zoom, sin destello, sin oscurecer. q: 'm' modelo, 'j' suya
- const FO=[[7.36,8.66,'barrel','m',1],[15.44,16.94,'barrel3','m'],[19.42,21.22,'barrel2','m'],[21.72,23.233,'calle','m'],[24.44,26.96,'pinza','m'],[36.36,37.26,'mocasin','j'],[41.0,41.8,'ancho','m'],[41.8,42.88,'boot','j'],[49.54,51.46,'botas','m'],];
- const DU=[[17.38,18.94,18.2,'azul','pinza2'],[61.2,62.6,61.82,'puerta','hotel']];
- const TA={barrel:[520,922],barrel3:[520,693],azul:[474,948],ancho:[520,883],botas:[520,884],pinza2:[520,650],puerta:[520,925],hotel:[520,924]};
+ const FO=[[17.38,18.94,'azul','m',1],[7.36,8.66,'barrel','m',1],[15.44,16.94,'barrel3','m'],[19.42,21.22,'barrel2','m'],[21.72,23.233,'pinza2','m',1],[24.44,26.96,'pinza','m'],[36.36,37.26,'mocasin','j'],[41.0,41.8,'boot','j'],[41.8,42.88,'calle','m'],[47.7,49.54,'ancho','m'],[49.54,51.46,'botas','m'],];
+ const DU=[[61.2,62.6,61.82,'puerta','hotel']];
+ const TA={barrel:[520,922],barrel3:[520,693],azul:[474,948],ancho:[520,883],botas:[520,884],torso:[520,693],puerta:[520,925],hotel:[520,924]};
  let enfoto='';for(const [a,b,f,q,osc] of FO)if(t>=a&&t<b){enfoto=osc?'osc':'foto';g+=`<image href="pn/${f}.png" width="1080" height="1920"/>`}
  const ent=a=>Math.round(70*(1-o((t-a)/.16)));
  for(const [a,b,c,p,q] of DU)if(t>=a&&t<b){enfoto='osc';g+='<rect width="1080" height="1920" fill="#efe9dd"/>';[[p,a,13],[q,c,547]].forEach(([f,z,x])=>{if(t>=z)g+=`<image href="pn/c_${f}.png" x="${x+(520-TA[f][0])/2}" y="${Math.round(860-TA[f][1]/2)+ent(z)}" width="${TA[f][0]}" height="${TA[f][1]}"/>`})}
@@ -129,7 +129,7 @@ function draw(t){if(window.ID)return idea(t);let g=DEF+(window.PRE||''),vx=0,vy=
  g+=boton(64.88,65.72,u=>{const q=e((u-.42)/.5);return `<g transform="translate(${q*700} ${-q*430})" opacity="${1-cl((q-.75)/.25)}"><path d="M-62 -8L64 -58L18 66L-6 16Z M-6 16L64 -58" fill="${CR}" stroke="${INK}" stroke-width="11"/></g>`});
  if(t>=67.2){const c=540;g+=`<g ${SH} transform="translate(540 1200) scale(${bk((t-67.2)/.2)})">`+T(0,0,'Baggys',150)+'</g>';const z=e((t-67.5)/.3);if(z>0)g+=`<path d="M300 1160C400 1140 660 1172 780 1142" pathLength="1" stroke-dasharray="${z} 1" stroke="#e23a28" stroke-width="18" fill="none"/>`}
  // --- subtitulos
- for(const [a,b,s] of SUB)if(t>=a&&t<b){const osc=t>=13.3&&t<15.44,tin=osc||p0>9||enfoto==='osc'||enfoto==='grid',y=p0>9?1410:partido?1490:osc?1410:enfoto==='grid'?985:enfoto==='osc'&&t>29&&t<32?1540:1475,k=.92+.08*o((t-a)/.1);g+=`<g ${tin?'':SH} transform="translate(540 ${y}) scale(${k})">`+T(0,0,s,76,'s',tin?INK:'#fff')+'</g>'}
+ for(const [a,b,s] of SUB)if(t>=a&&t<b){const osc=t>=13.3&&t<15.44,tin=osc||p0>9||enfoto==='osc'||enfoto==='grid',y=p0>9?1410:partido?1490:osc?1410:enfoto==='grid'?985:enfoto==='osc'&&t>17.3&&t<23.3?1540:1475,k=.92+.08*o((t-a)/.1);g+=`<g ${tin?'':SH} transform="translate(540 ${y}) scale(${k})">`+T(0,0,s,76,'s',tin?INK:'#fff')+'</g>'}
  $('s').innerHTML=g}
 let BX=[80,430];window.medir=()=>{const s=$('s');s.innerHTML=T(540,1100,'Baggy no va más',{A:112,B:142,C:82}[V],'h'+V);const q=s.querySelector('text'),e=q.getExtentOfChar(0),f=q.getExtentOfChar(4);BX=[e.x,f.x+f.width];return BX};window.cuadro=async n=>{const f=$('f');f.src='fr3/'+String(n).padStart(4,'0')+'.jpg';await f.decode();draw(n/30+.0001);await Promise.all([...document.querySelectorAll('image')].map(i=>{const m=new Image;m.src=i.getAttribute('href');return m.decode()}))};
 </script>
