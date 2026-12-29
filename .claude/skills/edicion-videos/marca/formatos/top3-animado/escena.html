@@ -110,7 +110,7 @@ function draw(t){if(window.ID)return idea(t);let g=DEF+(window.PRE||''),vx=0,vy=
  // --- como usarlo
  const carta=(a,b,x,y,w,h,rot,inner)=>{if(t<a||t>=b)return'';const k=bk((t-a)/.3);return `<g transform="translate(${x} ${y+60*(1-k)}) rotate(${rot}) scale(${.7+.3*k})" filter="url(#car)"><svg x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" style="position:static" overflow="hidden">${inner}</svg></g>`};
  // fotos naturales: imagen ya compuesta a 1080x1920, sin zoom, sin destello, sin oscurecer. q: 'm' modelo, 'j' suya
- const FO=[[17.38,18.94,'azul','m',1],[7.36,8.66,'barrel','m',1],[15.44,16.94,'barrel3','m'],[19.42,21.22,'barrel2','m'],[21.72,23.233,'pinza2','m',1],[24.44,26.96,'pinza','m'],[36.36,37.26,'mocasin','j'],[41.0,41.8,'boot','j'],[41.8,42.88,'calle','m'],[47.7,49.54,'ancho','m'],[49.54,51.46,'botas','m'],];
+ const FO=[[17.38,18.94,'azul','m',1],[7.36,8.66,'barrel','m'],[15.44,16.94,'barrel3','m'],[19.42,21.22,'barrel2','m'],[21.72,23.233,'pinza2','m',1],[24.44,26.96,'pinza','m'],[36.36,37.26,'mocasin','j'],[41.0,41.8,'boot','j'],[41.8,42.88,'calle','m'],[47.7,49.54,'ancho','m'],[49.54,51.46,'botas','m'],];
  const DU=[[61.2,62.6,61.82,'puerta','hotel']];
  const TA={barrel:[520,922],barrel3:[520,693],azul:[474,948],ancho:[520,883],botas:[520,884],torso:[520,693],puerta:[520,925],hotel:[520,924]};
  let enfoto='';for(const [a,b,f,q,osc] of FO)if(t>=a&&t<b){enfoto=osc?'osc':'foto';g+=`<image href="pn/${f}.png" width="1080" height="1920"/>`}
