@@ -45,3 +45,4 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-29: las fotos van NATURALES: sin filtro, sin oscurecer, sin destello, sin zoom, completas y en la mejor calidad. Nunca agrandarlas más que su tamaño original: si son chicas, van enmarcadas sobre fondo crema o de a dos. Convertir el color de iPhone (Display P3) a sRGB con `fotos.py`; si se pierde ese perfil, se ven reeditadas.
 - 2026-12-29: no quiere ser tan protagonista: 50 y 50. Mezclar sus fotos con las de otros modelos. La foto no tiene que coincidir exacto con lo que dice.
 - 2026-12-29: quiere que le proponga opciones y le amplíe la visión de lo que se puede hacer, no solo ejecutar.
+- 2026-12-29: criterio para elegir sus fotos: de frente o mirando a cámara, pose suelta y aire alrededor. No le gustan las fotos donde mira para otro lado ni las apretadas. Revisar también la carpeta "Jesumikel fotos". Ante la duda, mandar una hoja numerada para que elija.
