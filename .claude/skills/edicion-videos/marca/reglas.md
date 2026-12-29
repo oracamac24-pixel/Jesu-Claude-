@@ -57,3 +57,16 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - Mejoras propuestas para el próximo top 3 (sin aprobar): mostrar el primer pantalón en los primeros 2 segundos; grabar 3 o 4 tomas propias caminando por cada prenda; remera que no sea blanca, porque el subtítulo blanco se pierde encima; más planos de detalle; sumar la ficha del outfit.
 - 2026-12-29: ninguna foto o video ocupa todo el ancho con crudo solo arriba y abajo: parece mal puesto. O llena la pantalla entera, o va en marco parejo: 736 px de ancho, mismo centro, crudo en los cuatro lados, misma entrada, mismo sonido de cámara y subtítulo oscuro debajo. De a dos: 440 px cada una con margen de 80. Ya está en `escena.html` y `fotos.py` (archivos m_ y c_).
 - 2026-12-29: "top 3 pantalones" cerrado y aprobado en la versión FINAL-2 (marco parejo). Partir de esta para el próximo top 3.
+
+## Cinematic (horizontal, Osmo Pocket 3 en D-Log)
+
+Estas reglas son aparte de las del top 3.
+
+- 2026-12-29: sus videos cinematic son HORIZONTALES (16:9). No cambiar nunca el formato.
+- 2026-12-29: cada toma elegida tiene que tener una razón dentro de la historia. Buscar su mejor ángulo, donde se ve más fachero.
+- 2026-12-29: la música va primero. Cada corte, cambio y sonido cae a tiempo con ella y con lo que se ve.
+- Color de referencia (tutorial que pasó, pensado para CapCut): filtro "Green Orange", saturación 30, temperatura 25, tono 3, sombras 25, negros 10, luces 20, contraste 15 a 20, nitidez y claridad 30, viñeta 2. Resultado: cielo turquesa, crema en las luces, rojos y dorados ricos, piel cálida sin pasarse a naranja.
+- Referencias que pasó: apertura con ráfaga rápida en blanco y negro, cortes de 0,3 a 1 s, detalles, arquitectura desde abajo, carteles de calle, título grande y cierre calmo con el nombre.
+- Criterio propio, FALTA QUE LO CONFIRME: su mejor ángulo es tres cuartos, mentón apenas arriba, pelo suelto a la vista. Evitar la cámara muy pegada (deforma) y los cuadros con los ojos entrecerrados.
+- No usar cámara lenta inventada cuando hay una mano moviéndose: deja fantasma.
+- 2026-12-29: primera versión de "Galerías Pacífico" (16,5 s) con música propia a 94,6 bpm, donde un pulso son 19 cuadros exactos. FALTA APROBAR. Código en `formatos/cinematic/` (tiempos y rutas de ese video). Muestras libres CC0: npm `supersonic-scsynth-samples` y `@fastmotion/sfx`.
