@@ -73,3 +73,7 @@ Estas reglas son aparte de las del top 3.
 - Antes de editar, medir las referencias (luz, color, cortes) y comparar al lado. Las suyas son oscuras (luz media cerca de 0,30), casi sin blancos puros, sombras apenas verdosas, luces crema, edificios ocre y cielo turquesa.
 - La historia sigue una sola línea, en el orden en que grabó, sin repetir tomas. Sin efectos de sonido salvo que los pida.
 - Segunda versión (13 s) con ese criterio y el audio de su primera referencia como guía. FALTA APROBAR. Código en `formatos/cinematic/` (`color2.py` usa funciones de `color.py`; tiempos y rutas de ese video).
+- 2026-12-29: segunda versión RECHAZADA: pocas tomas, no le gusta cómo sale en ninguna, faltan las tomas vistiéndose, color "poco natural, todo saturado". El color va NATURAL, sin teñir cielos ni edificios. Tres opciones en `formatos/cinematic/natural.py`, FALTA ELEGIR.
+- El criterio del "tres cuartos" para su mejor ángulo queda descartado: elige sus tomas en una hoja numerada.
+- En la carpeta de Drive había solo 8 clips (numerados del 0161 al 0244), ninguno vistiéndose. Antes de editar, contar los clips y avisar si faltan. Drive pagina de a 5: seguir hasta la última página.
+- Orden de trabajo propuesto: 1) todas las tomas, 2) hoja numerada para que elija dónde se ve bien, 3) color aprobado en fotos quietas, 4) recién ahí el video.
