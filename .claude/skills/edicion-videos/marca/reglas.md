@@ -79,3 +79,6 @@ Estas reglas son aparte de las del top 3.
 - Orden de trabajo propuesto: 1) todas las tomas, 2) hoja numerada para que elija dónde se ve bien, 3) color aprobado en fotos quietas, 4) recién ahí el video.
 - 2026-12-29: subió el resto: 80 tomas distintas (0150 a 0247, casi todas duplicadas en Drive), 16 minutos en 4K. Hay de todo: vistiéndose (0150 a 0163), perfume (0166, 0167), barbería (0171), caminata (0172 a 0202), entrada a Galerías (0203), encuentro con su acompañante (0211, 0216), coro (0221 a 0237), brindis (0241), árbol (0245, 0246), cierre de a dos (0247).
 - Le mandé 48 momentos numerados con color natural. FALTA QUE ELIJA. El número de cada uno está en `formatos/cinematic/elegir.json` (toma y segundo).
+- Color, en sus palabras: "que se vea cinemático, no saturado… que se vea natural… de calidad". El color de las hojas numeradas también fue RECHAZADO (gris, plano).
+- Propuesta nueva: `formatos/cinematic/film.py` (D-Log a luz lineal, curva de película, saturación baja, exposición por toma). FALTA QUE LA APRUEBE.
+- Su novia puede aparecer en todas las tomas en que esté.
