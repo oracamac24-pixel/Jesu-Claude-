@@ -97,3 +97,6 @@ Estas reglas son aparte de las del top 3.
 - Crudos: 26 clips verticales 4K a 100 fps. Los de Jesu y la chomba naranja no están: solo dentro de la referencia.
 - Promos vistas ese día en la web: packs, 3 cuotas sin interés, envío gratis desde $100.000.
 - Falta: su voz grabada.
+- El texto largo no le gustó ("sé más lineal, iría directo a la promo y listo"): para marcas, promo primero, sin listar prendas.
+- Música: pidió navideña estilo Sinatra, muy por debajo de la voz. v1 usa provisoria "I Knew a Guy" (Kevin MacLeod, CC BY 3.0, exige crédito). La elegida es "O Christmas Tree" de Airmen of Note (Wikimedia, bloqueaba la descarga). Nivel: unos 20 dB bajo la voz.
+- v1 (FALTA SU RESPUESTA): 22,4 s, 19 tomas atadas a lo que dice, cierre "Feliz 2027". Archivos en `formatos/village-fin-de-ano/`.

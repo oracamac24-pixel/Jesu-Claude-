@@ -1,0 +1,21 @@
+# corte (s en video), clip, desde, velocidad. voz: t_video = t_audio - 0.06
+VOZ_IN=0.41; VOZ_AT=0.35; TOTAL=22.4
+P=[(0.00,'copy',10.25,1.0,'Se termina el ano (Jesu)'),
+(1.30,'9841',3.3,1.0,'y en Village (percha con el nombre)'),
+(2.30,'9828',0.3,1.4,'promo para vos (local)'),
+(3.42,'copy',0.05,1.0,'armas tu pack (chomba naranja)'),
+(4.20,'9824',0.6,1.3,'cuantas mas (roja)'),
+(4.75,'9825',0.05,1.2,'prendas sumas (rosa)'),
+(5.35,'9827',0.3,1.3,'menos te sale (camisa)'),
+(6.28,'9823',0.2,1.3,'ademas tenes (jean + sweater)'),
+(7.05,'9848',4.6,1.0,'3 cuotas (tejida azul)'),
+(8.10,'9850',7.4,1.0,'envio gratis (cierre)'),
+(9.05,'9852',1.6,1.2,'desde 100 mil (saco)'),
+(10.05,'copy',12.32,0.93,'dudas con el talle (Jesu)'),
+(11.35,'9847',0.5,1.0,'escribinos (bermuda)'),
+(12.20,'9849',5.2,1.0,'te asesoramos (detalle tejido)'),
+(13.10,'9833',1.0,1.2,'tienda online (saco lino)'),
+(14.35,'9832',0.9,1.2,'Cabildo (perchero)'),
+(15.30,'9829',2.6,1.1,'1709 (estantes)'),
+(16.32,'9837',8.2,1.0,'gracias (camisa detalle)'),
+(17.42,'9828',0.4,0.5,'feliz 2027 (local)')]
