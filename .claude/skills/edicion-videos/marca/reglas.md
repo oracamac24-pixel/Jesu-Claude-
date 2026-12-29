@@ -40,3 +40,5 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-29: no le gustó la letra serif fina, ni la muy gruesa y grande, ni la sombra oscura alrededor ("marco"). Quiere letra rellena pero más finita, bien pegada, más chica y lisa; subtítulos de una o dos palabras. En prueba: Inter Tight 700, 76 px, blanca, relieve fino, y brillos del video un poco más bajos para que se lea sobre remera blanca. FALTA APROBAR.
 - 2026-12-29: dibujos solo para explicar formas (barril, siluetas): esos le gustaron. Lo que existe en la vida real (zapas, outfits) va siempre con foto, nunca dibujado.
 - 2026-12-29: nada de fotos generadas con IA: las rechazó. Las fotos que falten las carga en la carpeta del video.
+- 2026-12-29: primera versión completa de "top 3 pantalones" (1:08) armada con las fotos que cargó en la carpeta del video. FALTA APROBAR. Estructura: título del puesto sobre foto, dibujo que explica la forma en panel partido, fotos de calzado, video caminando, cierre con guardar, enviar y "Baggys" tachado.
+- Fotos: no usar las que muestren el número de una casa ni marcas de agua o textos de otra cuenta; recortarlas o elegir otra.

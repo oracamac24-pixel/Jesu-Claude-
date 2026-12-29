@@ -5,7 +5,7 @@ body{margin:0;background:#000}#c{width:1080px;height:1920px;position:relative;ov
 #v,#v img{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}#vc{position:absolute;inset:0;overflow:hidden}
 svg{position:absolute;left:0;top:0}text{font-family:IT;text-anchor:middle;letter-spacing:-.065em;word-spacing:.09em}.m{font-family:IM;letter-spacing:-.03em}.s{font-family:IT}
 </style><div id=c><div id=vc><div id=v><img id=f></div></div><svg id=s width=1080 height=1920 viewBox="0 0 1080 1920" stroke-linejoin=round stroke-linecap=round></svg></div>
-<script src="cara.js"></script><script>const INK='#2b2622',R='#8a2a2a',CR='#fbf8f1';
+<script src="cara2.js"></script><script>const INK='#2b2622',R='#8a2a2a',CR='#fbf8f1';
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),e=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},o=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x);return 1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2)},L=(a,b,t)=>a+(b-a)*t;
 // perfil: ancho exterior (desde el centro) y entrepierna, en 9 alturas de 0 a 1
 const Y=[0,.06,.18,.32,.46,.6,.74,.88,1];
@@ -13,7 +13,9 @@ const P={barrel:{o:[118,128,172,214,232,226,196,152,124],i:[0,0,0,0,14,26,34,36,
  barril:{o:[150,162,190,212,220,214,192,164,150],i:[0,0,0,0,0,0,0,0,0]},
  recto:{o:[118,126,150,160,164,167,170,172,174],i:[0,0,0,0,10,16,20,22,24]},
  pinzado:{o:[118,130,164,180,186,188,188,186,186],i:[0,0,0,0,8,14,18,20,22]},
- bootcut:{o:[112,118,138,142,137,138,152,176,196],i:[0,0,0,0,16,30,34,26,18]}};
+ fino:{o:[112,118,138,142,137,134,132,132,132],i:[0,0,0,0,16,28,32,34,36]},
+ chupin:{o:[112,118,134,132,118,104,92,82,76],i:[0,0,0,0,10,20,26,28,28]},
+ bootcut:{o:[112,118,138,142,136,134,150,184,214],i:[0,0,0,0,16,30,34,26,18]}};
 const mix=(a,b,t)=>({o:a.o.map((v,k)=>L(v,b.o[k],t)),i:a.i.map((v,k)=>L(v,b.i[k],t))});
 function curva(p){let d='';for(let k=0;k<p.length-1;k++){const a=p[Math.max(0,k-1)],b=p[k],c=p[k+1],f=p[Math.min(p.length-1,k+2)];d+=`C${b[0]+(c[0]-a[0])/6} ${b[1]+(c[1]-a[1])/6} ${c[0]-(f[0]-b[0])/6} ${c[1]-(f[1]-b[1])/6} ${c[0]} ${c[1]}`}return d}
 function pant(p,x,y,h,op={}){const pt=s=>Y.map((v,k)=>[x+s*p.o[k],y+v*h]);const l=pt(-1),r=pt(1);const cr=3,abre=cl(p.i[8]/16);
@@ -29,23 +31,24 @@ const $=i=>document.getElementById(i),SH='filter="url(#re)"';
 const DEF=`<defs><filter id="sh" x="-20%" y="-40%" width="140%" height="190%"><feDropShadow dx="0" dy="3" stdDeviation="9" flood-color="#000" flood-opacity=".6"/></filter><filter id="re" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="1.6" flood-color="#140e0a" flood-opacity=".5"/></filter><filter id="car" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000" flood-opacity=".38"/></filter><radialGradient id="g"><stop offset="0" stop-color="#140e0a" stop-opacity=".62"/><stop offset="1" stop-color="#140e0a" stop-opacity="0"/></radialGradient></defs>`;
 const T=(x,y,s,z,c='',col='#fff',op=1,ex='')=>`<text x="${x}" y="${y}" font-size="${z}" class="${c}" fill="${col}" opacity="${op}" ${ex}>${s}</text>`;
 const go=()=>'';
-const SUB=[[5.07, 5.38, "En primer"], [5.38, 5.58, "lugar"], [5.58, 5.88, "te voy"], [5.88, 6.36, "a recomendar"], [6.36, 6.84, "el corte"], [6.84, 7.36, "de pantalón"], [8.1, 8.42, "Tiende"], [8.42, 8.58, "a ser"], [8.58, 8.82, "un poco"], [8.82, 9.36, "más ancho"], [9.36, 9.64, "en todo"], [9.64, 9.94, "lo que es"], [9.94, 10.26, "la zona"], [10.26, 10.54, "de la"], [10.54, 10.96, "cadera"], [10.96, 11.2, "y la"], [11.2, 11.62, "rodilla"], [11.62, 11.94, "y con"], [11.94, 12.34, "la pierna"], [12.34, 12.62, "un poco"], [12.62, 13.36, "más ovalada"], [13.36, 13.8, "imitando"], [13.8, 14.24, "la forma"], [14.24, 14.48, "de un"], [14.48, 14.86, "barril"], [14.86, 15.12, "Para mí"], [15.12, 15.44, "la forma"], [15.44, 15.94, "correcta"], [15.94, 16.48, "de usarlo"], [16.48, 16.94, "es con"], [16.94, 17.38, "una parte"], [17.38, 17.82, "de arriba"], [17.82, 18.2, "un poco"], [18.2, 18.6, "más al"], [18.6, 18.94, "cuerpo"], [18.94, 19.42, "y unas"], [19.42, 19.74, "zapas"], [19.74, 20.08, "un poco"], [20.08, 20.74, "más bajas"], [20.74, 21.22, "para poder"], [21.22, 21.72, "aprovechar"], [21.72, 22.46, "la proporción"], [22.46, 23.4, "del pantalón"]];
+const SUB=[[5.07, 5.38, "En primer"], [5.38, 5.58, "lugar"], [5.58, 5.88, "te voy"], [5.88, 6.36, "a recomendar"], [6.36, 6.84, "el corte"], [6.84, 7.36, "de pantalón"], [8.1, 8.42, "Tiende"], [8.42, 8.58, "a ser"], [8.58, 8.82, "un poco"], [8.82, 9.36, "más ancho"], [9.36, 9.64, "en todo"], [9.64, 9.94, "lo que es"], [9.94, 10.26, "la zona"], [10.26, 10.54, "de la"], [10.54, 10.96, "cadera"], [10.96, 11.2, "y la"], [11.2, 11.62, "rodilla"], [11.62, 11.94, "y con"], [11.94, 12.34, "la pierna"], [12.34, 12.62, "un poco"], [12.62, 13.36, "más ovalada"], [13.36, 13.8, "imitando"], [13.8, 14.24, "la forma"], [14.24, 14.48, "de un"], [14.48, 14.86, "barril"], [14.86, 15.12, "Para mí"], [15.12, 15.44, "la forma"], [15.44, 15.94, "correcta"], [15.94, 16.48, "de usarlo"], [16.48, 16.94, "es con"], [16.94, 17.38, "una parte"], [17.38, 17.82, "de arriba"], [17.82, 18.2, "un poco"], [18.2, 18.6, "más al"], [18.6, 18.94, "cuerpo"], [18.94, 19.42, "y unas"], [19.42, 19.74, "zapas"], [19.74, 20.08, "un poco"], [20.08, 20.74, "más bajas"], [20.74, 21.22, "para poder"], [21.22, 21.72, "aprovechar"], [21.72, 22.46, "la proporción"], [22.46, 23.28, "del pantalón"],[23.28, 23.62, "El segundo"], [23.62, 23.86, "que te"], [23.86, 24.44, "recomiendo es"], [25.52, 26.08, "El corte"], [26.08, 26.24, "que te"], [26.24, 26.78, "recomiendo"], [26.78, 27.12, "para este"], [27.12, 27.44, "tipo de"], [27.44, 27.92, "pantalón"], [27.92, 28.5, "debería ser"], [28.5, 29.14, "más ancho"], [29.14, 29.9, "o recto"], [29.9, 30.14, "Un buen"], [30.14, 30.66, "motivo para"], [30.66, 31.18, "usarlo es"], [31.18, 31.38, "que es"], [31.38, 31.74, "demasiado"], [31.74, 32.58, "cómodo y"], [32.58, 32.82, "te va"], [32.82, 33.06, "a elevar"], [33.06, 33.78, "bastante el"], [33.78, 34.06, "look"], [34.06, 34.2, "Y en"], [34.2, 34.44, "la parte"], [34.44, 34.78, "de abajo"], [34.78, 35.36, "te recomiendo"], [35.36, 35.6, "algunos"], [35.6, 36.36, "zapatos"], [36.36, 37.26, "mocasines o"], [37.26, 37.9, "zapas de"], [37.9, 38.68, "bajo perfil"], [38.68, 39.06, "Por último"], [39.06, 39.38, "y uno"], [39.38, 39.58, "de los"], [39.58, 39.94, "que más"], [39.94, 40.58, "estoy usando"], [40.58, 41.0, "hace más"], [41.0, 41.3, "o menos"], [41.3, 41.82, "un año"], [42.9, 43.44, "Este corte"], [43.44, 43.74, "queda un"], [43.74, 44.08, "poco más"], [44.08, 44.7, "ajustado en"], [44.7, 44.98, "la parte"], [44.98, 45.56, "del muslo"], [45.56, 45.98, "y después"], [45.98, 46.92, "va ampliándose"], [46.92, 47.7, "hasta abajo"], [47.7, 48.02, "Pero he"], [48.02, 48.38, "de decir"], [48.38, 48.78, "que lo"], [48.78, 49.2, "mejor que"], [49.2, 49.54, "le queda"], [49.54, 50.28, "son zapas"], [50.28, 50.76, "con caña"], [50.76, 51.22, "alta"], [51.22, 51.46, "precisamente"], [52.06, 52.38, "El ancho"], [52.38, 52.56, "de la"], [52.56, 53.14, "botamanga es"], [53.14, 53.54, "para eso"], [53.54, 54.26, "Igualmente no"], [54.26, 54.68, "te comas"], [54.68, 55.18, "el bait"], [55.18, 55.4, "si quieres"], [55.4, 55.8, "probarte"], [55.8, 56.12, "alguno de"], [56.12, 56.7, "estos modelos"], [56.7, 57.5, "bienvenido y"], [57.5, 57.76, "si quieres"], [57.76, 58.0, "usar"], [58.0, 58.46, "pantalones"], [58.46, 59.12, "chupín"], [59.12, 59.7, "usarlos no"], [59.7, 60.0, "hay nada"], [60.0, 60.68, "más importante"], [60.68, 61.2, "que usar"], [61.2, 61.7, "cosas que"], [61.7, 61.82, "te"], [61.82, 62.6, "representan"], [62.6, 63.04, "Guarda este"], [63.04, 63.54, "video para"], [63.54, 64.14, "cuando vayas"], [64.14, 64.52, "a comprar"], [64.52, 65.34, "y enviale"], [65.34, 65.58, "a tu"], [65.58, 66.12, "amigo que"], [66.12, 67.0, "todavía piensa"], [67.0, 67.22, "que los"], [67.58, 68.2, "de moda"]];
 function zapa(x,y,k,q){ // zapatilla baja, dibujo propio
  return `<g transform="translate(${x} ${y}) scale(${k})" stroke="${INK}" stroke-width="8" fill="${CR}"><path d="M-250 70C-262 10-262-60-240-112C-215-92-160-88-118-110C-90-60-30-22 60-2C150 14 236 22 250 72Z"/><path fill="#fff" d="M-258 66H252C268 66 272 116 250 118H-244C-268 118-272 66-258 66Z"/><path fill="none" stroke-width="6" d="M-240-112C-248-60-236-10-196 66M250 72C200 34 150 36 118 66M-118-110C-128-60-90 0-60 20C-20 44 60 40 112 40"/><g stroke-width="9" opacity="${q}"><path d="M-104-70L-58-96M-72-40L-24-70M-34-16L14-46M10 0L56-28"/></g></g>`}
 function draw(t){let g=DEF+(window.PRE||''),vx=0,vy=0,vs=1,clip='';
  const punch=(a,z)=>z*(1-Math.exp(-(t-a)*14));
  // --- fondo: encuadre
- const partido=t>=8.66&&t<13.3;
+ const PA=[[8.66,13.3],[26.96,29.9],[42.88,47.7]].find(q=>t>=q[0]&&t<q[1]),partido=!!PA,p0=PA?PA[0]:0;
  if(t<1.37){vs=1.0+.03*t;vx=-540*(vs-1);vy=-700*(vs-1)}
  else if(t<5.07){vs=1.08;vx=-30;vy=-60}
  else if(t<7.36){vs=1.14;vx=-20;vy=-190}
  else if(t<8.66){vs=1.36;vx=-300;vy=-420}
- else if(partido){vs=1.3;const q=CARA[Math.floor(t*30)]||CARA[399],c=[Math.min(0,Math.max(-324,540-q[0]*1.3)),Math.min(390,1215-q[1]*1.3)];const k=t<9.02?o((t-8.66)/.35):1;vx=c[0];vy=L(-150,c[1],k);clip=`inset(${960*k}px 0 0 0)`}
+ else if(partido){vs=1.3;const q=CARA[Math.floor(t*30)]||CARA[399],c=[Math.min(0,Math.max(-324,540-q[0]*1.3)),Math.min(390,1215-q[1]*1.3)];const k=o((t-p0)/.35);vx=c[0];vy=L(p0<9?-150:0,c[1],k);clip=`inset(${960*k}px 0 0 0)`}
  else if(t<15.44){vs=1}
  else if(t<16.9){vs=1.12;vx=-110;vy=-190}
  else if(t<19.42){vs=1.12;vx=-110;vy=-190}
  else if(t<20.8){vs=1.34;vx=-300;vy=-400}
- else if(t<23.4){vs=1.12;vx=-110;vy=-190}
+ else if(t<23.233){vs=1.12;vx=-110;vy=-190}
+ else{const E=[[23.233,1],[25.6,1.12],[29.9,1.12],[32.46,1.24],[34,1],[36.3,1],[38.667,1.12],[41.7,1.24],[47.7,1.12],[51.1,1.24],[53.6,1],[54.6,1.16],[56.12,1.05],[57.4,1],[59.12,1.1],[60.66,1.18],[62.6,1]];let q=E[0];for(const w of E)if(t>=w[0])q=w;vs=q[1]+.012*(t-q[0]);vx=-540*(vs-1);vy=-700*(vs-1)}
  $('v').style.transform=`translate(${vx}px,${vy}px) scale(${vs})`;$('vc').style.clipPath=clip;
  // --- gancho
  if(t<1.37){const q=o(t/.12+.5);g+=go(1060,760,300)+`<g ${SH}>`+T(540,1100,'Baggy no va más',104,'','#fff',q)+'</g>';const r=e((t-.72)/.3);if(r>0)g+=`<path d="M${BX[0]-14} 1076C${BX[0]+90} 1062 ${BX[1]-90} 1082 ${BX[1]+14} 1064" pathLength="1" stroke-dasharray="${r} 1" stroke="#e23a28" stroke-width="14" fill="none"/>`}
@@ -54,14 +57,22 @@ function draw(t){let g=DEF+(window.PRE||''),vx=0,vy=0,vs=1,clip='';
  // --- fotos a pantalla completa, entran de golpe con un destello
  const plena=(a,b,src,dx=0,z=.05)=>{if(t<a||t>=b)return'';const u=t-a,s=1+.10*(1-o(u/.18))+z*u;return `<g transform="translate(540 960) scale(${s}) translate(-540 -960)"><image href="${src}" x="${dx}" y="0" width="${1080-2*dx}" height="1920" preserveAspectRatio="xMidYMid slice"/></g>`};
  const flash=a=>{const u=t-a;return u>=0&&u<.1?`<rect width="1080" height="1920" fill="#fff" opacity="${.75*(1-u/.1)}"/>`:''};
- if(t>=7.36&&t<8.10)g+=go(1130,760,330)+`<g ${SH} transform="translate(540 1130) scale(${bk((t-7.36)/.22)})">`+T(0,-95,'1',84)+T(0,60,'Barrel',170)+'</g>';
+ /*TIT*/
  // --- panel partido
- if(partido){const k=t<9.02?o((t-8.66)/.35):1,x=540,y=225,h=640;g+=`<g transform="translate(0 ${-960*(1-k)})"><rect width="1080" height="960" fill="#efe9dd"/>`;
-  const m=e((t-8.86)/.5);const pul=1+.03*Math.sin(Math.PI*cl((t-12.62)/.6));g+=`<g transform="translate(${x} ${y+h/2}) scale(${pul}) translate(${-x} ${-y-h/2})">`+pant(mix(P.recto,P.barrel,m),x,y,h)+'</g>';
+ if(partido){const k=o((t-p0)/.35),x=540,y=225,h=640;g+=`<g transform="translate(0 ${-960*(1-k)})"><rect width="1080" height="960" fill="#efe9dd"/>`;
+  if(p0<9){const m=e((t-8.86)/.5);const pul=1+.03*Math.sin(Math.PI*cl((t-12.62)/.6));g+=`<g transform="translate(${x} ${y+h/2}) scale(${pul}) translate(${-x} ${-y-h/2})">`+pant(mix(P.recto,P.barrel,m),x,y,h)+'</g>';
   const f1=o((t-8.9)/.35)*(1-cl((t-10.2)/.2));if(f1>0)g+=`<g opacity="${f1}">`+[-1,1].map(s=>flecha(x+s*265,y+.42*h,x+s*400,(t-8.9)/.4)).join('')+'</g>';
   const F=(n,a,v)=>{const q=(t-a)/.3;if(q<=0)return'';return `<path d="M${x-250} ${y+v*h}H${x+250}" stroke="${R}" stroke-width="6" stroke-dasharray="4 16" opacity="${o(q)}"/>`+[-1,1].map(s=>flecha(x+s*265,y+v*h,x+s*350,q)).join('')+T(x+400,y+v*h-34,n,58,'m',INK,o(q))};
   if(t<11.95)g+=F('cadera',10.54,.24)+F('rodilla',11.20,.52);
-  const v=e((t-12.62)/.6);if(v>0)for(const s of [-1,1])g+=`<path pathLength="1" stroke-dasharray="${v} 1" d="M${x+s*190} ${y+.1*h}C${x+s*320} ${y+.32*h} ${x+s*320} ${y+.62*h} ${x+s*180} ${y+.95*h}" stroke="${R}" stroke-width="12" fill="none"/>`;
+  const v=e((t-12.62)/.6);if(v>0)for(const s of [-1,1])g+=`<path pathLength="1" stroke-dasharray="${v} 1" d="M${x+s*190} ${y+.1*h}C${x+s*320} ${y+.32*h} ${x+s*320} ${y+.62*h} ${x+s*180} ${y+.95*h}" stroke="${R}" stroke-width="12" fill="none"/>`}
+  else if(p0<30){const m=e((t-28.5)/.45),p=mix(P.chupin,P.pinzado,m);g+=pant(p,x,y,h);
+   const w=o((t-27.35)/.5);if(w>0)for(const s of [-1,1])for(const [d,l] of [[48,.34],[84,.25]])g+=`<path pathLength="1" stroke-dasharray="${w} 1" d="M${x+s*d} ${y+.075*h}L${x+s*(d+L(4,16,m))} ${y+l*h}" stroke="${R}" stroke-width="9" fill="none"/>`;
+   if(w>0)g+=T(x+345,y+.16*h,'pinzas',58,'m',INK,w*(1-cl((t-28.4)/.15)));
+   const f=o((t-28.55)/.3)*(1-cl((t-29.1)/.12));if(f>0)g+=`<g opacity="${f}">`+[-1,1].map(s=>flecha(x+s*225,y+.45*h,x+s*370,(t-28.55)/.35)).join('')+'</g>';
+   const v=e((t-29.16)/.35);if(v>0)for(const s of [-1,1])g+=`<path pathLength="1" stroke-dasharray="${v} 1" d="M${x+s*225} ${y+.2*h}V${y+h}" stroke="${R}" stroke-width="12" fill="none"/>`}
+  else{const m1=e((t-44.1)/.4),m2=e((t-46.24)/.7),p=mix(mix(P.recto,P.fino,m1),P.bootcut,m2);g+=pant(p,x,y,h);
+   const f=o((t-44.1)/.3)*(1-cl((t-46.0)/.2));if(f>0)g+=`<g opacity="${f}">`+[-1,1].map(s=>flecha(x+s*340,y+.33*h,x+s*175,(t-44.1)/.35)).join('')+T(x+400,y+.33*h-44,'muslo',58,'m',INK,o((t-45.18)/.25))+'</g>';
+   const f2=o((t-46.3)/.3);if(f2>0)g+=`<g opacity="${f2}">`+[-1,1].map(s=>flecha(x+s*250,y+.93*h,x+s*390,(t-46.3)/.6)).join('')+'</g>'}
   g+='</g>'}
  // --- barril a pantalla completa
  if(t>=13.3&&t<15.44){const q=o((t-13.3)/.22),x=540,m=e((t-14.2)/.34),y=L(225,470,q),h=L(640,760,q);g+=`<rect width="1080" height="${L(960,1920,q)}" fill="#efe9dd"/>`;const p=mix(P.barrel,P.barril,m);const z=1+.07*Math.sin(Math.PI*cl((t-14.2)/.55));
@@ -69,9 +80,23 @@ function draw(t){let g=DEF+(window.PRE||''),vx=0,vy=0,vs=1,clip='';
   if(m>.35){const a=cl((m-.35)/.5);if(m>.6)g+=pant({o:p.o,i:p.i.map(()=>0)},x,y,h,{fill,det:0}).replace('fill="',`opacity="${cl((m-.6)/.3)}" fill="`);g+=`<path d="M${x} ${y+.3*h}V${y+h-6}" stroke="${fill}" stroke-width="16" opacity="${a}" stroke-linecap="butt"/><g opacity="${a}" fill="none" stroke="${INK}">`;for(const f of [-.72,-.4,-.12,.16,.44,.74])g+=`<path stroke-width="4" d="M${Y.map((v,k)=>[x+f*p.o[k],y+v*h]).join('L')}"/>`;for(const v of [.1,.27,.73,.9]){let w=0;for(let k=0;k<8;k++)if(v>=Y[k]&&v<=Y[k+1])w=L(p.o[k],p.o[k+1],(v-Y[k])/(Y[k+1]-Y[k]));g+=`<path stroke="#4a4541" stroke-width="30" stroke-linecap="butt" d="M${x-w} ${y+v*h}Q${x} ${y+v*h+26} ${x+w} ${y+v*h}"/>`}g+='</g>'}g+='</g>'}
  // --- como usarlo
  const carta=(a,b,x,y,w,h,rot,inner)=>{if(t<a||t>=b)return'';const k=bk((t-a)/.3);return `<g transform="translate(${x} ${y+60*(1-k)}) rotate(${rot}) scale(${.7+.3*k})" filter="url(#car)"><svg x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" style="position:static" overflow="hidden">${inner}</svg></g>`};
- g+=plena(17.38,18.94,'yo.jpg',0,.04)+flash(17.38);
+ const FO=[[7.36,8.66,'barrel'],[17.38,18.94,'cuerpo'],[19.42,20.74,'zapa'],[20.74,21.72,'barrel2'],[21.72,23.0,'barrel3'],[24.44,25.6,'pinza'],[25.6,26.96,'pliegue'],[35.6,36.36,'zapato'],[36.36,37.26,'mocasin'],[37.26,38.1,'zapa2'],[40.24,41.0,'gris1'],[41.0,41.8,'gris2'],[41.8,42.88,'boot'],[49.82,51.1,'botas'],[52.06,53.54,'ruedo'],[61.2,61.82,'mio1'],[61.82,62.5,'mio2']];
+ let enfoto=false;for(const [a,b,f] of FO){if(t>=a&&t<b)enfoto=true;g+=plena(a,b,'ph/'+f+'.jpg',0,.04)+flash(a)}
+ for(const [a,b,c] of [[31.26,32.46,24],[32.88,34.0,64]])if(t>=a&&t<b){enfoto=true;const n=Math.min(c+Math.floor((t-a)*30+.01),c===24?62:97);g+=`<image href="vc/${String(n).padStart(3,'0')}.jpg" width="1080" height="1920"/>`}
+ const tit=(a,b,n,s,y,z)=>{if(t<a||t>=b)return'';return `<rect width="1080" height="1920" fill="#140e0a" opacity="${.16*cl((t-a)/.1)}"/><g ${SH} transform="translate(540 ${y}) scale(${.7+.3*bk((t-a)/.2)})">`+T(0,-z*.86,n,z*.5)+T(0,z*.1,s,z)+'</g>'};
+ g+=tit(7.36,8.1,'1','Barrel',760,170)+tit(24.56,25.6,'2','Pinzado',1210,170)+tit(41.9,42.88,'3','Bootcut',760,170);
+ // ruedo: marca el ancho de la botamanga
+ if(t>=52.4&&t<53.54){const q=(t-52.4)/.35;g+=flecha(180,1290,30,q,'#e23a28')+flecha(180,1290,330,q,'#e23a28')}
+ // estos modelos: vuelven las tres tarjetas, ahora con las fotos
+ if(t>=55.95&&t<57.4)['barrel','pinza','boot'].forEach((f,k)=>{const a=55.95+k*.17;if(t<a)return;const x=230+k*310;g+=`<g transform="translate(${x} 1160) rotate(${[-4,0,4][k]+Math.sin(t*2.2+k)*1.2}) scale(${bk((t-a)/.3)})" filter="url(#car)"><rect x="-134" y="-196" width="268" height="392" fill="#efe9dd"/><svg x="-122" y="-184" width="244" height="368" style="position:static" overflow="hidden"><image href="ph/${f}.jpg" x="-60" y="${[-250,-180,-240][k]}" width="364" height="647"/></svg></g>`});
+ g+=carta(58.0,59.12,540,1190,300,390,-3,`<rect width="300" height="390" fill="#efe9dd"/><g transform="translate(150 36) scale(.46)">${pant(P.chupin,0,0,700)}</g>`);
+ // cierre: guardar, enviar, baggy tachado
+ const boton=(a,b,f)=>{if(t<a||t>=b)return'';return `<g transform="translate(540 1200) scale(${bk((t-a)/.25)*(1-e((t-b+.18)/.18))})" filter="url(#car)"><circle r="120" fill="#efe9dd"/>${f(t-a)}</g>`};
+ g+=boton(62.62,64.8,u=>{const q=o((u-.32)/.18);return `<g transform="scale(${1+.14*Math.sin(Math.PI*cl((u-.32)/.3))})"><path d="M-42 -62H42V62L0 26L-42 62Z" fill="${INK}" fill-opacity="${q}" stroke="${INK}" stroke-width="11"/></g>`});
+ g+=boton(64.88,65.72,u=>{const q=e((u-.42)/.5);return `<g transform="translate(${q*700} ${-q*430})" opacity="${1-cl((q-.75)/.25)}"><path d="M-62 -8L64 -58L18 66L-6 16Z M-6 16L64 -58" fill="${CR}" stroke="${INK}" stroke-width="11"/></g>`});
+ if(t>=67.2){const c=540;g+=`<g ${SH} transform="translate(540 1200) scale(${bk((t-67.2)/.2)})">`+T(0,0,'Baggys',150)+'</g>';const z=e((t-67.5)/.3);if(z>0)g+=`<path d="M300 1160C400 1140 660 1172 780 1142" pathLength="1" stroke-dasharray="${z} 1" stroke="#e23a28" stroke-width="18" fill="none"/>`}
  // --- subtitulos
- for(const [a,b,s] of SUB)if(t>=a&&t<b){const osc=t>=13.3&&t<15.44,foto=t>=17.38&&t<18.94,y=partido?1490:osc?1410:foto?1190:1450,k=.92+.08*o((t-a)/.1);g+=`<g ${osc?'':SH} transform="translate(540 ${y}) scale(${k})">`+T(0,0,s,76,'s',osc?INK:'#fff')+'</g>'}
+ for(const [a,b,s] of SUB)if(t>=a&&t<b){const osc=t>=13.3&&t<15.44,y=partido?1490:osc?1410:1450,k=.92+.08*o((t-a)/.1);g+=`<g ${osc?'':SH} transform="translate(540 ${y}) scale(${k})">`+T(0,0,s,76,'s',osc?INK:'#fff')+'</g>'}
  $('s').innerHTML=g}
 let BX=[80,430];window.medir=()=>{const s=$('s');s.innerHTML=T(540,1100,'Baggy no va más',104);const q=s.querySelector('text'),e=q.getExtentOfChar(0),f=q.getExtentOfChar(4);BX=[e.x,f.x+f.width];return BX};window.cuadro=async n=>{const f=$('f');f.src='fr3/'+String(n).padStart(4,'0')+'.jpg';await f.decode();draw(n/30+.0001);await Promise.all([...document.querySelectorAll('image')].map(i=>{const m=new Image;m.src=i.getAttribute('href');return m.decode()}))};
 </script>
