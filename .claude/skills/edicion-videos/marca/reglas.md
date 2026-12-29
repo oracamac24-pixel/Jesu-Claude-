@@ -100,3 +100,6 @@ Estas reglas son aparte de las del top 3.
 - El texto largo no le gustó ("sé más lineal, iría directo a la promo y listo"): para marcas, promo primero, sin listar prendas.
 - Música: pidió navideña estilo Sinatra, muy por debajo de la voz. v1 usa provisoria "I Knew a Guy" (Kevin MacLeod, CC BY 3.0, exige crédito). La elegida es "O Christmas Tree" de Airmen of Note (Wikimedia, bloqueaba la descarga). Nivel: unos 20 dB bajo la voz.
 - v1 (FALTA SU RESPUESTA): 22,4 s, 19 tomas atadas a lo que dice, cierre "Feliz 2027". Archivos en `formatos/village-fin-de-ano/`.
+- Correcciones a la v1: la música no se oía; la voz acelerada y con finales de palabra cortados; la voz arranca con el video y sin silencios; subtítulos minimalistas en el medio, sin marco, letra no tan grande; tomas mejor elegidas ("bien de mierda").
+- Lecciones: medir la música por encima de 300 Hz (los celulares no dan graves) y dejarla unos 14 dB bajo la voz. Avisar enseguida si el audio recibido ya viene cortado. En tomas de producto: prenda colgada con el nombre visible y acercamiento real; nada de estantes con reflejos, percheros amontonados ni prendas lavadas.
+- v2 (FALTA SU RESPUESTA): voz al 90 %, música "We Wish You a Merry Christmas" (United States Marine Band, dominio público en EE.UU.). El audio original trae sílabas finales perdidas ("cada u", "acompañarno"): se le pidió otro.
