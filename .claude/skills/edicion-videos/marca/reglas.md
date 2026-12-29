@@ -118,3 +118,7 @@ Estas reglas son aparte de las del top 3.
 - Correcciones a la v6: la música "no está tan mal" (se queda "Art of the Groove"); las tomas no: muchas perchas en vez de mostrador, mal estabilizadas, "mala elección de frame".
 - Lección: NO acelerar crudos en mano (multiplica el temblor). Usar solo los tramos donde la cámara está quieta (`g.py` los mide), a velocidad 1 o menos, y fijar la toma (`rend7.py`). Con crudos 4K se pueden sacar primeros planos sin perder nitidez.
 - v7 (FALTA SU RESPUESTA): 23 tomas, todo mostrador y estantes con ropa doblada, más dos de Jesu; sin zoom de golpe; cierre sobre la etiqueta de Village.
+- Correcciones a la v7: la selección "no está tan mal", pero el plano temblaba (el original NO tiembla), algunas tomas mostraban la esquina de la mesa sin contexto (se tiene que ver la ropa) y se veía polvo.
+- Lección (REEMPLAZA la de v7 sobre fijar tomas): NO estabilizar ni fijar los crudos de Jesu; mi fijado metía 3 a 6 veces más temblor. Usar su cámara tal cual, 1 de cada 3 cuadros exactos (crudos a 100 cps -> 30), sin zoom digital. `temb.py` compara contra el original.
+- Polvo: evitar estantes de vidrio (9829, 9830, 9831) y la camisa negra (9830), que tiene pelusa.
+- v8 (FALTA SU RESPUESTA): 23 tomas, solo mesa de ropa doblada, encuadre lleno de prendas, 3 apariciones de Jesu.
