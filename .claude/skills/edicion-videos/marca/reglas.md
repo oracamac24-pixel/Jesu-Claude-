@@ -115,3 +115,6 @@ Estas reglas son aparte de las del top 3.
 - Big band real de dominio público: Airmen of Note en Wikimedia Commons (`v5/com2.json`, ej. "Sheridan Square"). El 29/12/2026 el sitio pedía esperar 10 min por descarga y no llegó a bajar.
 - Correcciones a la v5: "se escucha muy robótico y la música es muy mala". Lección: NO estirar la voz (rubberband) y NO usar música hecha con instrumentos de computadora (Kevin MacLeod); solo grabaciones de músicos reales.
 - v6 (FALTA SU RESPUESTA): voz a velocidad natural, sin estirar; "Art of the Groove" (Rob Walker con Brent Jensen, CC BY 4.0, exige crédito), saxo real, final real de la banda sobre "Feliz 2027"; 26 tomas únicas, cortes en los golpes.
+- Correcciones a la v6: la música "no está tan mal" (se queda "Art of the Groove"); las tomas no: muchas perchas en vez de mostrador, mal estabilizadas, "mala elección de frame".
+- Lección: NO acelerar crudos en mano (multiplica el temblor). Usar solo los tramos donde la cámara está quieta (`g.py` los mide), a velocidad 1 o menos, y fijar la toma (`rend7.py`). Con crudos 4K se pueden sacar primeros planos sin perder nitidez.
+- v7 (FALTA SU RESPUESTA): 23 tomas, todo mostrador y estantes con ropa doblada, más dos de Jesu; sin zoom de golpe; cierre sobre la etiqueta de Village.
