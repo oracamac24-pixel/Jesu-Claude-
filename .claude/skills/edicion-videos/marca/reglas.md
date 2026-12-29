@@ -109,3 +109,7 @@ Estas reglas son aparte de las del top 3.
 - Correcciones a la v3: la letra sigue sin gustar (va a pasar una de las que usa cuando edita); las tomas duraban mucho, quiere cambios mucho más rápidos y con el sonido; más mostrador y menos prendas individuales; en una toma se cruzaba una persona (9828, entre 3,1 y 4,2 s del crudo: NO usar ese tramo).
 - Lección: revisar el video terminado ENTERO (un cuadro de cada 4), no solo el principio y el final de cada toma.
 - v4 (FALTA SU RESPUESTA): 33 tomas de 0,7 s de promedio, cortes en el pulso, mayoría mostrador, estantes y percheros. Entregada sin texto, a la espera de la letra.
+- Correcciones a la v4: tomas mucho mejor elegidas, pero se repetían: NO repetir tomas. La música "no tiene nada que ver"; tiene que acompañar SÍ O SÍ el timing de los cortes.
+- Letras favoritas de CapCut: Mighty, Clásico, Classic, ArtDeco, SymphonyPro, Rousie, Ugly Dave, Rubik, Glifta, Optima, Tooth Nail, Leftover, Peaceful Script, Blithe, Prosecco, Poffen, Indivisible, Integral-EB, Clostan-Bd, Kabel, Montserrat.
+- v5 (FALTA SU RESPUESTA): "Private Eye" (Kevin MacLeod, CC BY 3.0, exige crédito), un corte cada dos pulsos, 25 tomas únicas, zoom corto en cada golpe, Montserrat Bold 52 px. El golpe final del tema cierra el video.
+- Big band real de dominio público: Airmen of Note en Wikimedia Commons (`v5/com2.json`, ej. "Sheridan Square"). El 29/12/2026 el sitio pedía esperar 10 min por descarga y no llegó a bajar.
