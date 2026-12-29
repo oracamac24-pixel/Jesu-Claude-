@@ -90,3 +90,10 @@ Estas reglas son aparte de las del top 3.
 - Lección: en casa cada toma tenía otro tono de pared (lila o verde) y otro brillo. Igualar siempre la pared toma por toma antes de dar el color (`ajuste` en v4/render.py). No poner seguidas tomas de la cúpula con luces de distinto color.
 - v4 (FALTA SU RESPUESTA): curva suave (`film2.py`), 3 flashes en los cambios de lugar, barridos, acercamientos y rampas de velocidad, título "Cinematic Vlog" (dictó "blog"; se le avisó). Sin flash cerca de su novia.
 - 2026-12-29: cinematic v4: "de nuevo mejoró, pero le siguen faltando cosas". Queda en STAND-BY a su pedido.
+
+## Village Polo Club: mensaje de fin de año (2026-12-29, EN CURSO)
+- Pedido: un video como el de Navidad que ya hizo, pero de fin de año, alternando esas tomas con otras de la carpeta "Village Polo club" de Drive. La voz la graba Jesu.
+- Referencia (`copy_….mov`): vertical 1080x1920, 39,8 s, voz en off de 30 s y cola con música, 30 tomas de producto, casi todas de 1,1 s, sin texto en pantalla. Jesu aparece del 10 al 13 con chomba roja y marrón.
+- Crudos: 26 clips verticales 4K a 100 fps. Los de Jesu y la chomba naranja no están: solo dentro de la referencia.
+- Promos vistas ese día en la web: packs, 3 cuotas sin interés, envío gratis desde $100.000.
+- Falta: su voz grabada.
