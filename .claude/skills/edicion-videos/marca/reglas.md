@@ -69,4 +69,7 @@ Estas reglas son aparte de las del top 3.
 - Referencias que pasó: apertura con ráfaga rápida en blanco y negro, cortes de 0,3 a 1 s, detalles, arquitectura desde abajo, carteles de calle, título grande y cierre calmo con el nombre.
 - Criterio propio, FALTA QUE LO CONFIRME: su mejor ángulo es tres cuartos, mentón apenas arriba, pelo suelto a la vista. Evitar la cámara muy pegada (deforma) y los cuadros con los ojos entrecerrados.
 - No usar cámara lenta inventada cuando hay una mano moviéndose: deja fantasma.
-- 2026-12-29: primera versión de "Galerías Pacífico" (16,5 s) con música propia a 94,6 bpm, donde un pulso son 19 cuadros exactos. FALTA APROBAR. Código en `formatos/cinematic/` (tiempos y rutas de ese video). Muestras libres CC0: npm `supersonic-scsynth-samples` y `@fastmotion/sfx`.
+- 2026-12-29: primera versión de "Galerías Pacífico" RECHAZADA entera: "es lo peor que vi". Falló el color (brillante, saturado, afilado, con halo), los sonidos agregados sin contexto, la música inventada y la falta de una línea (ráfaga, tomas repetidas, saltos en el tiempo). No repetir nada de eso.
+- Antes de editar, medir las referencias (luz, color, cortes) y comparar al lado. Las suyas son oscuras (luz media cerca de 0,30), casi sin blancos puros, sombras apenas verdosas, luces crema, edificios ocre y cielo turquesa.
+- La historia sigue una sola línea, en el orden en que grabó, sin repetir tomas. Sin efectos de sonido salvo que los pida.
+- Segunda versión (13 s) con ese criterio y el audio de su primera referencia como guía. FALTA APROBAR. Código en `formatos/cinematic/` (`color2.py` usa funciones de `color.py`; tiempos y rutas de ese video).
