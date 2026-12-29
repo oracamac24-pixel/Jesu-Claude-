@@ -122,3 +122,7 @@ Estas reglas son aparte de las del top 3.
 - Lección (REEMPLAZA la de v7 sobre fijar tomas): NO estabilizar ni fijar los crudos de Jesu; mi fijado metía 3 a 6 veces más temblor. Usar su cámara tal cual, 1 de cada 3 cuadros exactos (crudos a 100 cps -> 30), sin zoom digital. `temb.py` compara contra el original.
 - Polvo: evitar estantes de vidrio (9829, 9830, 9831) y la camisa negra (9830), que tiene pelusa.
 - v8 (FALTA SU RESPUESTA): 23 tomas, solo mesa de ropa doblada, encuadre lleno de prendas, 3 apariciones de Jesu.
+- Correcciones a la v8: "acompañarnos" sonaba sin la "s" (en la grabación se la comió); la toma del pantalón con el suéter (9823) repetida le pareció horrible: PROHIBIDA; no repetir tomas, usar todo el producto distinto y mezclarlo.
+- Cómo leer sus pedidos: "menos X" es bajar la proporción, no eliminar, hasta que lo confirme. "No la uses más" sí es definitivo.
+- Lección: hacer la lista de la prenda principal de cada toma y que ninguna aparezca dos veces, tampoco desde otro ángulo. Si falta una "s", se puede completar con una "s" propia de la misma grabación (`ese.py`).
+- v9 (FALTA SU RESPUESTA): 23 tomas, una prenda principal distinta en cada una, mezcla de mesa, estante, percha y perchero.
