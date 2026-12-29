@@ -22,21 +22,14 @@ N=[ # segundo, efecto, nivel (dB pico), duracion maxima, que pasa
 (17.39,'mechanical-shutter-heavy',-10,None,'cuerpo','sync'),
 (19.43,'mechanical-shutter-heavy',-10,None,'zapas bajas','sync'),
 (21.73,'mechanical-shutter-light',-12,None,'duo a','sync'),
-(22.47,'mechanical-shutter-light',-12,None,'duo b','sync'),
 (24.45,'mechanical-shutter-heavy',-10,None,'pinzado','sync'),
-(29.91,'mechanical-shutter-light',-12,None,'pinzado 2','sync'),
 (36.37,'mechanical-shutter-heavy',-10,None,'mocasin','sync'),
-(37.27,'mechanical-shutter-heavy',-10,None,'zapa','sync'),
 (41.01,'mechanical-shutter-light',-12,None,'duo a','sync'),
-(41.41,'mechanical-shutter-light',-12,None,'duo b','sync'),
 (41.81,'mechanical-shutter-heavy',-10,None,'bootcut','sync'),
-(47.71,'mechanical-shutter-light',-12,None,'ancho','sync'),
 (49.55,'mechanical-shutter-heavy',-10,None,'botas','sync'),
 (61.21,'mechanical-shutter-light',-12,None,'g1','sync'),
-(61.46,'mechanical-shutter-light',-12,None,'g2','sync'),
 (61.83,'mechanical-shutter-light',-12,None,'g3','sync'),
-(62.08,'mechanical-shutter-light',-12,None,'g4','sync'),
-(32.89,'foley-fabric-slide',-15,.6,'video look','ini'),(18.21,'mechanical-shutter-light',-12,None,'duo b','sync'),(35.61,'foley-fabric-slide',-15,.6,'video ascensor','ini'),(33.75,'foley-fabric-touch',-16,None,'cambia de toma','sync'),(52.07,'foley-fabric-slide',-14,.8,'video botamanga','ini'),
+(32.89,'foley-fabric-slide',-15,.6,'video look','ini'),(18.21,'mechanical-shutter-light',-12,None,'duo b','sync'),(35.61,'foley-fabric-slide',-15,.6,'video ascensor','ini'),(29.91,'foley-fabric-slide',-15,.6,'video plantas','ini'),(30.63,'foley-fabric-touch',-16,None,'cambia de toma','sync'),(33.75,'foley-fabric-touch',-16,None,'cambia de toma','sync'),(52.07,'foley-fabric-slide',-14,.8,'video botamanga','ini'),
 ]+{'A':[(4.19,'impact-medium-firm',-8,None,'sello 2027','sync')],'B':[(4.24,'boom-hit-medium',-9,None,'sube 2027','sync')],'C':[(3.8,'data-tick',-12,None,'2025','sync'),(4.01,'data-tick',-12,None,'2026','sync'),(4.29,'data-number-land',-9,None,'2027','ini')]}[sys.argv[1]]
 x=np.zeros(int(DUR*SR)+SR)
 for t,i,db,mx,que,modo in N:
@@ -47,4 +40,4 @@ for t,i,db,mx,que,modo in N:
     if mx: s=s[:int(mx*SR)].copy(); k=int(.05*SR); s[-k:]*=np.linspace(1,0,k)
     s=s/abs(s).max()*10**(db/20);a=max(0,int(t*SR)-off);x[a:a+len(s)]+=s
     print(f'{t:6.2f} {que:22s} {i} pico a {(a+np.argmax(abs(s)))/SR-t:+.3f}s')
-w=wave.open('fx7'+sys.argv[1]+'.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x[:int(DUR*SR)],-1,1)*32767).astype('<i2').tobytes());w.close()
+w=wave.open('fx8'+sys.argv[1]+'.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x[:int(DUR*SR)],-1,1)*32767).astype('<i2').tobytes());w.close()
