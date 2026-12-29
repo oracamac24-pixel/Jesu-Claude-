@@ -12,9 +12,7 @@ N=[ # segundo, efecto, nivel (dB pico), duracion maxima, que pasa
 (12.64,'writing-marker-draw',-17,.6,'dibuja la curva','ini'),
 (14.37,'impact-medium-firm',-9,None,'aparece el barril','sync'),(14.52,'foley-wood-touch',-13,None,'madera','sync'),
 (17.39,'mechanical-shutter-heavy',-9,None,'tu foto','sync'),
-(19.43,'foley-card-touch',-12,None,'tarjeta de las zapas','sync'),
-(20.86,'foley-paper-touch',-14,None,'tarjeta de proporcion','ini'),
-(21.23,'writing-marker-tick',-17,None,'flechas arriba','ini'),(21.84,'transform-stretch',-19,.5,'flechas abajo','ini')]
+]
 x=np.zeros(int(DUR*SR)+SR)
 for t,i,db,mx,que,modo in N:
     s=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',K+C[i]['file'],'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,'f4').astype(float)
@@ -24,4 +22,4 @@ for t,i,db,mx,que,modo in N:
     if mx: s=s[:int(mx*SR)].copy(); k=int(.05*SR); s[-k:]*=np.linspace(1,0,k)
     s=s/abs(s).max()*10**(db/20);a=max(0,int(t*SR)-off);x[a:a+len(s)]+=s
     print(f'{t:6.2f} {que:22s} {i} pico a {(a+np.argmax(abs(s)))/SR-t:+.3f}s')
-w=wave.open('fx2.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x[:int(DUR*SR)],-1,1)*32767).astype('<i2').tobytes());w.close()
+w=wave.open('fx3.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x[:int(DUR*SR)],-1,1)*32767).astype('<i2').tobytes());w.close()

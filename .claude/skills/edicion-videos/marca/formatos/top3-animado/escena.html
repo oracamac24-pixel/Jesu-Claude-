@@ -1,9 +1,9 @@
 <meta charset=utf8><style>
-@font-face{font-family:IT;src:url(../let/inter-tight/package/files/inter-tight-latin-900-normal.woff2)}
-@font-face{font-family:IM;src:url(../let/inter-tight/package/files/inter-tight-latin-800-normal.woff2)}
+@font-face{font-family:IT;src:url(../let/inter-tight/package/files/inter-tight-latin-700-normal.woff2)}
+@font-face{font-family:IM;src:url(../let/inter-tight/package/files/inter-tight-latin-600-normal.woff2)}
 body{margin:0;background:#000}#c{width:1080px;height:1920px;position:relative;overflow:hidden}
 #v,#v img{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}#vc{position:absolute;inset:0;overflow:hidden}
-svg{position:absolute;left:0;top:0}text{font-family:IT;text-anchor:middle;letter-spacing:-.05em;word-spacing:.04em}.m{font-family:IM;letter-spacing:-.03em}.s{font-family:IT}
+svg{position:absolute;left:0;top:0}text{font-family:IT;text-anchor:middle;letter-spacing:-.065em;word-spacing:.09em}.m{font-family:IM;letter-spacing:-.03em}.s{font-family:IT}
 </style><div id=c><div id=vc><div id=v><img id=f></div></div><svg id=s width=1080 height=1920 viewBox="0 0 1080 1920" stroke-linejoin=round stroke-linecap=round></svg></div>
 <script src="cara.js"></script><script>const INK='#2b2622',R='#8a2a2a',CR='#fbf8f1';
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),e=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},o=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x);return 1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2)},L=(a,b,t)=>a+(b-a)*t;
@@ -25,10 +25,10 @@ function pant(p,x,y,h,op={}){const pt=s=>Y.map((v,k)=>[x+s*p.o[k],y+v*h]);const 
 const flecha=(x1,y,x2,t,c=R)=>{const x=L(x1,x2,o(t)),s=Math.sign(x2-x1);return t<=0?'':`<path d="M${x1} ${y}H${x}M${x-s*24} ${y-20}L${x} ${y}L${x-s*24} ${y+20}" fill="none" stroke="${c}" stroke-width="9"/>`};
 const txt=(x,y,s,t,z=1,c='')=>t<=0?'':`<text x="${x}" y="${y+30*(1-o(t))}" font-size="${z}" opacity="${o(t)}" class="${c}">${s}</text>`;
 
-const $=i=>document.getElementById(i),SH='filter="url(#sh)"';
-const DEF=`<defs><filter id="sh" x="-20%" y="-40%" width="140%" height="190%"><feDropShadow dx="0" dy="3" stdDeviation="9" flood-color="#000" flood-opacity=".6"/></filter><filter id="car" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000" flood-opacity=".38"/></filter><radialGradient id="g"><stop offset="0" stop-color="#140e0a" stop-opacity=".62"/><stop offset="1" stop-color="#140e0a" stop-opacity="0"/></radialGradient></defs>`;
+const $=i=>document.getElementById(i),SH='filter="url(#re)"';
+const DEF=`<defs><filter id="sh" x="-20%" y="-40%" width="140%" height="190%"><feDropShadow dx="0" dy="3" stdDeviation="9" flood-color="#000" flood-opacity=".6"/></filter><filter id="re" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="1.6" flood-color="#140e0a" flood-opacity=".5"/></filter><filter id="car" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000" flood-opacity=".38"/></filter><radialGradient id="g"><stop offset="0" stop-color="#140e0a" stop-opacity=".62"/><stop offset="1" stop-color="#140e0a" stop-opacity="0"/></radialGradient></defs>`;
 const T=(x,y,s,z,c='',col='#fff',op=1,ex='')=>`<text x="${x}" y="${y}" font-size="${z}" class="${c}" fill="${col}" opacity="${op}" ${ex}>${s}</text>`;
-const go=(y,rx,ry,op=1)=>`<ellipse cx="540" cy="${y}" rx="${rx}" ry="${ry}" fill="url(#g)" opacity="${op}"/>`;
+const go=()=>'';
 const SUB=[[5.07, 5.38, "En primer"], [5.38, 5.58, "lugar"], [5.58, 5.88, "te voy"], [5.88, 6.36, "a recomendar"], [6.36, 6.84, "el corte"], [6.84, 7.36, "de pantalón"], [8.1, 8.42, "Tiende"], [8.42, 8.58, "a ser"], [8.58, 8.82, "un poco"], [8.82, 9.36, "más ancho"], [9.36, 9.64, "en todo"], [9.64, 9.94, "lo que es"], [9.94, 10.26, "la zona"], [10.26, 10.54, "de la"], [10.54, 10.96, "cadera"], [10.96, 11.2, "y la"], [11.2, 11.62, "rodilla"], [11.62, 11.94, "y con"], [11.94, 12.34, "la pierna"], [12.34, 12.62, "un poco"], [12.62, 13.36, "más ovalada"], [13.36, 13.8, "imitando"], [13.8, 14.24, "la forma"], [14.24, 14.48, "de un"], [14.48, 14.86, "barril"], [14.86, 15.12, "Para mí"], [15.12, 15.44, "la forma"], [15.44, 15.94, "correcta"], [15.94, 16.48, "de usarlo"], [16.48, 16.94, "es con"], [16.94, 17.38, "una parte"], [17.38, 17.82, "de arriba"], [17.82, 18.2, "un poco"], [18.2, 18.6, "más al"], [18.6, 18.94, "cuerpo"], [18.94, 19.42, "y unas"], [19.42, 19.74, "zapas"], [19.74, 20.08, "un poco"], [20.08, 20.74, "más bajas"], [20.74, 21.22, "para poder"], [21.22, 21.72, "aprovechar"], [21.72, 22.46, "la proporción"], [22.46, 23.4, "del pantalón"]];
 function zapa(x,y,k,q){ // zapatilla baja, dibujo propio
  return `<g transform="translate(${x} ${y}) scale(${k})" stroke="${INK}" stroke-width="8" fill="${CR}"><path d="M-250 70C-262 10-262-60-240-112C-215-92-160-88-118-110C-90-60-30-22 60-2C150 14 236 22 250 72Z"/><path fill="#fff" d="M-258 66H252C268 66 272 116 250 118H-244C-268 118-272 66-258 66Z"/><path fill="none" stroke-width="6" d="M-240-112C-248-60-236-10-196 66M250 72C200 34 150 36 118 66M-118-110C-128-60-90 0-60 20C-20 44 60 40 112 40"/><g stroke-width="9" opacity="${q}"><path d="M-104-70L-58-96M-72-40L-24-70M-34-16L14-46M10 0L56-28"/></g></g>`}
@@ -43,16 +43,18 @@ function draw(t){let g=DEF+(window.PRE||''),vx=0,vy=0,vs=1,clip='';
  else if(partido){vs=1.3;const q=CARA[Math.floor(t*30)]||CARA[399],c=[Math.min(0,Math.max(-324,540-q[0]*1.3)),Math.min(390,1215-q[1]*1.3)];const k=t<9.02?o((t-8.66)/.35):1;vx=c[0];vy=L(-150,c[1],k);clip=`inset(${960*k}px 0 0 0)`}
  else if(t<15.44){vs=1}
  else if(t<16.9){vs=1.12;vx=-110;vy=-190}
- else if(t<23.4){vs=1.2;vx=-190;vy=-320}
+ else if(t<19.42){vs=1.12;vx=-110;vy=-190}
+ else if(t<20.8){vs=1.34;vx=-300;vy=-400}
+ else if(t<23.4){vs=1.12;vx=-110;vy=-190}
  $('v').style.transform=`translate(${vx}px,${vy}px) scale(${vs})`;$('vc').style.clipPath=clip;
  // --- gancho
- if(t<1.37){const q=o(t/.12+.5);g+=go(1060,760,300)+`<g ${SH}>`+T(540,1100,'Baggy no va más',126,'','#fff',q)+'</g>';const r=e((t-.72)/.3);if(r>0)g+=`<path d="M${BX[0]-14} 1068C${BX[0]+90} 1050 ${BX[1]-110} 1076 ${BX[1]+14} 1054" pathLength="1" stroke-dasharray="${r} 1" stroke="#e23a28" stroke-width="20" fill="none"/>`}
- else if(t<5.07){const q=o((t-1.37)/.2);g+=go(1070,760,250)+`<g ${SH}>`+T(540,1065+20*(1-q),'Top 3 pantalones',132,'','#fff',q)+T(540,1133,'para usar en este 2027',50,'m','#fff',o((t-3.4)/.25))+'</g>';
+ if(t<1.37){const q=o(t/.12+.5);g+=go(1060,760,300)+`<g ${SH}>`+T(540,1100,'Baggy no va más',104,'','#fff',q)+'</g>';const r=e((t-.72)/.3);if(r>0)g+=`<path d="M${BX[0]-14} 1076C${BX[0]+90} 1062 ${BX[1]-90} 1082 ${BX[1]+14} 1064" pathLength="1" stroke-dasharray="${r} 1" stroke="#e23a28" stroke-width="14" fill="none"/>`}
+ else if(t<5.07){const q=o((t-1.37)/.2);g+=go(1070,760,250)+`<g ${SH}>`+T(540,1065+20*(1-q),'Top 3 pantalones',104,'','#fff',q)+T(540,1133,'para usar en este 2027',44,'m','#fff',o((t-3.4)/.25))+'</g>';
   [1,2,3].forEach((n,k)=>{const b=bk((t-1.95-k*.2)/.35);if(t<1.95+k*.2)return;const x=230+k*310;g+=`<g transform="translate(${x} 1345) rotate(${[-4,0,4][k]+Math.sin(t*2.2+k)*1.2}) scale(${b})" filter="url(#car)"><rect x="-128" y="-165" width="256" height="330" fill="#efe9dd"/><g opacity=".16" transform="translate(0 -105) scale(.3)">${pant(P.recto,0,0,700,{fill:INK,det:0})}</g>${T(0,45,'?',150,'',R)}${T(-92,-108,n,56,'',INK)}</g>`})}
  // --- fotos a pantalla completa, entran de golpe con un destello
  const plena=(a,b,src,dx=0,z=.05)=>{if(t<a||t>=b)return'';const u=t-a,s=1+.10*(1-o(u/.18))+z*u;return `<g transform="translate(540 960) scale(${s}) translate(-540 -960)"><image href="${src}" x="${dx}" y="0" width="${1080-2*dx}" height="1920" preserveAspectRatio="xMidYMid slice"/></g>`};
  const flash=a=>{const u=t-a;return u>=0&&u<.1?`<rect width="1080" height="1920" fill="#fff" opacity="${.75*(1-u/.1)}"/>`:''};
- if(t>=7.36&&t<8.10)g+=go(1130,760,330)+`<g ${SH} transform="translate(540 1130) scale(${bk((t-7.36)/.22)})">`+T(0,-120,'1',130)+T(0,95,'Barrel',240)+'</g>';
+ if(t>=7.36&&t<8.10)g+=go(1130,760,330)+`<g ${SH} transform="translate(540 1130) scale(${bk((t-7.36)/.22)})">`+T(0,-95,'1',84)+T(0,60,'Barrel',170)+'</g>';
  // --- panel partido
  if(partido){const k=t<9.02?o((t-8.66)/.35):1,x=540,y=225,h=640;g+=`<g transform="translate(0 ${-960*(1-k)})"><rect width="1080" height="960" fill="#efe9dd"/>`;
   const m=e((t-8.86)/.5);const pul=1+.03*Math.sin(Math.PI*cl((t-12.62)/.6));g+=`<g transform="translate(${x} ${y+h/2}) scale(${pul}) translate(${-x} ${-y-h/2})">`+pant(mix(P.recto,P.barrel,m),x,y,h)+'</g>';
@@ -68,13 +70,8 @@ function draw(t){let g=DEF+(window.PRE||''),vx=0,vy=0,vs=1,clip='';
  // --- como usarlo
  const carta=(a,b,x,y,w,h,rot,inner)=>{if(t<a||t>=b)return'';const k=bk((t-a)/.3);return `<g transform="translate(${x} ${y+60*(1-k)}) rotate(${rot}) scale(${.7+.3*k})" filter="url(#car)"><svg x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" style="position:static" overflow="hidden">${inner}</svg></g>`};
  g+=plena(17.38,18.94,'yo.jpg',0,.04)+flash(17.38);
- g+=carta(19.42,20.80,540,1085,660,490,2,`<rect width="660" height="490" fill="#efe9dd"/>${zapa(330,240,1.05,1)}`);
- if(t>=20.85){const k=bk((t-20.85)/.35),x=540;const a=o((t-21.22)/.3),b=o((t-21.82)/.4);g+=`<g transform="translate(${x} 1040) scale(${.7+.3*k})" filter="url(#car)"><rect x="-290" y="-310" width="580" height="620" fill="#efe9dd"/>`;
-  g+=`<path d="M-44-280C-20-262 20-262 44-280L104-256L150-140L104-122L88-168C80-130 78-90 82-62H-82C-78-90-80-130-88-168L-104-122L-150-140L-104-256Z" fill="${INK}" stroke="${INK}" stroke-width="5"/>`+pant(P.barrel,0,-140,490,{}).replace('stroke-width="8"','stroke-width="13"').replace(/^/,'<g transform="translate(0 7) scale(.62)">')+'</g>';
-  g+=`<g transform="translate(-62 256) scale(.21)">${zapa(0,0,1,0)}</g><g transform="translate(62 256) scale(-.21 .21)">${zapa(0,0,1,0)}</g>`.replaceAll('stroke-width="8"','stroke-width="22"');
-  g+=`<g opacity="${a}">${[-1,1].map(s=>flecha(s*272,-105,s*168,(t-21.22)/.3)).join('')}</g><g opacity="${b}">${[-1,1].map(s=>flecha(s*165,40,s*265,(t-21.82)/.4)).join('')}</g></g>`}
  // --- subtitulos
- for(const [a,b,s] of SUB)if(t>=a&&t<b){const osc=t>=13.3&&t<15.44,y=partido?1510:osc?1430:1475,k=.86+.14*bk((t-a)/.13);if(!osc)g+=go(y-28,560,150,.75);g+=`<g ${osc?'':SH} transform="translate(540 ${y}) scale(${k})">`+T(0,0,s,108,'s',osc?INK:'#fff')+'</g>'}
+ for(const [a,b,s] of SUB)if(t>=a&&t<b){const osc=t>=13.3&&t<15.44,foto=t>=17.38&&t<18.94,y=partido?1490:osc?1410:foto?1190:1450,k=.92+.08*o((t-a)/.1);g+=`<g ${osc?'':SH} transform="translate(540 ${y}) scale(${k})">`+T(0,0,s,76,'s',osc?INK:'#fff')+'</g>'}
  $('s').innerHTML=g}
-let BX=[80,430];window.medir=()=>{const s=$('s');s.innerHTML=T(540,1100,'Baggy no va más',126);const q=s.querySelector('text'),e=q.getExtentOfChar(0),f=q.getExtentOfChar(4);BX=[e.x,f.x+f.width];return BX};window.cuadro=async n=>{const f=$('f');f.src='fr/'+String(n).padStart(4,'0')+'.jpg';await f.decode();draw(n/30+.0001);await Promise.all([...document.querySelectorAll('image')].map(i=>{const m=new Image;m.src=i.getAttribute('href');return m.decode()}))};
+let BX=[80,430];window.medir=()=>{const s=$('s');s.innerHTML=T(540,1100,'Baggy no va más',104);const q=s.querySelector('text'),e=q.getExtentOfChar(0),f=q.getExtentOfChar(4);BX=[e.x,f.x+f.width];return BX};window.cuadro=async n=>{const f=$('f');f.src='fr3/'+String(n).padStart(4,'0')+'.jpg';await f.decode();draw(n/30+.0001);await Promise.all([...document.querySelectorAll('image')].map(i=>{const m=new Image;m.src=i.getAttribute('href');return m.decode()}))};
 </script>
