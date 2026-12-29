@@ -77,3 +77,5 @@ Estas reglas son aparte de las del top 3.
 - El criterio del "tres cuartos" para su mejor ángulo queda descartado: elige sus tomas en una hoja numerada.
 - En la carpeta de Drive había solo 8 clips (numerados del 0161 al 0244), ninguno vistiéndose. Antes de editar, contar los clips y avisar si faltan. Drive pagina de a 5: seguir hasta la última página.
 - Orden de trabajo propuesto: 1) todas las tomas, 2) hoja numerada para que elija dónde se ve bien, 3) color aprobado en fotos quietas, 4) recién ahí el video.
+- 2026-12-29: subió el resto: 80 tomas distintas (0150 a 0247, casi todas duplicadas en Drive), 16 minutos en 4K. Hay de todo: vistiéndose (0150 a 0163), perfume (0166, 0167), barbería (0171), caminata (0172 a 0202), entrada a Galerías (0203), encuentro con su acompañante (0211, 0216), coro (0221 a 0237), brindis (0241), árbol (0245, 0246), cierre de a dos (0247).
+- Le mandé 48 momentos numerados con color natural. FALTA QUE ELIJA. El número de cada uno está en `formatos/cinematic/elegir.json` (toma y segundo).
