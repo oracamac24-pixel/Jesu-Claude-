@@ -106,3 +106,6 @@ Estas reglas son aparte de las del top 3.
 - Correcciones a la v2: subtítulo demasiado grande, quiere UNA PALABRA por vez en vez de frases; música menos navideña, "más tipo neoyorquino, más Frank Sinatra". De las tomas nuevas no se quejó.
 - v3 (FALTA SU RESPUESTA): audio nuevo completo, silencios sacados sin tocar palabras (`voz.py`), voz al 95 %, subtítulo de 50 px palabra por palabra, música "Off to Osaka" (Kevin MacLeod, CC BY 3.0: exige crédito en la descripción), cortes en el pulso.
 - Para elegir música sin poder oírla: `elegir_musica.py` puntúa cada tema contra una descripción en palabras (modelo CLAP).
+- Correcciones a la v3: la letra sigue sin gustar (va a pasar una de las que usa cuando edita); las tomas duraban mucho, quiere cambios mucho más rápidos y con el sonido; más mostrador y menos prendas individuales; en una toma se cruzaba una persona (9828, entre 3,1 y 4,2 s del crudo: NO usar ese tramo).
+- Lección: revisar el video terminado ENTERO (un cuadro de cada 4), no solo el principio y el final de cada toma.
+- v4 (FALTA SU RESPUESTA): 33 tomas de 0,7 s de promedio, cortes en el pulso, mayoría mostrador, estantes y percheros. Entregada sin texto, a la espera de la letra.
