@@ -82,3 +82,5 @@ Estas reglas son aparte de las del top 3.
 - Color, en sus palabras: "que se vea cinemático, no saturado… que se vea natural… de calidad". El color de las hojas numeradas también fue RECHAZADO (gris, plano).
 - Propuesta nueva: `formatos/cinematic/film.py` (D-Log a luz lineal, curva de película, saturación baja, exposición por toma). FALTA QUE LA APRUEBE.
 - Su novia puede aparecer en todas las tomas en que esté.
+- Color de `film.py`: le gustó en general ("luces que caigan suave es una buena forma de definirlo"); lo juzga del todo con el video terminado. Casa MÁS FRÍA: balance (.92, 1, 1.11), exposición -.3 a -.45. Su novia nunca sobreexpuesta: exposición -.5 a -.75, y aparece solo si entra en la narrativa, sin forzarla (corrige la línea anterior).
+- Música: Larry June, The Alchemist o ese estilo. FALTA que pase el tema y los números de las hojas donde se ve bien.
