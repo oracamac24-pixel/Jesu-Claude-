@@ -49,3 +49,4 @@ Mandan sobre cualquier estilo del catálogo. Completar la primera vez y sumar ca
 - 2026-12-29: le gustó el ritmo de los cambios, sobre todo el video del pinzado con plano más cerrado y cambio de toma siguiendo la voz. Mantenerlo.
 - 2026-12-29: la intro lleva otra letra (parecida pero distinta) y el "2027" tiene que contrastar y entrar con sonido. En `escena.html` hay tres opciones (#A Bricolage con sello rojo, #B Anton con 2027 detrás de la cabeza, #C Unbounded con contador). FALTA ELEGIR.
 - 2026-12-29: prefiere ver las propuestas en un video corto antes que leerlas. Ideas mostradas, sin aprobar: ficha del outfit, bien y mal, persona recortada adelante de las fotos.
+- 2026-12-29: rechazó dos veces las fotos suyas elegidas (IMG 1122, 4797, 4815, 4818, 4833, 4836, 4848, 5290, 5342, 9351, 9353, 9356). No volver a usarlas en este video sin que las pida. Preferir sus tomas en video antes que fotos quietas. Versión 4 con otras: FALTA APROBAR.

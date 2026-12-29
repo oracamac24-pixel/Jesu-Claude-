@@ -13,7 +13,7 @@ def abre(n):
     return im,nom
 def cabe(im,w,h):
     k=min(w/im.width,h/im.height,1);return im.resize((round(im.width*k),round(im.height*k)),Image.LANCZOS) if k<1 else im
-L=dict(barrel='1341',cuerpo='4797',barrel2='1344',barrel3='1346',pinza='1342',pinza2='1343',look='9353',zapato='5290',risa='5342',mocasin='4712',zapa='1122',gris1='4797',boot='4818',ancho='1340',botas='1345',ruedo='4833',mio='9356',azul='1347',gris2='4836')
+L=dict(barrel='1341',cuerpo='1104',barrel2='1344',barrel3='1346',pinza='1342',pinza2='1343',look='9353',zapato='5290',risa='5342',mocasin='4712',zapa='1122',gris1='4797',boot='4816b',hotel='5388',puerta='5473',ancho='1340',botas='1345',ruedo='4833',mio='9356',azul='1347',gris2='4836')
 A={}
 def f(kv):
     k,n=kv;im,nom=abre(n);A[k]=im;q=cabe(im,960,1700) if n=='1345' else cabe(im,1084,1920) if n=='1341' else cabe(im,1080,1920);C=Image.new('RGB',(1080,1920),CR);x,y=(1080-q.width)//2,(1920-q.height)//2
@@ -23,7 +23,7 @@ def f(kv):
     return k,n,nom,im.size,q.size,round(float(a),2),C.resize((225,400))
 R=list(ThreadPoolExecutor(3).map(f,L.items()))
 for r in R: print(*r[:6])
-for k in ('azul','gris2','barrel','barrel3','barrel2','mio','pinza','gris1','botas','ancho','zapa','risa'):
+for k in ('azul','gris2','barrel','barrel3','barrel2','mio','pinza','gris1','botas','ancho','zapa','risa','hotel','puerta'):
     cabe(A[k],520,960).save(f'pn/c_{k}.png',compress_level=1)
     cabe(A[k],488,770).save(f'pn/g_{k}.png',compress_level=1)
 for k in ('boot','botas','ancho','cuerpo'): cabe(A[k],960,1300).save(f'pn/f_{k}.png',compress_level=1)

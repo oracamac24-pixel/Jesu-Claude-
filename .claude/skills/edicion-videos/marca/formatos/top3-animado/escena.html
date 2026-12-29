@@ -110,15 +110,15 @@ function draw(t){if(window.ID)return idea(t);let g=DEF+(window.PRE||''),vx=0,vy=
  // --- como usarlo
  const carta=(a,b,x,y,w,h,rot,inner)=>{if(t<a||t>=b)return'';const k=bk((t-a)/.3);return `<g transform="translate(${x} ${y+60*(1-k)}) rotate(${rot}) scale(${.7+.3*k})" filter="url(#car)"><svg x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" style="position:static" overflow="hidden">${inner}</svg></g>`};
  // fotos naturales: imagen ya compuesta a 1080x1920, sin zoom, sin destello, sin oscurecer. q: 'm' modelo, 'j' suya
- const FO=[[7.36,8.66,'barrel','m',1],[15.44,16.94,'barrel3','m'],[17.38,18.94,'cuerpo','j'],[19.42,21.22,'barrel2','m'],[24.44,26.96,'pinza','m'],[29.9,31.26,'pinza2','m',1],[35.6,36.36,'zapato','j'],[36.36,37.26,'mocasin','j'],[37.26,38.5,'zapa','j'],[41.8,42.88,'boot','j'],[47.7,49.54,'ancho','m'],[49.54,51.46,'botas','m'],];
- const DU=[[21.72,23.233,22.46,'barrel','barrel3'],[41.0,41.8,41.4,'azul','ancho']];
- const TA={barrel:[520,922],barrel3:[520,693],azul:[474,948],ancho:[520,883]};
+ const FO=[[7.36,8.66,'barrel','m',1],[15.44,16.94,'barrel3','m'],[19.42,21.22,'barrel2','m'],[24.44,26.96,'pinza','m'],[29.9,31.26,'pinza2','m',1],[36.36,37.26,'mocasin','j'],[37.26,38.5,'barrel2','m'],[41.8,42.88,'boot','j'],[47.7,49.54,'ancho','m'],[49.54,51.46,'botas','m'],];
+ const DU=[[17.38,18.94,18.2,'azul','botas'],[21.72,23.233,22.46,'barrel','barrel3'],[41.0,41.8,41.4,'azul','ancho']];
+ const TA={barrel:[520,922],barrel3:[520,693],azul:[474,948],ancho:[520,883],botas:[520,884]};
  let enfoto='';for(const [a,b,f,q,osc] of FO)if(t>=a&&t<b){enfoto=osc?'osc':'foto';g+=`<image href="pn/${f}.png" width="1080" height="1920"/>`}
  const ent=a=>Math.round(70*(1-o((t-a)/.16)));
  for(const [a,b,c,p,q] of DU)if(t>=a&&t<b){enfoto='osc';g+='<rect width="1080" height="1920" fill="#efe9dd"/>';[[p,a,13],[q,c,547]].forEach(([f,z,x])=>{if(t>=z)g+=`<image href="pn/c_${f}.png" x="${x+(520-TA[f][0])/2}" y="${Math.round(860-TA[f][1]/2)+ent(z)}" width="${TA[f][0]}" height="${TA[f][1]}"/>`})}
- for(const [a,b,c,m] of [[31.26,32.46,24,62],[32.88,34.06,64,99]])if(t>=a&&t<b){enfoto='foto';const n=Math.min(c+Math.floor((t-a)*30+.01),m);g+=`<image href="v1/${String(n).padStart(3,'0')}.png" width="1080" height="1920"/>`}
+ for(const [a,b,c,m] of [[35.6,36.36,0,22],[31.26,32.46,24,62],[32.88,34.06,64,99]])if(t>=a&&t<b){enfoto='foto';const n=Math.min(c+Math.floor((t-a)*30+.01),m);g+=`<image href="v1/${String(n).padStart(3,'0')}.png" width="1080" height="1920"/>`}
  if(t>=52.06&&t<53.54){enfoto='foto';const n=Math.min(Math.floor((t-52.06)*30+.01),44);g+=`<rect width="1080" height="1920" fill="#efe9dd"/><image href="v5/${String(n).padStart(3,'0')}.png" y="240" width="1080" height="1440"/>`}
- if(t>=61.2&&t<62.6){enfoto='grid';g+='<rect width="1080" height="1920" fill="#efe9dd"/>';[['barrel2',433,770,280,470],['zapa',488,651,800,470],['pinza',488,610,280,1420],['risa',433,770,800,1420]].forEach(([f,w,h,x,y],k)=>{const z=61.2+[0,.25,.62,.87][k];if(t>=z)g+=`<image href="pn/g_${f}.png" x="${Math.round(x-w/2)}" y="${Math.round(y-h/2)+ent(z)}" width="${w}" height="${h}"/>`})}
+ if(t>=61.2&&t<62.6){enfoto='grid';g+='<rect width="1080" height="1920" fill="#efe9dd"/>';[['barrel2',433,770,280,470],['puerta',433,770,800,470],['pinza',488,610,280,1420],['hotel',433,770,800,1420]].forEach(([f,w,h,x,y],k)=>{const z=61.2+[0,.25,.62,.87][k];if(t>=z)g+=`<image href="pn/g_${f}.png" x="${Math.round(x-w/2)}" y="${Math.round(y-h/2)+ent(z)}" width="${w}" height="${h}"/>`})}
  const tit=(a,b,n,s,y,z)=>{if(t<a||t>=b)return'';return `<g ${SH} transform="translate(540 ${y}) scale(${.7+.3*bk((t-a)/.2)})">`+T(0,-z*.86,n,z*.5)+T(0,z*.1,s,z)+'</g>'};
  g+=tit(7.36,8.1,'1','Barrel',760,170)+tit(24.56,25.6,'2','Pinzado',1190,170)+tit(41.9,42.88,'3','Bootcut',1000,170);
  // estos modelos: vuelven las tres tarjetas, ahora con las fotos
