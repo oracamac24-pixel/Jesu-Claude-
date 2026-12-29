@@ -84,3 +84,5 @@ Estas reglas son aparte de las del top 3.
 - Su novia puede aparecer en todas las tomas en que esté.
 - Color de `film.py`: le gustó en general ("luces que caigan suave es una buena forma de definirlo"); lo juzga del todo con el video terminado. Casa MÁS FRÍA: balance (.92, 1, 1.11), exposición -.3 a -.45. Su novia nunca sobreexpuesta: exposición -.5 a -.75, y aparece solo si entra en la narrativa, sin forzarla (corrige la línea anterior).
 - Música: Larry June, The Alchemist o ese estilo. FALTA que pase el tema y los números de las hojas donde se ve bien.
+- Selección: pidió no elegir; "fíjate con criterio donde mejor salgamos". Criterio usado: ojos abiertos, sin ceño fruncido ni muecas, evitar primerísimos planos con la lente abierta, preferir medio cuerpo, tres cuartos y perfil.
+- v3 (2026-12-29, FALTA SU RESPUESTA): 37 s, 77 tomas en orden (vestirse, perfume, barbería, calle, Galerías, encuentro, coro, brindis, árbol, beso), cortes en el pulso de "60 Days" (Larry June y The Alchemist, 75 pulsos por minuto), sin efectos de sonido. Montaje en `corte.py`, render en `render.py`. Casa: balance (.915, 1.012, 1.085).
