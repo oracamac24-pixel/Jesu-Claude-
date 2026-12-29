@@ -113,3 +113,5 @@ Estas reglas son aparte de las del top 3.
 - Letras favoritas de CapCut: Mighty, Clásico, Classic, ArtDeco, SymphonyPro, Rousie, Ugly Dave, Rubik, Glifta, Optima, Tooth Nail, Leftover, Peaceful Script, Blithe, Prosecco, Poffen, Indivisible, Integral-EB, Clostan-Bd, Kabel, Montserrat.
 - v5 (FALTA SU RESPUESTA): "Private Eye" (Kevin MacLeod, CC BY 3.0, exige crédito), un corte cada dos pulsos, 25 tomas únicas, zoom corto en cada golpe, Montserrat Bold 52 px. El golpe final del tema cierra el video.
 - Big band real de dominio público: Airmen of Note en Wikimedia Commons (`v5/com2.json`, ej. "Sheridan Square"). El 29/12/2026 el sitio pedía esperar 10 min por descarga y no llegó a bajar.
+- Correcciones a la v5: "se escucha muy robótico y la música es muy mala". Lección: NO estirar la voz (rubberband) y NO usar música hecha con instrumentos de computadora (Kevin MacLeod); solo grabaciones de músicos reales.
+- v6 (FALTA SU RESPUESTA): voz a velocidad natural, sin estirar; "Art of the Groove" (Rob Walker con Brent Jensen, CC BY 4.0, exige crédito), saxo real, final real de la banda sobre "Feliz 2027"; 26 tomas únicas, cortes en los golpes.
