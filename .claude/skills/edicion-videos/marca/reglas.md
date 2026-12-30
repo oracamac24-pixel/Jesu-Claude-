@@ -129,4 +129,5 @@ Estas reglas son aparte de las del top 3.
 - Respuesta a la v9: "regular, pero al menos no está mal como antes". El cierre no gustó: la etiqueta se veía "muy destruida". Pidió que yo elija y cambie las tomas más flojas.
 - Lección: la última toma es la imagen de marca. Etiqueta sana, nítida, sin que el texto la pise ni se corte al moverse la cámara. No usar 9837 de cerca.
 - Lección: antes de entregar, mirar cada toma en grande y descartar las lavadas (9849), con reflejos de vidrio (9829) o con pantalón y suéter, también en 9827 al principio.
-- v10 (FALTA SU RESPUESTA): cierre con la chomba rosa y su etiqueta colgante; salieron 9849, 9829 y 9837 de cerca.
+- v10: cierre con la chomba rosa y su etiqueta colgante; salieron 9849, 9829 y 9837 de cerca.
+- Respuesta a la v10: le sigue pareciendo mediocre y lo flojo son las tomas. Va a depurar y pasar mejores opciones. EN ESPERA de ese material: no armar otra versión con las tomas actuales.
