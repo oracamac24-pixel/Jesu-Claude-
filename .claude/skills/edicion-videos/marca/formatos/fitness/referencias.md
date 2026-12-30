@@ -1,0 +1,20 @@
+# Formato fitness: referencias de Jesu (2026-12-30)
+
+Se copia la manera de editar, nunca las tomas, la frase ni el audio.
+
+## A. Ráfaga en blanco y negro (reel DheLbLzOaTw, 7,1 s)
+- 33 tomas, 0,2 s cada una (la más larga, 0,3 s). Sin transiciones, corte seco.
+- Blanco y negro oscuro, negros algo lavados, leve grano.
+- Letra serif blanca muy chica, fija en el centro. Dos frases en todo el video; la segunda se completa por partes.
+- Mezcla entrenamiento con vida: cielo, comida, suplemento, correr, bici. Mezcla primer plano y plano abierto.
+- Música cantada, unos 123 golpes por minuto. Muchos cortes caen cerca de un golpe, no todos.
+
+## B. Frase y golpe (reel DgavTH0xEv4, 15,3 s)
+- Voz motivacional. La frase aparece palabra por palabra sobre negro total, con la voz.
+- Entre frases, ráfagas de 4 o 5 tomas de 0,13 a 0,3 s. Termina con una toma larga y calma de 1,3 s.
+- Serif condensada, blanco y rojo oscuro. Cambian tamaño y posición, alguna palabra va en vertical.
+- Color muy oscuro, piel cálida, acentos rojos (zapatillas y pared) que combinan con la letra.
+- Más de la mitad del video es texto sobre negro: necesita pocas tomas. Repite algunas (Jesu no quiere repetir).
+
+## C. Reel DgXyqN6h69F: NO VISTO
+Instagram no lo muestra fuera de la app. Falta que Jesu lo suba al Drive o lo describa.
