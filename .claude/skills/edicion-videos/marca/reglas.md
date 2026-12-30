@@ -177,3 +177,7 @@ Estas reglas son aparte de las del top 3.
 - El video de gym queda en STAND-BY: "no me convence, hay muchas cosas que faltan".
 - Correcciones a la v1 (todavía la está mirando, puede sumar más): el video de las manos con la fibra es ALGODÓN y lo puse en la viscosa. MAL. Ya está pasado a "fibra natural" (algodón) y la viscosa se explica con dibujos.
 - Lección: el material que se ve tiene que ser el que se nombra. Si no hay certeza de qué tela es una foto o un video, preguntar antes de usarlo.
+- Correcciones a la v1 (sigue): no le gustó la letra gótica en "Lino" (el amarillo sí). Cambiada por la ancha (Syne) en mostaza, en el mismo lugar. Preguntar si "Viscosa" también cambia.
+- El cierre no sonaba a final: las dos tomas de "guardá este video… servir" (1466 y 1467) terminan con la voz subiendo; "mirar la etiqueta" (1468) baja de 175 a 90 Hz. Cerrar con esa, en el orden en que lo grabó.
+- Lección: la última frase del video tiene que terminar con la voz BAJANDO, aunque "guardá y enviá" quede penúltima. Medirlo con `formatos/telas/v2/tono.py` antes de elegir la toma o cambiar el orden.
+- v2 (FALTA SU RESPUESTA): 1:08.
