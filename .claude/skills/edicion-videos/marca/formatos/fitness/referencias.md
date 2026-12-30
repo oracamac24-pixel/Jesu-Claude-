@@ -39,3 +39,8 @@ Instagram no lo muestra fuera de la app. Falta que Jesu lo suba al Drive o lo de
 - Sobre la v3: eligió el color 3 (frío, sombras azules) "para ver". Sintió las tomas borrosas o con zoom: "lo que más tiene que notarse acá es la calidad de la toma. Siempre, en todo lo que hagamos".
 - v4 (2026-12-30, FALTA SU RESPUESTA): tomas elegidas por nitidez medida en la persona (`nit.py`, `med.py`, `pre.py`), sin zoom agregado, sin golpe de zoom en los cortes, casi sin grano ni resplandor.
 - Tomas con foco flojo, evitar: d0989, d0991, d0988, d0987, x1600. Las más nítidas: i0311, i8259, x87CF, d0999, d0004, d0986, d0922.
+- Sobre la v4: el color "sigue sin gustarme tanto", algunas tomas buenas y otras no. Pidió escenas donde se vea más marcada la espalda o la zona que esté entrenando. Pasó referencia de color: reel DgKc1Qlubpt.
+- COLOR DE REFERENCIA (DgKc1Qlubpt, ajustes de Fotos del iPhone): exposición -50, altas luces -10, contraste +20, brillo -40, punto negro +10, saturación sin tocar. Gym oscuro, piel cálida, LED vivo. Curva medida en `v5/col.py`: medio 0,19 pasa a 0,04; piel 0,39 pasa a 0,18.
+- Adaptación a su gym (más claro que el de la referencia): paredes y techo violáceos a la mitad de luz, piel a 0,27 en todas las tomas, sombras abiertas solo en las de remera negra para que se lea la espalda.
+- Dónde se marca cada zona: espalda d0992 18,4 s (remo) y d0921 2,5 s y d0922 2 s (jalón); hombro d0990 21,9 s; brazo y pecho d0001 16,8 s; piernas i0311 24,7 s e i8259 20,6 s.
+- v5 (2026-12-30, FALTA SU RESPUESTA).
