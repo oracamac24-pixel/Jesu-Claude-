@@ -141,4 +141,7 @@ Estas reglas son aparte de las del top 3.
 - Correcciones a la v13: la toma entrando al local (a6ce desde 3 s) está "muy mal": mal elegida y mal estabilizada. PROHIBIDA. Autorizó repetir la fachada en su lugar.
 - Lección: no usar tomas caminando. Mirar el movimiento cuadro por cuadro (`fl.py`): si pasa de unos 5 px por cuadro o cambia de golpe, no va. En la v13 el temblor medido era el doble del resto y la usé igual.
 - Fachada: solo es firme entre 0,07 y 0,80 s. `fach.py` la convierte en un recorrido lento y parejo; la cámara lenta común dejaba tirones.
-- v14 (FALTA SU RESPUESTA): fachada firme en "en Village" y en "Avenida Cabildo 1709"; el resto igual que la v13.
+- v14 (CERRADA Y APROBADA el 2026-12-30): fachada firme en "en Village" y en "Avenida Cabildo 1709"; el resto igual que la v13.
+- Mejoras para el próximo de Village: (1) mirar todas las tomas y descartar antes de editar, no después; (2) grabar pensando en el guion, con ropa puesta y manos, y la fachada en buena calidad y firme; (3) definir letra y música antes de la primera versión.
+- Idea de Jesu al cerrarlo: un recap del año cerraría mejor, con un audio parecido pero menos dirigido a la venta. PENDIENTE, falta guion, voz y material del año.
+- Próximo proyecto: formato de fitness. Tiene muchas tomas y va a pasar referencias nuevas.
