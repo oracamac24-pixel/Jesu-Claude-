@@ -135,3 +135,4 @@ Estas reglas son aparte de las del top 3.
 - Lección: antes usaba el arranque de cada clip, donde la cámara está quieta. Medir el movimiento (`vida.py`) y usar el tramo donde se acerca, con temblor bajo. No es zoom digital.
 - v11 (FALTA SU RESPUESTA): 19 tomas, tramos con movimiento de cámara real, 9829 y 9830 como paneos de estante.
 - Combos de tipografía para títulos y cierres: ver `letras/combos/combos.md` (referencia de Jesu, 2026-12-30).
+- v12 (FALTA SU RESPUESTA): igual que la v11, con el cierre en Abril Fatface + Raleway; "FELIZ" y "2027" entran con la voz.

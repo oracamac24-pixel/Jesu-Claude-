@@ -9,4 +9,4 @@ Lo que tienen en común: dos letras bien opuestas, una manda y la otra acompaña
 
 Usadas en la muestra (gratis, licencia OFL, npm @fontsource): Raleway, Syne y Pirata One son las mismas. Reemplazos parecidos: Abril Fatface por Magari, Mrs Saint Delafield por Hopeless Romantic, League Gothic por Bootzy Condensed.
 Para ver la muestra de nuevo: bajar esos paquetes en `f/` y poner un cuadro del video como `b.png`.
-Elección de Jesu para el cierre de Village: FALTA.
+Cierre de Village: Jesu dejó la elección en mis manos ("la que te parezca que va más con la estética"). Usado el 1 en la v12: "FELIZ" chico y "2027" grande, en el orden en que lo dice la voz.
