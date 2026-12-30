@@ -162,3 +162,4 @@ Estas reglas son aparte de las del top 3.
 - v3 de gorras (`formatos/gorras/v3/`): combos 1, 2 y 3 alternados, brazo firme. Respuesta: el lettering del comienzo (combo 1, serif crema + línea fina) "no está bueno", no se parecía al primero que probé.
 - NO usar el combo 1 (Abril Fatface + Raleway) en títulos: en Village también prefirió el 2. Alternar el 2 (ancha roja + manuscrita, para el gancho y el cierre) con el 3 (gótica mostaza + condensada blanca).
 - v4 de gorras (`formatos/gorras/v4/`): gancho original de la v1, combos 2 y 3. APROBADO, versión final (2026-12-30).
+- CALIDAD DE LA TOMA (regla para TODOS los videos, salvo que pida otra cosa): lo que más tiene que notarse es la calidad de lo que grabó. Medir la nitidez y usar los tramos en foco, cuadro completo sin zoom agregado, nada de efectos que ensucien (grano fuerte, resplandor, golpe de zoom). Mirar cada toma a tamaño real antes de entregar.

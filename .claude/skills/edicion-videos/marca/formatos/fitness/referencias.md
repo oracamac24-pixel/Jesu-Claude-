@@ -36,3 +36,6 @@ Instagram no lo muestra fuera de la app. Falta que Jesu lo suba al Drive o lo de
 - Golpes del audio B: 1,564 1,788 1,976 2,167 2,374 / 4,765 4,972 5,165 5,352 5,556 / 8,778 8,990 9,178 9,365 9,559 / 14,523.
 - Lección de color: no recortar ni oscurecer el fondo por separado (queda artificial). Curva de película (AgX, como `cinematic/film.py`), exposición igualada por la piel, blancos que llegan a blanco, y bajar violeta y lima sin tocar el brillo.
 - v3 (2026-12-30, FALTA SU RESPUESTA): 18 tomas, color 1 "cálido con contraste". Se mandó lámina con 4 colores (cálido, natural, frío, blanco y negro) para que elija.
+- Sobre la v3: eligió el color 3 (frío, sombras azules) "para ver". Sintió las tomas borrosas o con zoom: "lo que más tiene que notarse acá es la calidad de la toma. Siempre, en todo lo que hagamos".
+- v4 (2026-12-30, FALTA SU RESPUESTA): tomas elegidas por nitidez medida en la persona (`nit.py`, `med.py`, `pre.py`), sin zoom agregado, sin golpe de zoom en los cortes, casi sin grano ni resplandor.
+- Tomas con foco flojo, evitar: d0989, d0991, d0988, d0987, x1600. Las más nítidas: i0311, i8259, x87CF, d0999, d0004, d0986, d0922.
