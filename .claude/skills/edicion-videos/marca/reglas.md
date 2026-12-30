@@ -164,3 +164,4 @@ Estas reglas son aparte de las del top 3.
 - v4 de gorras (`formatos/gorras/v4/`): gancho original de la v1, combos 2 y 3. APROBADO, versión final (2026-12-30).
 - CALIDAD DE LA TOMA (regla para TODOS los videos, salvo que pida otra cosa): lo que más tiene que notarse es la calidad de lo que grabó. Medir la nitidez y usar los tramos en foco, cuadro completo sin zoom agregado, nada de efectos que ensucien (grano fuerte, resplandor, golpe de zoom). Mirar cada toma a tamaño real antes de entregar.
 - COLOR: claro, limpio y con contraste, nunca oscuro. El original manda: tocarlo lo mínimo, sin máscaras, curvas fuertes, viñeta ni grano. Antes de entregar, comparar original y editado a tamaño real, lado a lado: si el editado pierde detalle, está mal.
+- Ejercicios: usar el momento de fuerza (el tirón, la contracción), no el de estiramiento. Entre repeticiones iguales, elegir la que más favorece y sin gente llamativa atrás.
