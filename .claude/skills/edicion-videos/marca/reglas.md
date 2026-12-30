@@ -130,4 +130,7 @@ Estas reglas son aparte de las del top 3.
 - Lección: la última toma es la imagen de marca. Etiqueta sana, nítida, sin que el texto la pise ni se corte al moverse la cámara. No usar 9837 de cerca.
 - Lección: antes de entregar, mirar cada toma en grande y descartar las lavadas (9849), con reflejos de vidrio (9829) o con pantalón y suéter, también en 9827 al principio.
 - v10: cierre con la chomba rosa y su etiqueta colgante; salieron 9849, 9829 y 9837 de cerca.
-- Respuesta a la v10: le sigue pareciendo mediocre y lo flojo son las tomas. Va a depurar y pasar mejores opciones. EN ESPERA de ese material: no armar otra versión con las tomas actuales.
+- Respuesta a la v10: le sigue pareciendo mediocre y lo flojo son las tomas. Va a depurar y pasar mejores opciones.
+- Después depuró la carpeta: borró 9823, 9835, 9836, 9837, 9841, 9842, 9847, 9848, 9849 y 9850. PROHIBIDAS esas prendas, también dentro de su video terminado (copy.mov). Pidió una versión con lo que quedó y quizás sube más.
+- Lección: antes usaba el arranque de cada clip, donde la cámara está quieta. Medir el movimiento (`vida.py`) y usar el tramo donde se acerca, con temblor bajo. No es zoom digital.
+- v11 (FALTA SU RESPUESTA): 19 tomas, tramos con movimiento de cámara real, 9829 y 9830 como paneos de estante.
