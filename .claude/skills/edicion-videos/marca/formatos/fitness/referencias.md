@@ -47,3 +47,5 @@ Instagram no lo muestra fuera de la app. Falta que Jesu lo suba al Drive o lo de
 - Sobre la v5: "se ve muy mal, pierde muchísima calidad, pixelado, muy oscuro, no me gusta que se vea oscuro, es todo lo contrario lo que quiero". NO usar el look oscuro de DgKc1Qlubpt.
 - Lección: comparado a tamaño real, el original de la cámara estaba perfecto y la edición lo arruinaba (curva fuerte, máscaras de color, desenfoques, viñeta). Los archivos no son D-Log: vienen con color normal.
 - v6 (2026-12-30, FALTA SU RESPUESTA): se parte del original y se toca lo mínimo (`v6/col.py`): luz y blanco apenas corregidos por toma, contraste suave, violeta y lima más calmados, sin máscaras ni efectos, exportado a 25 Mbps.
+- Sobre la v6: prefiere el remo (d0992) "porque se me ve muy bien la espalda", aunque el foco sea más suave. No le gustan algunas de las tomas elegidas: va a mirar sus videos y pasar capturas o el minuto exacto de las que le gustan. ESPERAR ESA LISTA antes de cambiar el resto.
+- v7 (2026-12-30): vuelve el remo, segundo 18,1, en el hueco largo de la primera ráfaga. El resto igual que la v6.
