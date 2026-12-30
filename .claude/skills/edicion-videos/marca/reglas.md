@@ -152,3 +152,7 @@ Estas reglas son aparte de las del top 3.
 - No usada: IMG_1422, tiene la marca de agua de Getty Images encima.
 - El celular graba en espejo: si se ve texto en la prenda, dar vuelta el video (`hflip`).
 - Tarjetas y botones van arriba de la cabeza, nunca sobre la cara.
+- 2026-12-30: v1 de gorras: "me encantó". Quiere que esta sea la BASE de una serie propia, con videos bastante parecidos, alternando algún efecto.
+- Pidió: variar algunos sonidos respecto del video de pantalones; no usar siempre el mismo combo de letras, alternarlos; destacar un poco más ciertas palabras cambiando tipografía y color; que le proponga cosas distintas.
+- Se ve "raro" frente a cámara. Medido: el video sin espejo lo muestra al revés de como se ve siempre, un lado de la cara recibe la mitad de luz, la visera tapa los ojos y los acercamientos lo agrandan. `muestras/luz.py` empareja la luz de toda la imagen sin tocar la forma de la cara. Muestra enviada con 4 opciones, FALTA ELEGIR.
+- Muestra de 7 efectos enviada (título detrás, número que sube, pared de fotos, congelado, salirse del marco, papel rasgado, palabras destacadas), con los combos 1, 2 y 3 alternados. FALTA QUE ELIJA.
