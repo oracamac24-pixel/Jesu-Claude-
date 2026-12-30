@@ -1,0 +1,76 @@
+<meta charset=utf8><style>
+@font-face{font-family:IT;src:url(../let/inter-tight/package/files/inter-tight-latin-700-normal.woff2)}
+@font-face{font-family:SY;src:url(../tipo/f/syne/files/syne-latin-800-normal.woff2)}
+@font-face{font-family:MS;src:url(../tipo/f/mrs-saint-delafield/files/mrs-saint-delafield-latin-400-normal.woff2)}
+body{margin:0;background:#000}#c{width:1080px;height:1920px;position:relative;overflow:hidden}#f{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+svg{position:absolute;left:0;top:0}text{font-family:IT;text-anchor:middle;letter-spacing:-.05em;word-spacing:.09em}.sy{font-family:SY;letter-spacing:-.03em;font-variant-numeric:lining-nums}.ms{font-family:MS;letter-spacing:0;word-spacing:0}
+</style><div id=c><img id=f><svg id=s width=1080 height=1920 viewBox="0 0 1080 1920" stroke-linejoin=round stroke-linecap=round></svg></div>
+<script src=cara.js></script><script src=subs.js></script><script src=mm.js></script><script>
+const INK='#2b2622',R='#c40e26',CR='#fbf8f1',F0='#efe9dd',AZ='#2f3a5c';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),e=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},o=x=>1-Math.pow(1-cl(x),3),bk=x=>{x=cl(x);return 1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2)},L=(a,b,t)=>a+(b-a)*t;
+const DEF=`<defs><filter id="re" x="-10%" y="-30%" width="120%" height="170%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#140e0a" flood-opacity=".75"/><feDropShadow dx="0" dy="3" stdDeviation="8" flood-color="#140e0a" flood-opacity=".4"/></filter><filter id="so" x="-15%" y="-40%" width="130%" height="180%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity=".4"/></filter><filter id="car" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000" flood-opacity=".38"/></filter></defs>`;
+const T=(x,y,s,z,c='',col='#fff',ex='')=>`<text x="${x}" y="${y}" font-size="${z}" class="${c}" fill="${col}" ${ex}>${s}</text>`;
+// combo de letras 2: palabra ancha roja y manuscrita blanca que se escribe encima
+let nc=0;const combo=(t,a,b,y,gr,z,ma,zm,dx,dy,a2=a+.22)=>{if(t<a||t>=b)return'';const u=(t-a)/.18,s=1.25-.25*o(u),w=e((t-a2)/.32),id='k'+(nc++);
+ return `<g transform="translate(540 ${y}) scale(${s})" opacity="${cl(u*2.5)}" filter="url(#so)"><g transform="scale(1 1.4)">${T(0,0,gr,z,'sy',R)}</g></g>`+(w>0?`<clipPath id="${id}"><rect x="0" y="${y-700}" width="${1080*w}" height="1100"/></clipPath><g clip-path="url(#${id})"><g filter="url(#so)" transform="translate(${540+dx} ${y+dy}) rotate(-5)">${T(0,0,ma,zm,'ms','#fff','stroke="#fff" stroke-width="2.5"')}</g></g>`:'')};
+const flecha=(x1,y1,x2,y2,t,c=R)=>{if(t<=0)return'';const k=o(t),x=L(x1,x2,k),y=L(y1,y2,k),A=Math.atan2(y2-y1,x2-x1);const p=q=>`${x-26*Math.cos(A+q)} ${y-26*Math.sin(A+q)}`;return `<path d="M${x1} ${y1}L${x} ${y}M${p(.7)}L${x} ${y}L${p(-.7)}" fill="none" stroke="${c}" stroke-width="10"/>`};
+const mixn=(a,b,t)=>a.map((v,i)=>L(v,b[i],t)),PD=q=>`M${q[0]} ${q[1]}C${q[2]} ${q[3]} ${q[4]} ${q[5]} ${q[6]} ${q[7]}C${q[8]} ${q[9]} ${q[10]} ${q[11]} ${q[12]} ${q[13]}`;
+// gorra de costado (0 blanda, 1 estructurada)
+const BL=[-205,0,-222,-96,-150,-168,-28,-172,86,-176,140,-92,165,0],ES=[-205,0,-232,-150,-165,-268,-26,-276,112,-284,176,-176,170,0];
+function lado(k,op={}){const q=mixn(BL,ES,k),vis=op.vis||AZ,cop=op.cop||CR,tx=q[6],ty=q[7];
+ return `<path d="${PD(q)}Q-20 46 ${q[0]} ${q[1]}Z" fill="${cop}" stroke="${INK}" stroke-width="9"/>`+
+ `<path d="M${tx} ${ty}C${tx-70} ${ty*.72} -118 ${ty*.35} -104 22M${tx} ${ty}C${tx+56} ${ty*.74} 74 ${ty*.4} 60 22" fill="none" stroke="${INK}" stroke-width="5" opacity=".75"/><circle cx="-128" cy="${ty*.5}" r="7" fill="${INK}"/><circle cx="-14" cy="${ty*.62}" r="7" fill="${INK}"/>`+
+ `<path d="M58 22C120 ${L(-6,-14,k)} 205 ${L(-2,-10,k)} 300 ${L(26,2,k)}C362 ${L(46,14,k)} 392 ${L(78,34,k)} 376 ${L(92,48,k)}C300 ${L(66,44,k)} 180 52 58 22Z" fill="${vis}" stroke="${INK}" stroke-width="9"/>`+
+ `<ellipse cx="${tx}" cy="${ty-5}" rx="26" ry="13" fill="${op.bot||AZ}" stroke="${INK}" stroke-width="8"/>`}
+// gorra de frente sobre la cabeza
+function frente(k){const w=L(168,182,k),h=L(168,262,k),hb=L(.62,.78,k);
+ return `<path d="M-140 -20C-150 150 -96 268 0 268C96 268 150 150 140 -20Z" fill="#e6c3a4" stroke="${INK}" stroke-width="9"/><path d="M-144 40C-186 26 -184 116 -136 116M144 40C186 26 184 116 136 116" fill="#e6c3a4" stroke="${INK}" stroke-width="9"/>`+
+ `<path d="M${-w} 0C${-w-4} ${-h*hb} ${-w*.62} ${-h} 0 ${-h}C${w*.62} ${-h} ${w+4} ${-h*hb} ${w} 0Q0 34 ${-w} 0Z" fill="${CR}" stroke="${INK}" stroke-width="9"/><path d="M0 ${-h}V14M0 ${-h}C${-w*.55} ${-h*.8} ${-w*.7} ${-h*.4} ${-w*.66} 10M0 ${-h}C${w*.55} ${-h*.8} ${w*.7} ${-h*.4} ${w*.66} 10" fill="none" stroke="${INK}" stroke-width="5" opacity=".7"/>`+
+ `<path d="M${-w-6} 2C-120 ${L(-34,-22,k)} 120 ${L(-34,-22,k)} ${w+6} 2C${w+34} 44 ${w+20} 70 ${w-6} ${L(78,62,k)}C90 ${L(34,44,k)} -90 ${L(34,44,k)} ${-w+6} ${L(78,62,k)}C${-w-20} 70 ${-w-34} 44 ${-w-6} 2Z" fill="${AZ}" stroke="${INK}" stroke-width="9"/><ellipse cy="${-h-4}" rx="26" ry="12" fill="${AZ}" stroke="${INK}" stroke-width="8"/>`}
+const craneo=(u)=>`<path d="M-140 0C-142 -92 -96 -146 0 -146C96 -146 142 -92 140 0" fill="none" stroke="${R}" stroke-width="9" stroke-dasharray="4 20" opacity="${o(u)}"/>`;
+// desde arriba: seis gajos que se unen en el boton
+function arriba(u,b){let g=`<circle r="250" fill="${CR}" stroke="${INK}" stroke-width="9"/><path d="M-196 156C-150 330 150 330 196 156C110 232 -110 232 -196 156Z" fill="${AZ}" stroke="${INK}" stroke-width="9"/>`;for(let i=0;i<6;i++){const A=Math.PI/3*i+Math.PI/2,k=e(u-i*.06);if(k>0)g+=`<path d="M${(i?250:168)*Math.cos(A)} ${(i?250:168)*Math.sin(A)}L${L(i?250:168,0,k)*Math.cos(A)} ${L(i?250:168,0,k)*Math.sin(A)}" stroke="${R}" stroke-width="9" stroke-dasharray="18 15" fill="none"/>`}return g+(b>0?`<circle r="${40*bk(b)}" fill="${AZ}" stroke="${INK}" stroke-width="9"/>`:'')}
+const SUBY=1500;
+// paneles partidos: desde, hasta
+const PAN=[[19.45,22.68,'sol'],[24.50,26.73,'boton'],[40.27,42.37,'formal'],[44.40,46.30,'craneo'],[55.55,58.53,'vol']];
+const FOT=[[7.42,9.70,'fit'],[11.05,13.28,'grab'],[26.98,27.70,'peney'],[27.70,28.50,'soul'],[28.98,30.57,'outfits'],[31.06,31.76,'fans'],[31.76,32.40,'mapa'],[46.42,48.25,'sutil'],[48.42,50.17,'calle'],[51.28,52.88,'cuerpo'],[52.88,54.43,'camisa'],[59.30,60.28,'ilus'],[60.28,61.44,'hol1'],[61.44,62.93,'hol2']];
+const Z=[[0,1.02],[1.633,1.12],[3.533,1],[4.95,1.14],[5.933,1.04],[9.7,1],[10.46,1.12],[13.28,1],[14.55,1.1],[17.88,1.02],[22.6,1.14],[23.47,1.3],[28.5,1.1],[30.57,1],[32.4,1.12],[33.75,1.02],[35.15,1.14],[36.97,1.02],[37.667,1.12],[38.9,1],[42.367,1.02],[50.167,1.1],[54.433,1.02],[58.533,1.12],[62.933,1.02],[64.98,1.12],[66.2,1],[68.133,1.1],[69.55,1],[71.0,1.12],[72.1,1.03],[73.267,1.12],[75.0,1],[76.6,1.1],[78.45,1.02]];
+function draw(t,n){nc=0;let g=DEF;const pa=PAN.find(q=>t>=q[0]&&t<q[1]),fo=FOT.find(q=>t>=q[0]&&t<q[1]),beis=t>=15.32&&t<17.90;let z=Z[0];for(const q of Z)if(t>=q[0])z=q;
+ const c=CARA[Math.min(n,CARA.length-1)];let s=z[1]+.012*(t-z[0]),ty=L(c[1],1000,.5);if(pa)s=1.02;
+ let vx=540-c[0]*s,vy=ty-c[1]*s;if(z[1]===1.3&&!pa)vy=1130-c[1]*s;vx=cl(vx,1080-1080*s,0);
+ if(pa){const k=o((t-pa[0])/.3);vy=L(cl(vy,1920-1920*s,0),1335-c[1]*s,k)}else vy=cl(vy,1920-1920*s,0);
+ $f.style.transform=`translate(${vx}px,${vy}px) scale(${s})`;
+ let suby=SUBY,osc=false;
+ // gancho y titulos con el combo
+ g+=combo(t,0.0,1.633,500,'GORRA',168,'mal vestido',250,10,64,.92);
+ if(t>=14.40&&t<15.32){const k=bk((t-14.40)/.28);g+=`<g transform="translate(262 1290) rotate(-5) scale(${k})" filter="url(#car)"><rect x="-130" y="-169" width="260" height="338" fill="${F0}"/><image href="pn/pelota.png" x="-118" y="-157" width="236" height="314"/></g>`}
+ g+=combo(t,18.12,19.267,500,'+100',215,'años',290,180,110,18.72);
+ g+=combo(t,37.09,37.667,500,'COPA',198,'la',270,-310,-105,37.02);
+ g+=combo(t,42.55,44.40,500,'COPA',198,'blanda',290,110,96,43.80);
+ g+=combo(t,54.50,55.55,480,'COPA',198,'estructurada',230,40,100,54.66);
+ if(t>=63.55&&t<64.99){g+=combo(t,63.55,64.99,500,'GORRA',168,'mal vestido',250,10,64,64.1);const k=e((t-64.58)/.24);if(k>0)g+=`<path d="M165 572C380 528 700 552 930 500" pathLength="1" stroke-dasharray="${k} 1" stroke="#ff3b26" stroke-width="20" fill="none"/>`}
+ // paneles
+ if(pa){const k=o((t-pa[0])/.3),u=t-pa[0],H=900;g+=`<g transform="translate(0 ${-H*(1-k)})"><rect width="1080" height="${H}" fill="${F0}"/>`;
+  if(pa[2]==='sol'){const v=e((t-19.85)/.3),q=t-21.55;g+=`<g transform="translate(430 640) scale(1.16)">${lado(.55,{vis:v>0?`rgb(${L(47,196,v)},${L(58,14,v)},${L(92,38,v)})`:AZ})}</g>`;
+   const S=bk((t-21.0)/.35);if(t>21.0){g+=`<g transform="translate(905 235) scale(${S})"><circle r="68" fill="#f2b632" stroke="${INK}" stroke-width="9"/>${[...Array(10).keys()].map(i=>{const A=i*Math.PI/5+t*.5;return `<path d="M${92*Math.cos(A)} ${92*Math.sin(A)}L${122*Math.cos(A)} ${122*Math.sin(A)}" stroke="${INK}" stroke-width="9"/>`}).join('')}</g>`;for(let i=0;i<3;i++){const x=720+i*62,f=e((q-i*.08)/.3);if(f>0)g+=`<path d="M${x+110} ${370+i*8}L${L(x+110,x,f)} ${L(370+i*8,612+i*18,f)}" stroke="#e09a18" stroke-width="10" stroke-dasharray="26 18"/>`}}}
+  if(pa[2]==='boton')g+=`<g transform="translate(540 ${450}) scale(1.2)">${arriba((t-24.62)/.6,(t-25.33)/.3)}</g>`;
+  if(pa[2]==='formal'){let a=0;a=L(a,-1,e((t-40.78)/.32));a=L(a,1,e((t-41.36)/.38));const A=a*52;g+=T(540,245,'Formalidad',104,'',INK)+`<path d="M250 690A290 290 0 0 1 830 690" fill="none" stroke="#d9d0c0" stroke-width="54" stroke-linecap="butt"/><path d="M250 690A290 290 0 0 1 830 690" fill="none" stroke="${R}" stroke-width="54" stroke-linecap="butt" pathLength="180" stroke-dasharray="${90+A} 400"/><g transform="translate(540 690) rotate(${A})"><path d="M0 0V-205" stroke="${INK}" stroke-width="18"/><circle r="32" fill="${INK}"/></g>`+T(250,800,'−',130,'',INK)+T(830,800,'+',130,'',INK)}
+  if(pa[2]==='craneo'){const m=1-e((t-44.75)/.45);g+=`<g transform="translate(540 480) scale(1.32)">${frente(m*.95)}${craneo((t-45.25)/.25)}`+(t>44.75&&t<45.5?`<g opacity="${1-cl((t-45.3)/.2)}">${flecha(-250,-235,-188,-150,(t-44.75)/.3)}${flecha(250,-235,188,-150,(t-44.75)/.3)}</g>`:'')+'</g>'}
+  if(pa[2]==='vol'){const m=e((t-55.95)/.4),p=e((t-57.35)/.35);g+=`<g transform="translate(450 ${670}) scale(${1.24+.12*p})">${lado(m)}</g>`;if(m>0)g+=`<g transform="translate(450 670) scale(1.24)"><path d="${PD(BL)}" fill="none" stroke="${R}" stroke-width="8" stroke-dasharray="4 18" opacity="${m*.9}"/></g>`;const q=(t-57.35)/.3;g+=flecha(430,290,430,130,q)+flecha(185,390,70,300,q)+flecha(690,390,800,300,q)}
+  g+='</g>';suby=1580}
+ // fotos en marco parejo
+ const CY=850,ent=a=>Math.round(70*(1-o((t-a)/.16)));
+ if(fo){const m=MM[fo[2]],y=Math.round(CY-m[1]/2)+ent(fo[0]);osc=true;suby=CY+m[1]/2+92;g+=`<rect width="1080" height="1920" fill="${F0}"/><image href="pn/${fo[2]}.png" x="${(1080-m[0])/2}" y="${y}" width="${m[0]}" height="${m[1]}"/>`}
+ if(beis){osc=true;suby=1440;g+=`<rect width="1080" height="1920" fill="${F0}"/><image href="pn/viejo1.png" x="270" y="${380+ent(15.32)}" width="540" height="377"/>`;if(t>=16.05)g+=`<image href="pn/viejo2.png" x="270" y="${777+ent(16.05)}" width="540" height="475"/>`}
+ // como combinarla y cual usar: las dos gorras
+ [[66.18,290,0,'blanda',-4],[67.42,790,1,'estructurada',4]].forEach(([a,x,k,s,r])=>{if(t>=a&&t<68.133)g+=`<g transform="translate(${x} 440) rotate(${r}) scale(${bk((t-a)/.3)})" filter="url(#car)"><rect x="-215" y="-170" width="430" height="300" fill="${F0}"/><g transform="translate(-52 34) scale(${k?.62:.7})">${lado(k)}</g>${T(0,108,s,50,'',INK)}</g>`});
+ const boton=(a,b,f)=>{if(t<a||t>=b)return'';return `<g transform="translate(540 450) scale(${bk((t-a)/.25)*(1-e((t-b+.18)/.18))})" filter="url(#car)"><circle r="115" fill="${F0}"/>${f(t-a)}</g>`};
+ g+=boton(68.16,70.0,u=>{const q=o((u-.32)/.18);return `<g transform="scale(${1+.14*Math.sin(Math.PI*cl((u-.32)/.3))})"><path d="M-42 -62H42V62L0 26L-42 62Z" fill="${INK}" fill-opacity="${q}" stroke="${INK}" stroke-width="11"/></g>`});
+ g+=boton(71.02,72.05,u=>{const q=e((u-.5)/.5);return `<g transform="translate(${q*700} ${-q*430})" opacity="${1-cl((q-.75)/.25)}"><path d="M-62 -8L64 -58L18 66L-6 16Z M-6 16L64 -58" fill="${CR}" stroke="${INK}" stroke-width="11"/></g>`});
+ g+=combo(t,78.68,81,425,'VESTITE',138,'como quieras',10,0,0,99);if(t>=78.68){const w=e((t-79.05)/.5);g+=`<clipPath id="fin"><rect x="0" y="200" width="${1080*w}" height="700"/></clipPath><g clip-path="url(#fin)"><g filter="url(#so)" transform="translate(545 540) rotate(-4)">${T(0,0,'como te dé la gana',172,'ms','#fff','stroke="#fff" stroke-width="2"')}</g></g>`}
+ // subtitulos
+ const NO=[[.93,1.633],[18.5,19.267],[37.2,37.667],[43.6,44.3],[54.54,55.12],[64.26,64.99],[78.68,99]];if(!NO.some(q=>t>=q[0]&&t<q[1]))for(const [a,b,s] of SUB)if(t>=a&&t<b){const k=.92+.08*o((t-a)/.1);g+=`<g ${osc?'':'filter="url(#re)"'} transform="translate(540 ${suby}) scale(${k})">${T(0,0,s,76,'',osc?INK:'#fff')}</g>`}
+ $s.innerHTML=g}
+const $f=document.getElementById('f'),$s=document.getElementById('s');
+window.cuadro=async n=>{$f.src='fr/'+String(n).padStart(4,'0')+'.jpg';await $f.decode();draw(n/30+.0001,n);await Promise.all([...document.querySelectorAll('image')].map(i=>{const m=new Image;m.src=i.getAttribute('href');return m.decode()}))};
+</script>
