@@ -181,3 +181,6 @@ Estas reglas son aparte de las del top 3.
 - El cierre no sonaba a final: las dos tomas de "guardá este video… servir" (1466 y 1467) terminan con la voz subiendo; "mirar la etiqueta" (1468) baja de 175 a 90 Hz. Cerrar con esa, en el orden en que lo grabó.
 - Lección: la última frase del video tiene que terminar con la voz BAJANDO, aunque "guardá y enviá" quede penúltima. Medirlo con `formatos/telas/v2/tono.py` antes de elegir la toma o cambiar el orden.
 - v2 (FALTA SU RESPUESTA): 1:08.
+- Sobre la v2: duda de la parte "Obviamente cualquier tela… que no sea tan grave" después del gancho: la siente pesada para quien todavía no está enganchado y alarga la intro. Pidió verla en la mitad para decidir si queda o la saca.
+- v3 (FALTA QUE ELIJA): A con esa parte entre algodón y lino (1:08), B sin ella (1:00). `v3/orden.py` reordena bloques ya hechos sin volver a renderizar todo.
+- Lección: después del gancho, ir directo al puesto 1. Las explicaciones generales, más adelante o afuera.
