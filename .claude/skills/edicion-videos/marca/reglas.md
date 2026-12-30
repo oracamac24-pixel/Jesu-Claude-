@@ -134,3 +134,4 @@ Estas reglas son aparte de las del top 3.
 - Después depuró la carpeta: borró 9823, 9835, 9836, 9837, 9841, 9842, 9847, 9848, 9849 y 9850. PROHIBIDAS esas prendas, también dentro de su video terminado (copy.mov). Pidió una versión con lo que quedó y quizás sube más.
 - Lección: antes usaba el arranque de cada clip, donde la cámara está quieta. Medir el movimiento (`vida.py`) y usar el tramo donde se acerca, con temblor bajo. No es zoom digital.
 - v11 (FALTA SU RESPUESTA): 19 tomas, tramos con movimiento de cámara real, 9829 y 9830 como paneos de estante.
+- Combos de tipografía para títulos y cierres: ver `letras/combos/combos.md` (referencia de Jesu, 2026-12-30).
