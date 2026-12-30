@@ -18,3 +18,11 @@ Se copia la manera de editar, nunca las tomas, la frase ni el audio.
 
 ## C. Reel DgXyqN6h69F: NO VISTO
 Instagram no lo muestra fuera de la app. Falta que Jesu lo suba al Drive o lo describa.
+
+## Video 1 (gym)
+- v1 (2026-12-30, FALTA SU RESPUESTA): 16 s, 26 tomas distintas de los 27 archivos de "Video gym Life 1". Código en `v1/` (`plan.py` tiempos en pulsos, `ext.py` recorte vertical, `fin.py` color y texto, `son.py` audio).
+- Estructura: placa, frase palabra por palabra sobre negro con música tranquila, ráfaga de 0,2 a 0,4 s cuando entra el golpe, "una más / otra más / la última", cierre lento de 1,6 s con "Viniste igual.".
+- Texto propuesto (no es suyo, FALTA QUE LO APRUEBE): "Nadie ve los días que no tenías ganas, pero viniste igual". Letra: Instrument Serif angosta, blanco y rojo oscuro.
+- Color: oscuro, casi sin color salvo piel y rojos. Ojo: la sombra de la gorra se vuelve violeta bajo los ojos; `fin.py` lo corrige sin tocar luz ni textura.
+- Música: "Yup" (Tricky Diesel, 150 pulsos por minuto, CC BY 3.0, exige crédito), desde 77,52 s: la calma y la explosión ya están en el tema.
+- No había voz grabada. Mejora ofrecida: que grabe la frase.
