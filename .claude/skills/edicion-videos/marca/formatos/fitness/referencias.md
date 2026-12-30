@@ -1,6 +1,6 @@
 # Formato fitness: referencias de Jesu (2026-12-30)
 
-Se copia la manera de editar, nunca las tomas, la frase ni el audio.
+Se copia la manera de editar, nunca las tomas. Excepción pedida por Jesu el 2026-12-30: usar el audio de una referencia en el video de gym.
 
 ## A. Ráfaga en blanco y negro (reel DheLbLzOaTw, 7,1 s)
 - 33 tomas, 0,2 s cada una (la más larga, 0,3 s). Sin transiciones, corte seco.
@@ -26,3 +26,8 @@ Instagram no lo muestra fuera de la app. Falta que Jesu lo suba al Drive o lo de
 - Color: oscuro, casi sin color salvo piel y rojos. Ojo: la sombra de la gorra se vuelve violeta bajo los ojos; `fin.py` lo corrige sin tocar luz ni textura.
 - Música: "Yup" (Tricky Diesel, 150 pulsos por minuto, CC BY 3.0, exige crédito), desde 77,52 s: la calma y la explosión ya están en el tema.
 - No había voz grabada. Mejora ofrecida: que grabe la frase.
+- Correcciones a la v1: prefiere el audio de una de las referencias (si hace falta graba, no tiene problema); el color "no me gustó nada, no se pronuncia nada", quiere calidad, contraste, luces; sacar la toma donde acomoda la cámara (era la más larga). Mientras se hacía la v2: "no sobresatures los colores".
+- Regla: NUNCA usar tomas donde prende, apaga, mira o acomoda la cámara (principio y final de cada archivo).
+- Color de la v2 (`v2/col.py`): fondo oscurecido con la silueta recortada (RVM), luz sobre el cuerpo, volumen en los músculos, lámparas encendidas, violeta y lima casi neutros, piel y rojos naturales SIN saturar de más.
+- Dijo que pasó el material en D-Log, pero los archivos del Drive llegaron con color normal (negros en 0, blancos al tope, etiqueta bt709; 10 bits en los del Pocket 3).
+- v2 (2026-12-30, FALTA SU RESPUESTA): 15,3 s, 22 tomas, audio completo de la referencia B (discurso en inglés: "If you don't fail, you're not even trying…"), palabras sincronizadas, cortes en los golpes. El audio no es propio: conviene usar el audio original dentro de Instagram.
