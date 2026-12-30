@@ -165,3 +165,13 @@ Estas reglas son aparte de las del top 3.
 - CALIDAD DE LA TOMA (regla para TODOS los videos, salvo que pida otra cosa): lo que más tiene que notarse es la calidad de lo que grabó. Medir la nitidez y usar los tramos en foco, cuadro completo sin zoom agregado, nada de efectos que ensucien (grano fuerte, resplandor, golpe de zoom). Mirar cada toma a tamaño real antes de entregar.
 - COLOR: claro, limpio y con contraste, nunca oscuro. El original manda: tocarlo lo mínimo, sin máscaras, curvas fuertes, viñeta ni grano. Antes de entregar, comparar original y editado a tamaño real, lado a lado: si el editado pierde detalle, está mal.
 - Ejercicios: usar el momento de fuerza (el tirón, la contracción), no el de estiramiento. Entre repeticiones iguales, elegir la que más favorece y sin gente llamativa atrás.
+
+## Top 3 telas para usar en verano (2026-12-30, EN CURSO)
+- Pedido: replicar lo que gustó en "top 3 pantalones" y en gorras, todo en contexto y con lettering, pero SIN que sea idéntico: usar cosas distintas.
+- v1 (FALTA SU RESPUESTA): 1:07, código en `formatos/telas/`. Lo nuevo: palabra grande detrás de la cabeza, tres retazos con borde de tijera zigzag en el primer segundo, costura que se dibuja alrededor de cada foto, corona en "el rey del verano", termómetro, camisa que se achica en la soga, y sonidos de tela, tijera, costura y agua. Se usan las 23 fotos y la grabación de pantalla, sin repetir.
+- Letras: combo 2 en gancho, "Algodón" y cierre; combo 3 en "Viscosa" y "Lino". Sobre la chomba crema la manuscrita va roja con borde crema, porque la blanca se pierde.
+- Lección: un hueco de más de medio segundo entre dos palabras del transcriptor puede esconder una frase repetida (pasó en la toma 1462). Volver a transcribir ese tramo solo.
+- Lección: buscar los momentos en que mira al costado o para abajo y poner ahí las fotos.
+- Con el panel partido, el subtítulo se ubica debajo del mentón (`c[5]` en `cara.js`).
+- Falta en la carpeta: foto de un ambo o traje.
+- El video de gym queda en STAND-BY: "no me convence, hay muchas cosas que faltan".
