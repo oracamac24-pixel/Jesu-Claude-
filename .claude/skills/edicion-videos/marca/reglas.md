@@ -138,3 +138,7 @@ Estas reglas son aparte de las del top 3.
 - v12 (FALTA SU RESPUESTA): igual que la v11, con el cierre en Abril Fatface + Raleway; "FELIZ" y "2027" entran con la voz.
 - Respuesta a la v12: prefiere el combo de letras 2 para el cierre. Subió 6 videos sueltos a Mi unidad (fuera de la carpeta compartida): a6ce (fachada y entrada, vertical), a7fd (lo mismo, horizontal, no usado) e IMG_8204 a 8207, que pesan más de 10 MB y no se pudieron bajar hasta que los mueva a la carpeta de Village.
 - v13 (FALTA SU RESPUESTA): fachada en "en Village", entrada al local en "Avenida Cabildo 1709", mesa completa en "prendas sumás"; salieron el estante azul y el perchero rojo y gris. En a6ce no usar 2,0 a 2,9 s: cruza una persona.
+- Correcciones a la v13: la toma entrando al local (a6ce desde 3 s) está "muy mal": mal elegida y mal estabilizada. PROHIBIDA. Autorizó repetir la fachada en su lugar.
+- Lección: no usar tomas caminando. Mirar el movimiento cuadro por cuadro (`fl.py`): si pasa de unos 5 px por cuadro o cambia de golpe, no va. En la v13 el temblor medido era el doble del resto y la usé igual.
+- Fachada: solo es firme entre 0,07 y 0,80 s. `fach.py` la convierte en un recorrido lento y parejo; la cámara lenta común dejaba tirones.
+- v14 (FALTA SU RESPUESTA): fachada firme en "en Village" y en "Avenida Cabildo 1709"; el resto igual que la v13.
