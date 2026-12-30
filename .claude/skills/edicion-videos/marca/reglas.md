@@ -150,7 +150,7 @@ Estas reglas son aparte de las del top 3.
 - Pedido: estilo de "top 3 pantalones", fotos siempre según lo que está diciendo (historia, copa blanda, streetwear con estructura), bien dinámico y con el combo de letras 2 en algún lugar.
 - v1 (FALTA SU RESPUESTA): 1:20, orden grabado, 16 fotos de su carpeta sin repetir, 5 paneles con dibujos (visera y sol, botón y costuras, formalidad, copa que se adapta, copa que suma volumen), combo 2 en los títulos (GORRA, +100, COPA, VESTITE) y el gancho tachado en el resumen. Código en `formatos/gorras/`.
 - No usada: IMG_1422, tiene la marca de agua de Getty Images encima.
-- El celular graba en espejo: si se ve texto en la prenda, dar vuelta el video (`hflip`).
+- El celular graba en espejo y así se queda: prefiere verse en espejo. No usar `hflip`; avisarle si un texto de la prenda queda al revés.
 - Tarjetas y botones van arriba de la cabeza, nunca sobre la cara.
 - 2026-12-30: v1 de gorras: "me encantó". Quiere que esta sea la BASE de una serie propia, con videos bastante parecidos, alternando algún efecto.
 - Pidió: variar algunos sonidos respecto del video de pantalones; no usar siempre el mismo combo de letras, alternarlos; destacar un poco más ciertas palabras cambiando tipografía y color; que le proponga cosas distintas.
