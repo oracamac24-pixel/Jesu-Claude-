@@ -175,3 +175,5 @@ Estas reglas son aparte de las del top 3.
 - Con el panel partido, el subtítulo se ubica debajo del mentón (`c[5]` en `cara.js`).
 - Falta en la carpeta: foto de un ambo o traje.
 - El video de gym queda en STAND-BY: "no me convence, hay muchas cosas que faltan".
+- Correcciones a la v1 (todavía la está mirando, puede sumar más): el video de las manos con la fibra es ALGODÓN y lo puse en la viscosa. MAL. Ya está pasado a "fibra natural" (algodón) y la viscosa se explica con dibujos.
+- Lección: el material que se ve tiene que ser el que se nombra. Si no hay certeza de qué tela es una foto o un video, preguntar antes de usarlo.
