@@ -94,6 +94,7 @@ Estas reglas son aparte de las del top 3.
 - Medido (L de 0 a 100): luz media 28 contra 58 de nuestra v4; negros en 0 contra 4; croma 10,7 contra 7. Su color: medios bajos, negro real, altas luces crema sin quemar, cielo turquesa, rojos y ocres densos, verdes oliva. El v4 quedaba lavado y gris.
 - Propuesta `film3.py` (FALTA SU RESPUESTA): en casa menos contraste y pared crema (con el contraste de la calle la pared queda gris sucia y la cara oscura); en la calle no bajar más de 0,35 puntos de exposición. Prueba en fotos: `prueba3.py`. Medidor: `medir_color.py`.
 - 2026-12-31: pidió verlo en video. v5 (FALTA SU RESPUESTA): mismo montaje y música que la v4 con el color nuevo en las 75 tomas, la pared de casa igualada toma por toma, sin tomas recortadas ni acercamientos en los cambios. La toma 155 salió porque el recorte tapaba el torso descubierto; entró la 156 (3,7 s).
+- Lección: al acelerar una toma, usar un solo cuadro por vez. Promediar cuadros deja imagen doble (pasó con el colectivo).
 
 ## Village Polo Club: mensaje de fin de año (2026-12-29, EN CURSO)
 - Pedido: un video como el de Navidad que ya hizo, pero de fin de año, alternando esas tomas con otras de la carpeta "Village Polo club" de Drive. La voz la graba Jesu.
