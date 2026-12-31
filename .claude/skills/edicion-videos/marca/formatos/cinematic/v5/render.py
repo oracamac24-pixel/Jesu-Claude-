@@ -76,7 +76,7 @@ def seg(i):
             if len(q)<w*h*6:break
             got+=1;buf[got]=np.frombuffer(q,'<u2').reshape(h,w,3).astype('f4')/65535
             for o in [o for o in buf if o<I[0]]:del buf[o]
-        fr=[buf[j] for j in I if j in buf];last=fr[0] if fr else last  # sin promediar: el promedio deja imagen doble;f=last*VI;m=N-1-n
+        fr=[buf[j] for j in I if j in buf];last=fr[0] if fr else last;f=last*VI;m=N-1-n
         if fi=='barrido' and n<5: v=[1,.55,.28,.11,.03][n];f=barrido(f,w*.45*v,int(260*v))
         if fo=='barrido' and m<3: v=[.75,.32,.09][m];f=barrido(f,-w*.45*v,int(260*v))
         if fi=='zoom' and n<6:
