@@ -184,3 +184,5 @@ Estas reglas son aparte de las del top 3.
 - Sobre la v2: duda de la parte "Obviamente cualquier tela… que no sea tan grave" después del gancho: la siente pesada para quien todavía no está enganchado y alarga la intro. Pidió verla en la mitad para decidir si queda o la saca.
 - v3 (FALTA QUE ELIJA): A con esa parte entre algodón y lino (1:08), B sin ella (1:00). `v3/orden.py` reordena bloques ya hechos sin volver a renderizar todo.
 - Lección: después del gancho, ir directo al puesto 1. Las explicaciones generales, más adelante o afuera.
+- 2026-12-31: "top 3 telas" CERRADO Y APROBADO en la versión B de la v3 (1:00, sin la explicación general; "Viscosa" quedó en gótica). Base visual del próximo top 3, junto con gorras.
+- Mejoras propuestas para el próximo top 3 (sin aprobar): grabar la frase final con tono de cierre; tomas propias de detalle tocando la tela o la prenda; nombrar cada foto con lo que muestra; remera que no sea blanca.
