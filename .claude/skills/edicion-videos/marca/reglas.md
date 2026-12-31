@@ -191,3 +191,11 @@ Estas reglas son aparte de las del top 3.
 - Lección: después del gancho, ir directo al puesto 1. Las explicaciones generales, más adelante o afuera.
 - 2026-12-31: "top 3 telas" CERRADO Y APROBADO en la versión B de la v3 (1:00, sin la explicación general; "Viscosa" quedó en gótica). Base visual del próximo top 3, junto con gorras.
 - Mejoras propuestas para el próximo top 3 (sin aprobar): grabar la frase final con tono de cierre; tomas propias de detalle tocando la tela o la prenda; nombrar cada foto con lo que muestra; remera que no sea blanca.
+
+## Recap del año 2026 de Village Polo Club (2026-12-31, EN CURSO)
+- Pedido: recap vertical, con voz que va a grabar después (tono parecido al de fin de año, menos venta). Que predominen las tomas del local. Primero invierno, después verano. El señor (Jorge, el dueño) en los primeros cuadros. Belu, Jorge y Jesús parejos; Carlos es quien menos aparece.
+- Tomas estáticas, sin zoom, sin perder calidad. Transiciones entretenidas. Subtítulos dinámicos, tal vez, cuando esté el guion.
+- v1 (FALTA SU RESPUESTA): 35 s, sin voz ni texto, código en `formatos/recap-2026/v1/`. 60 cuadros por segundo: lo grabado a 100 queda en cámara lenta pareja. Los cortes caen en los pulsos de "Art of the Groove" (Rob Walker con Brent Jensen, CC BY 4.0, lleva crédito).
+- Transiciones: empuje, puertas que se abren, rayas de camisa para pasar de invierno a verano, y la cortina real del probador.
+- Los videos ya publicados tienen subtítulos pegados: se usa la parte de arriba a tamaño real y abajo asoma la toma siguiente, que sube y la tapa. Así no hay que acercar.
+- Los videos grabados en modo selfie (gorra) vienen espejados: darlos vuelta para que la gorra se lea bien.
