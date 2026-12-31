@@ -90,6 +90,9 @@ Estas reglas son aparte de las del top 3.
 - Lección: en casa cada toma tenía otro tono de pared (lila o verde) y otro brillo. Igualar siempre la pared toma por toma antes de dar el color (`ajuste` en v4/render.py). No poner seguidas tomas de la cúpula con luces de distinto color.
 - v4 (FALTA SU RESPUESTA): curva suave (`film2.py`), 3 flashes en los cambios de lugar, barridos, acercamientos y rampas de velocidad, título "Cinematic Vlog" (dictó "blog"; se le avisó). Sin flash cerca de su novia.
 - 2026-12-29: cinematic v4: "de nuevo mejoró, pero le siguen faltando cosas". Queda en STAND-BY a su pedido.
+- 2026-12-31: RETOMADO. Primera referencia nueva de color: reel Dg-VhWzhmaH (@fedecristofari, viaje, 8,7 s, 16:9, un corte cada 0,32 s, una sola frase serif chica fija en el centro). "Ejemplo de colorización que me gusta". Va a pasar más ejemplos.
+- Medido (L de 0 a 100): luz media 28 contra 58 de nuestra v4; negros en 0 contra 4; croma 10,7 contra 7. Su color: medios bajos, negro real, altas luces crema sin quemar, cielo turquesa, rojos y ocres densos, verdes oliva. El v4 quedaba lavado y gris.
+- Propuesta `film3.py` (FALTA SU RESPUESTA): en casa menos contraste y pared crema (con el contraste de la calle la pared queda gris sucia y la cara oscura); en la calle no bajar más de 0,35 puntos de exposición. Prueba en fotos: `prueba3.py`. Medidor: `medir_color.py`.
 
 ## Village Polo Club: mensaje de fin de año (2026-12-29, EN CURSO)
 - Pedido: un video como el de Navidad que ya hizo, pero de fin de año, alternando esas tomas con otras de la carpeta "Village Polo club" de Drive. La voz la graba Jesu.
