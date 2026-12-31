@@ -199,3 +199,7 @@ Estas reglas son aparte de las del top 3.
 - Transiciones: empuje, puertas que se abren, rayas de camisa para pasar de invierno a verano, y la cortina real del probador.
 - Los videos ya publicados tienen subtítulos pegados: se usa la parte de arriba a tamaño real y abajo asoma la toma siguiente, que sube y la tapa. Así no hay que acercar.
 - Los videos grabados en modo selfie (gorra) vienen espejados: darlos vuelta para que la gorra se lea bien.
+- La persona del sweater marrón (IMG_8677) también es Belu, confirmado por Jesu.
+- Referencia que pasó para el recap: contador "0/365 days" fijo sobre muchas tomas cortísimas, arranque quieto de 3 segundos y cortes al golpe. "No copiarla idéntico, pero algo por ahí". Pidió que se le presente algo terminado para construir desde ahí.
+- v2 (FALTA SU RESPUESTA): 30 s, código en `formatos/recap-2026/v2/`. "Un año en Village" + contador de días que avanza al pulso, con una costura roja que se completa hasta 365. Arranque quieto con Jorge mientras la música se queda sin bajo; entra el golpe y corren las tomas. Descansos de 1 segundo en las personas y ráfagas de medio pulso en las prendas. Cierre con los cuatro y "Gracias 2026" en combo 2, sobre la fachada, sin tapar la vidriera.
+- La música se elige por tramo: buscar dónde se va y vuelve el bajo, y poner ahí el arranque y el final.
