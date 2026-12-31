@@ -235,3 +235,5 @@ Estas reglas son aparte de las del top 3.
 - v8 (FALTA SU RESPUESTA): sin subtítulos, 25,8 s, 52 cortes, código en `formatos/recap-2026/v8/` (`voz10.py` saca los silencios).
 - Respuesta a la v8: no objetó la voz ni la falta de subtítulos. Pidió una animación en "nos vemos en el 2027": festejo o entrada del 2027 en números, y que desplace a "gracias 2026".
 - v9 (FALTA SU RESPUESTA): 26,6 s, código en `formatos/recap-2026/v9/`. `fin27.py`: el 2027 baja girando con la letra del contador, empuja "gracias 2026 / 365/365" y ocupa su lugar; el 7 frena en un golpe, sobre la voz, y saltan papelitos crema, camel, celeste y rojo. No tapa el cartel. Cierre 0,8 s más largo.
+- 2026-12-31: recap CERRADO Y APROBADO en la v9 ("Terminado"). Quedó "el año pasado" como lo grabó.
+- Mejoras propuestas para el próximo (sin aprobar): tener la voz antes de armar las imágenes; filmar tomas propias de clientes y de la tienda online.
