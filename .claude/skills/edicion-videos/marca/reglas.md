@@ -237,3 +237,9 @@ Estas reglas son aparte de las del top 3.
 - v9 (FALTA SU RESPUESTA): 26,6 s, código en `formatos/recap-2026/v9/`. `fin27.py`: el 2027 baja girando con la letra del contador, empuja "gracias 2026 / 365/365" y ocupa su lugar; el 7 frena en un golpe, sobre la voz, y saltan papelitos crema, camel, celeste y rojo. No tapa el cartel. Cierre 0,8 s más largo.
 - 2026-12-31: recap CERRADO Y APROBADO en la v9 ("Terminado"). Quedó "el año pasado" como lo grabó.
 - Mejoras propuestas para el próximo (sin aprobar): tener la voz antes de armar las imágenes; filmar tomas propias de clientes y de la tienda online.
+
+## Próximos top 3 y videos a cámara: su respuesta a las mejoras (2027-01-01)
+- SÍ: grabar la última frase bajando la voz, con tono de cierre.
+- NO pedirle tomas propias de detalle: prefiere referencias externas, le parecen más dinámicas y enganchantes, y muchas veces no tiene la prenda.
+- NO pedirle que evite la remera blanca: se cambia el color de la letra. Elegirlo según la ropa que lleve puesta.
+- Estas dos respuestas reemplazan las mejoras propuestas al cerrar "top 3 telas".
