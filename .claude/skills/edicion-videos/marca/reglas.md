@@ -243,3 +243,7 @@ Estas reglas son aparte de las del top 3.
 - NO pedirle tomas propias de detalle: prefiere referencias externas, le parecen más dinámicas y enganchantes, y muchas veces no tiene la prenda.
 - NO pedirle que evite la remera blanca: se cambia el color de la letra. Elegirlo según la ropa que lleve puesta.
 - Estas dos respuestas reemplazan las mejoras propuestas al cerrar "top 3 telas".
+
+## Top 3 combos de color (2027-01-01, EN CURSO)
+- Referencia suya: reel DhqLqughcxU de @soyandresldelacampa, "5 tríos de colores que combinan perfecto". Le gusta la edición. Solo se pudo ver la tapa: Instagram no entrega el video. En la tapa: habla a cámara y flotan tarjetas claras de esquinas redondeadas, algo inclinadas, cada una con un conjunto recortado sin persona; título amarillo en dos letras opuestas (ancha pesada + serif itálica).
+- Lo graba el 2027-01-02. Guion propuesto en el chat (FALTA SU RESPUESTA): tríos de verano blanco/beige/chocolate, celeste/crudo/azul marino, bordó/crudo/marrón.
